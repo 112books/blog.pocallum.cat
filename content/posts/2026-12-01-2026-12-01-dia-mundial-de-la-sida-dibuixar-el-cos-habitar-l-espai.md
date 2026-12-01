@@ -21,10 +21,10 @@ tags:
   - salut comunitària
   - estigma del VIH
 thumbnail: /media/IMG_6180.jpg
-thumbnail_alt: ''
+thumbnail_alt: Un fragment del mural d'en Keith Haring al MACBA de Barcelona
 image: /media/IMG_6290.jpg
-image_alt: ''
-album_url: ''
+image_alt: Un moment de l'acció «Dibuixar el cos, habitar l’espai»
+album_url: https://photos.app.goo.gl/kND6BmuiV2NoxpJv6
 draft: false
 author: Pocallum
 noindex: false
