@@ -41,5 +41,3 @@ Aquesta obra d’autoexploració, amb un component curatiu propi de l’artterà
 A poc a poc, les persones que habiten l’entorn s’hi han acostat, encuriosides. Això ha propiciat un intercanvi enriquidor d’opinions i sentiments al voltant d’una realitat que, malauradament, encara està estigmatitzada.
 
 Aquesta breu selecció de fotografies en conserva un petit testimoni: el d’una acció performativa en un espai molt significatiu per a les persones afectades, d’una manera o altra, per l’epidèmia de la sida.
-
-Una nota de precisió: he canviat **«estigmatització d’aquesta pandèmia»** per **«estigmatització del VIH i la sida»**, perquè la sida és una malaltia i el VIH és el virus; així la frase queda més clara.
