@@ -66,3 +66,5 @@ De fet, aquesta és la idea inicial del projecte: fer servir un espai diàfan i 
 D’aquestes darreres fotografies, ella n’ha publicat un petit tastet al seu compte d’Instagram. Si en teniu curiositat, les podeu veure a [@](https://www.instagram.com/p/DgfJ8K-DVRx/?img_index=1)[passosdeisadora](https://www.instagram.com/p/DgfJ8K-DVRx/?img_index=1)
 
 Penjada pels cabells, Isadora desafia la gravetat i converteix la suspensió en dansa: una imatge de lleugeresa que també deixa sentir el pes i la vulnerabilitat del cos.
+
+[![Isadrora Passos retratada ja suspesa a l'aire](/media/2026-11-24%20-LM42Foma100%40400-ISadoraPAssos-A-%200021.jpg "Isadrora Passos retratada ja suspesa a l'aire")](https://www.instagram.com/p/DgfJ8K-DVRx/?img_index=1)
