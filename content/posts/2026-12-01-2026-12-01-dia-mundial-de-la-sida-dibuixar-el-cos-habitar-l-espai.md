@@ -36,7 +36,7 @@ Avui, 1 de desembre, és el Dia Mundial de la Sida. Gràcies a l’entitat [Supe
 
 L’acció, de caràcter simbòlic i reivindicatiu, volia plantar cara a l’estigmatització del VIH i la sida. Ha estat increïble. Les persones que hi han participat voluntàriament han deixat una obra efímera: han dibuixat les siluetes dels seus cossos —amb l’estil de Haring— amb guixos de colors.
 
-Aquesta obra d’autoexploració s’inspira en el _body mapping_, una pràctica d’artteràpia en què les persones representen el seu cos per explorar i expressar vivències, emocions i inquietuds. En aquest cas, el procés també esdevé una experiència d’art comunitari: les creacions comparteixen l’espai públic i obren un diàleg col·lectiu. Les siluetes s’han completat amb diversos elements decoratius, símbols i textos, a través dels quals les persones amb VIH han pogut expressar les seves inquietuds.
+Aquesta obra d’autoexploració s’inspira en el _body mapping_, una pràctica d’artteràpia en què les persones representen el seu cos per explorar i expressar vivències, emocions i inquietuds. En aquest cas, el procés també esdevé una experiència d’art comunitari: les creacions comparteixen l’espai públic i obren un diàleg col·lectiu. Les siluetes s’han completat amb diversos elements simbòlics, símbols i textos, a través dels quals les persones amb VIH han pogut expressar les seves inquietuds.
 
 A poc a poc, les persones que habiten l’entorn s’hi han acostat, encuriosides. Això ha propiciat un intercanvi enriquidor d’opinions i sentiments al voltant d’una realitat que, malauradament, encara està estigmatitzada.
 
