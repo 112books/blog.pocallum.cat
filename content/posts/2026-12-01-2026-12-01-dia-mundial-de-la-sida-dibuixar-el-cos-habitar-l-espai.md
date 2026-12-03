@@ -20,6 +20,8 @@ tags:
   - activisme
   - salut comunitària
   - estigma del VIH
+  - Stop
+  - ram de l’aigua
 thumbnail: /media/IMG_6180.jpg
 thumbnail_alt: Un fragment del mural d'en Keith Haring al MACBA de Barcelona
 image: /media/IMG_6290.jpg
@@ -34,7 +36,7 @@ description: Crònica fotogràfica de «Dibuixar el cos, habitar l’espai», un
 
 Avui, 1 de desembre, és el Dia Mundial de la Sida. Gràcies a l’entitat [SuperVIHvents](https://www.instagram.com/supervihvents/), he pogut assistir-hi com a fotògraf a l’acció **«Dibuixar el cos, habitar l’espai»**, que s’ha dut a terme davant del famós mural de [Keith Haring](https://ca.wikipedia.org/wiki/Keith_Haring), al costat del MACBA.
 
-L’acció, de caràcter simbòlic i reivindicatiu, volia plantar cara a l’estigmatització del VIH i la sida. Ha estat increïble. Les persones que hi han participat voluntàriament han deixat una obra efímera: han dibuixat les siluetes dels seus cossos —amb l’estil de Haring— amb guixos de colors.
+L’acció, de caràcter simbòlic i reivindicatiu, volia plantar cara a l’estigmatització del VIH i la sida. Ha estat increïble. Les persones que hi han participat voluntàriament han deixat una obra efímera: han dibuixat les siluetes dels seus cossos —amb l’estil de Haring— amb guixos de colors. A més de l'entitat [SuperVIHvents](https://www.instagram.com/supervihvents/) hi havia també persones de la ONG Stop i "Ral de l'aigua".
 
 Aquesta obra d’autoexploració s’inspira en el _body mapping_, una pràctica d’artteràpia en què les persones representen el seu cos per explorar i expressar vivències, emocions i inquietuds. En aquest cas, el procés també esdevé una experiència d’art comunitari: les creacions comparteixen l’espai públic i obren un diàleg col·lectiu. Les siluetes s’han completat amb diversos elements simbòlics, símbols i textos, a través dels quals les persones amb VIH han pogut expressar les seves inquietuds.
 
