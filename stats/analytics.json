@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T08:39:06.297990Z",
+  "generated": "2026-12-05T00:59:33.038259Z",
   "period": {
-    "start": "2025-12-04",
-    "end": "2026-12-04"
+    "start": "2025-12-05",
+    "end": "2026-12-05"
   },
-  "total": 3937,
+  "total": 3959,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -341,7 +341,7 @@
     },
     {
       "date": "2026-09-29",
-      "count": 48
+      "count": 49
     },
     {
       "date": "2026-09-30",
@@ -473,7 +473,7 @@
     },
     {
       "date": "2026-11-01",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-11-02",
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1536
+      "count": 1525
     },
     {
       "date": "2026-11-11",
@@ -602,12 +602,20 @@
     {
       "date": "2026-12-03",
       "count": 51
+    },
+    {
+      "date": "2026-12-04",
+      "count": 30
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 411
+      "count": 414
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -626,16 +634,16 @@
       "count": 41
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "count": 35
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 40
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
-      "count": 35
+      "count": 36
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 33
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
+      "count": 35
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -655,7 +663,7 @@
     },
     {
       "path": "/page/2",
-      "count": 22
+      "count": 23
     },
     {
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
@@ -694,6 +702,10 @@
       "count": 16
     },
     {
+      "path": "/page/3",
+      "count": 16
+    },
+    {
       "path": "/about",
       "count": 16
     },
@@ -707,10 +719,6 @@
     },
     {
       "path": "/categories",
-      "count": 15
-    },
-    {
-      "path": "/page/3",
       "count": 15
     },
     {
@@ -750,12 +758,12 @@
       "count": 12
     },
     {
-      "path": "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya",
+      "path": "/page/4",
       "count": 12
     },
     {
-      "path": "/page/4",
-      "count": 11
+      "path": "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya",
+      "count": 12
     },
     {
       "path": "/page/5",
@@ -809,10 +817,10 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 21,
-      "d30": 55,
-      "d90": 282,
-      "d365": 411
+      "d7": 20,
+      "d30": 58,
+      "d90": 284,
+      "d365": 414
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -830,7 +838,7 @@
     },
     {
       "path": "/cerca",
-      "d7": 3,
+      "d7": 2,
       "d30": 9,
       "d90": 34,
       "d365": 46
@@ -843,25 +851,25 @@
       "d365": 41
     },
     {
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "d7": 40,
+      "d30": 40,
+      "d90": 40,
+      "d365": 40
+    },
+    {
+      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
+      "d7": 1,
+      "d30": 5,
+      "d90": 9,
+      "d365": 36
+    },
+    {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "d7": 2,
       "d30": 35,
       "d90": 35,
       "d365": 35
-    },
-    {
-      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
-      "d7": 0,
-      "d30": 4,
-      "d90": 10,
-      "d365": 35
-    },
-    {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 33,
-      "d30": 33,
-      "d90": 33,
-      "d365": 33
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -886,17 +894,17 @@
     },
     {
       "path": "/arxiu",
-      "d7": 3,
+      "d7": 2,
       "d30": 6,
       "d90": 25,
       "d365": 25
     },
     {
       "path": "/page/2",
-      "d7": 1,
-      "d30": 5,
-      "d90": 22,
-      "d365": 22
+      "d7": 2,
+      "d30": 6,
+      "d90": 23,
+      "d365": 23
     },
     {
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
@@ -909,7 +917,7 @@
       "path": "/2026/08/19/2026-08-18-despedida-anike-lamoso",
       "d7": 0,
       "d30": 1,
-      "d90": 9,
+      "d90": 8,
       "d365": 20
     },
     {
@@ -936,7 +944,7 @@
     {
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
       "d7": 0,
-      "d30": 4,
+      "d30": 3,
       "d90": 12,
       "d365": 17
     },
@@ -958,6 +966,13 @@
       "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
       "d7": 0,
       "d30": 16,
+      "d90": 16,
+      "d365": 16
+    },
+    {
+      "path": "/page/3",
+      "d7": 3,
+      "d30": 5,
       "d90": 16,
       "d365": 16
     },
@@ -990,13 +1005,6 @@
       "d365": 15
     },
     {
-      "path": "/page/3",
-      "d7": 2,
-      "d30": 4,
-      "d90": 15,
-      "d365": 15
-    },
-    {
       "path": "/2026/09/04/2026-09-04-lanomala",
       "d7": 0,
       "d30": 3,
@@ -1021,7 +1029,7 @@
       "path": "/2026/09/01/2026-08-26-aiguestortes-de-dellui-a-lestany-llong-fugint-de-la-calor-estival",
       "d7": 0,
       "d30": 0,
-      "d90": 9,
+      "d90": 8,
       "d365": 14
     },
     {
@@ -1060,18 +1068,18 @@
       "d365": 12
     },
     {
+      "path": "/page/4",
+      "d7": 3,
+      "d30": 4,
+      "d90": 12,
+      "d365": 12
+    },
+    {
       "path": "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya",
       "d7": 0,
       "d30": 0,
       "d90": 12,
       "d365": 12
-    },
-    {
-      "path": "/page/4",
-      "d7": 2,
-      "d30": 3,
-      "d90": 11,
-      "d365": 11
     },
     {
       "path": "/page/5",
@@ -1193,6 +1201,13 @@
       "d365": 8
     },
     {
+      "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
+      "d7": 7,
+      "d30": 7,
+      "d90": 7,
+      "d365": 7
+    },
+    {
       "path": "/2024/11/17/2024-11-16-jam-session-tribut-a-malick",
       "d7": 0,
       "d30": 7,
@@ -1312,13 +1327,6 @@
       "d365": 6
     },
     {
-      "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "d7": 5,
-      "d30": 5,
-      "d90": 5,
-      "d365": 5
-    },
-    {
       "path": "/2026/11/15/2026-11-15-presentaci%C3%B3-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
       "d7": 0,
       "d30": 5,
@@ -1364,6 +1372,13 @@
       "path": "/2025/01/25/2025-01-25-ladies-first-al-sax-o-rama-2025",
       "d7": 0,
       "d30": 2,
+      "d90": 4,
+      "d365": 5
+    },
+    {
+      "path": "/2011/02/18/asturias-tatoo-expo-gijon-2009",
+      "d7": 1,
+      "d30": 1,
       "d90": 4,
       "d365": 5
     },
@@ -1481,7 +1496,7 @@
     },
     {
       "path": "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc",
-      "d7": 4,
+      "d7": 3,
       "d30": 4,
       "d90": 4,
       "d365": 4
@@ -1489,6 +1504,20 @@
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.",
       "d7": 0,
+      "d30": 4,
+      "d90": 4,
+      "d365": 4
+    },
+    {
+      "path": "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges",
+      "d7": 3,
+      "d30": 4,
+      "d90": 4,
+      "d365": 4
+    },
+    {
+      "path": "/2012/01/28/barcelona-tattoo-show-2008",
+      "d7": 3,
       "d30": 4,
       "d90": 4,
       "d365": 4
@@ -1550,13 +1579,6 @@
       "d365": 4
     },
     {
-      "path": "/2011/02/18/asturias-tatoo-expo-gijon-2009",
-      "d7": 0,
-      "d30": 0,
-      "d90": 3,
-      "d365": 4
-    },
-    {
       "path": "/?query-0-page=25",
       "d7": 0,
       "d30": 0,
@@ -1601,7 +1623,7 @@
     {
       "path": "/2012/01/22/placa-angel-pestana-prosperitat-barcelona",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 4
     },
@@ -1677,21 +1699,7 @@
     },
     {
       "path": "/tag/castella",
-      "d7": 1,
-      "d30": 3,
-      "d90": 3,
-      "d365": 3
-    },
-    {
-      "path": "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges",
-      "d7": 2,
-      "d30": 3,
-      "d90": 3,
-      "d365": 3
-    },
-    {
-      "path": "/2012/01/28/barcelona-tattoo-show-2008",
-      "d7": 2,
+      "d7": 0,
       "d30": 3,
       "d90": 3,
       "d365": 3
@@ -1818,6 +1826,13 @@
     {
       "path": "/arxiu/2026",
       "d7": 0,
+      "d30": 1,
+      "d90": 3,
+      "d365": 3
+    },
+    {
+      "path": "/2012/01/28/13-barcelona-tattoo-expo",
+      "d7": 1,
       "d30": 1,
       "d90": 3,
       "d365": 3
@@ -2076,7 +2091,7 @@
     },
     {
       "path": "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba",
-      "d7": 2,
+      "d7": 1,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2288,6 +2303,13 @@
       "path": "/2020/01/29/ricardo-voss",
       "d7": 0,
       "d30": 0,
+      "d90": 2,
+      "d365": 2
+    },
+    {
+      "path": "/2018/11/17/san-xibeco-2018-dissabte",
+      "d7": 1,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2593,13 +2615,6 @@
       "d365": 2
     },
     {
-      "path": "/2012/01/28/13-barcelona-tattoo-expo",
-      "d7": 0,
-      "d30": 0,
-      "d90": 2,
-      "d365": 2
-    },
-    {
       "path": "/arxiu/2010",
       "d7": 1,
       "d30": 1,
@@ -2694,6 +2709,13 @@
       "path": "/2025/12/20/2025-12-19-dani-roto-posa-blues-a-lentrega-de-premis-del-35e-concurs-cordoncillo",
       "d7": 0,
       "d30": 0,
+      "d90": 2,
+      "d365": 2
+    },
+    {
+      "path": "/2024/12/21/2024-12-20-no-somos-amigas-pd-surito",
+      "d7": 1,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2813,14 +2835,14 @@
       "path": "/tag/senderisme",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
       "path": "/tag/ramon-olivares",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3434,7 +3456,7 @@
     },
     {
       "path": "/2011/05/20/nou-graffiti-a-lateneu-popular-de-9-barris",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 2
@@ -3587,6 +3609,69 @@
       "d365": 2
     },
     {
+      "path": "/tag/experiencies/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/lomography-cn-800/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/holga/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2023%2F07%2F10%2F2023-07-09-festival-de-blues-de-barcelona-jam-session-de-clausura-al-castell-de-torre-baro%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/asitic/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2012%2F10%2F28%2Fprosperitat-angel-pestaya%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/chance/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/2884",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2018%2F09%2F24%2Ffestes-de-la-merce-2018%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
       "path": "/tag/supervihvents",
       "d7": 1,
       "d30": 1,
@@ -3721,14 +3806,14 @@
     },
     {
       "path": "/page/95",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/page/94",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -14729,99 +14814,22 @@
       "d30": 1,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/fotografia-narrativa",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/espai-nag",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/pentaxk1000",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/isadora-passos",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/nikon-fm",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/a-contra-blues",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/skate",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/copia-en-paper",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/category/canon-g11",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/musica-analogica-barcelona",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/musica-en-viu",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
-    "inici": 411,
-    "posts": 1293,
+    "inici": 414,
+    "posts": 1311,
     "cerca": 46,
     "arxiu": 39,
-    "page": 90,
+    "page": 93,
     "contact": 17,
     "about": 16,
     "categories": 15,
     "aviso-legal": 13,
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
-    "category": 146,
-    "tag": 1595,
+    "category": 145,
+    "tag": 1590,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -14876,6 +14884,7 @@
     "?query-0-page=13": 2,
     "?query-0-page=16": 2,
     "?query-0-page=9": 2,
+    "wp-json": 4,
     "2015": 5,
     "2022": 4,
     "2014": 13,
@@ -15020,7 +15029,8 @@
       "2026-11-30": 3,
       "2026-12-01": 3,
       "2026-12-02": 4,
-      "2026-12-03": 4
+      "2026-12-03": 4,
+      "2026-12-04": 3
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -15114,18 +15124,11 @@
       "2026-11-20": 1,
       "2026-11-22": 1
     },
-    "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat": {
-      "2026-11-07": 9,
-      "2026-11-08": 14,
-      "2026-11-10": 1,
-      "2026-11-13": 2,
-      "2026-11-14": 2,
-      "2026-11-15": 2,
-      "2026-11-19": 1,
-      "2026-11-20": 1,
-      "2026-11-22": 1,
-      "2026-12-01": 1,
-      "2026-12-02": 1
+    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
+      "2026-12-01": 6,
+      "2026-12-02": 9,
+      "2026-12-03": 18,
+      "2026-12-04": 7
     },
     "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar": {
       "2026-08-19": 6,
@@ -15145,12 +15148,21 @@
       "2026-11-10": 1,
       "2026-11-14": 1,
       "2026-11-15": 1,
-      "2026-11-18": 1
+      "2026-11-18": 1,
+      "2026-12-04": 1
     },
-    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
-      "2026-12-01": 6,
-      "2026-12-02": 9,
-      "2026-12-03": 18
+    "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat": {
+      "2026-11-07": 9,
+      "2026-11-08": 14,
+      "2026-11-10": 1,
+      "2026-11-13": 2,
+      "2026-11-14": 2,
+      "2026-11-15": 2,
+      "2026-11-19": 1,
+      "2026-11-20": 1,
+      "2026-11-22": 1,
+      "2026-12-01": 1,
+      "2026-12-02": 1
     },
     "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral": {
       "2026-09-20": 4,
@@ -15234,7 +15246,8 @@
       "2026-11-18": 1,
       "2026-11-23": 1,
       "2026-11-25": 1,
-      "2026-11-30": 1
+      "2026-11-30": 1,
+      "2026-12-04": 1
     },
     "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar": {
       "2026-09-07": 2,
@@ -15340,6 +15353,22 @@
       "2026-11-17": 2,
       "2026-11-20": 1
     },
+    "/page/3": {
+      "2026-09-20": 1,
+      "2026-09-29": 1,
+      "2026-10-02": 1,
+      "2026-10-05": 1,
+      "2026-10-07": 2,
+      "2026-10-09": 1,
+      "2026-10-20": 1,
+      "2026-10-25": 1,
+      "2026-10-27": 2,
+      "2026-11-09": 1,
+      "2026-11-18": 1,
+      "2026-11-30": 1,
+      "2026-12-03": 1,
+      "2026-12-04": 1
+    },
     "/about": {
       "2026-07-13": 1,
       "2026-08-09": 2,
@@ -15381,21 +15410,6 @@
       "2026-11-08": 1,
       "2026-11-10": 4,
       "2026-11-20": 1,
-      "2026-12-03": 1
-    },
-    "/page/3": {
-      "2026-09-20": 1,
-      "2026-09-29": 1,
-      "2026-10-02": 1,
-      "2026-10-05": 1,
-      "2026-10-07": 2,
-      "2026-10-09": 1,
-      "2026-10-20": 1,
-      "2026-10-25": 1,
-      "2026-10-27": 2,
-      "2026-11-09": 1,
-      "2026-11-18": 1,
-      "2026-11-30": 1,
       "2026-12-03": 1
     },
     "/2026/09/04/2026-09-04-lanomala": {
@@ -15478,14 +15492,6 @@
       "2026-10-27": 1,
       "2026-10-29": 1
     },
-    "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya": {
-      "2026-09-07": 7,
-      "2026-09-09": 1,
-      "2026-09-11": 1,
-      "2026-09-24": 1,
-      "2026-10-02": 1,
-      "2026-10-07": 1
-    },
     "/page/4": {
       "2026-09-20": 1,
       "2026-10-05": 1,
@@ -15495,7 +15501,16 @@
       "2026-10-27": 2,
       "2026-11-09": 1,
       "2026-11-30": 1,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 1
+    },
+    "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya": {
+      "2026-09-07": 7,
+      "2026-09-09": 1,
+      "2026-09-11": 1,
+      "2026-09-24": 1,
+      "2026-10-02": 1,
+      "2026-10-07": 1
     },
     "/page/5": {
       "2026-09-20": 1,
@@ -15629,6 +15644,10 @@
       "2026-10-30": 1,
       "2026-10-31": 1
     },
+    "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls": {
+      "2026-12-03": 5,
+      "2026-12-04": 2
+    },
     "/2024/11/17/2024-11-16-jam-session-tribut-a-malick": {
       "2026-11-11": 7
     },
@@ -15736,9 +15755,6 @@
       "2026-10-26": 1,
       "2026-11-06": 1
     },
-    "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls": {
-      "2026-12-03": 5
-    },
     "/2026/11/15/2026-11-15-presentaci%C3%B3-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.": {
       "2026-11-16": 5
     },
@@ -15780,6 +15796,13 @@
       "2026-08-24": 1,
       "2026-10-07": 2,
       "2026-11-22": 2
+    },
+    "/2011/02/18/asturias-tatoo-expo-gijon-2009": {
+      "2026-08-14": 1,
+      "2026-09-24": 1,
+      "2026-09-29": 1,
+      "2026-10-02": 1,
+      "2026-12-04": 1
     },
     "/?query-0-page=10": {
       "2026-08-13": 5
@@ -15867,6 +15890,18 @@
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.": {
       "2026-11-15": 4
     },
+    "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges": {
+      "2026-11-10": 1,
+      "2026-11-29": 1,
+      "2026-12-01": 1,
+      "2026-12-04": 1
+    },
+    "/2012/01/28/barcelona-tattoo-show-2008": {
+      "2026-11-10": 1,
+      "2026-11-29": 1,
+      "2026-12-01": 1,
+      "2026-12-04": 1
+    },
     "/2025/04/07/2025-04-06-barcelona-big-blues-band-feat-noa-vd": {
       "2026-10-15": 1,
       "2026-10-18": 1,
@@ -15908,12 +15943,6 @@
       "2026-08-17": 1,
       "2026-09-01": 2,
       "2026-09-10": 1
-    },
-    "/2011/02/18/asturias-tatoo-expo-gijon-2009": {
-      "2026-08-14": 1,
-      "2026-09-24": 1,
-      "2026-09-29": 1,
-      "2026-10-02": 1
     },
     "/?query-0-page=25": {
       "2026-08-13": 2,
@@ -16008,16 +16037,6 @@
       "2026-11-22": 1,
       "2026-11-27": 1
     },
-    "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges": {
-      "2026-11-10": 1,
-      "2026-11-29": 1,
-      "2026-12-01": 1
-    },
-    "/2012/01/28/barcelona-tattoo-show-2008": {
-      "2026-11-10": 1,
-      "2026-11-29": 1,
-      "2026-12-01": 1
-    },
     "/page/6": {
       "2026-11-09": 1,
       "2026-11-30": 1,
@@ -16104,6 +16123,11 @@
       "2026-10-07": 1,
       "2026-10-20": 1,
       "2026-11-10": 1
+    },
+    "/2012/01/28/13-barcelona-tattoo-expo": {
+      "2026-10-03": 1,
+      "2026-10-29": 1,
+      "2026-12-04": 1
     },
     "/tag/straperlo-band": {
       "2026-10-02": 1,
@@ -16383,6 +16407,10 @@
     "/2020/01/29/ricardo-voss": {
       "2026-11-02": 2
     },
+    "/2018/11/17/san-xibeco-2018-dissabte": {
+      "2026-11-01": 1,
+      "2026-12-04": 1
+    },
     "/2026/10/24/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile": {
       "2026-10-25": 1,
       "2026-10-26": 1
@@ -16554,10 +16582,6 @@
       "2026-10-07": 1,
       "2026-11-10": 1
     },
-    "/2012/01/28/13-barcelona-tattoo-expo": {
-      "2026-10-03": 1,
-      "2026-10-29": 1
-    },
     "/arxiu/2010": {
       "2026-10-02": 1,
       "2026-11-28": 1
@@ -16613,6 +16637,10 @@
     "/2025/12/20/2025-12-19-dani-roto-posa-blues-a-lentrega-de-premis-del-35e-concurs-cordoncillo": {
       "2026-09-29": 1,
       "2026-10-11": 1
+    },
+    "/2024/12/21/2024-12-20-no-somos-amigas-pd-surito": {
+      "2026-09-29": 1,
+      "2026-12-04": 1
     },
     "/2021/12/17/2021-12-16-trofeus-juan-sin-sangre-per-9-barris-imatge": {
       "2026-09-27": 1,
@@ -17066,6 +17094,33 @@
     "/tag/berta-cots": {
       "2026-07-07": 1,
       "2026-10-20": 1
+    },
+    "/tag/experiencies/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/lomography-cn-800/feed": {
+      "2026-12-04": 1
+    },
+    "/tag/holga/feed": {
+      "2026-12-04": 1
+    },
+    "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2023%2F07%2F10%2F2023-07-09-festival-de-blues-de-barcelona-jam-session-de-clausura-al-castell-de-torre-baro%2F": {
+      "2026-12-04": 1
+    },
+    "/tag/asitic/feed": {
+      "2026-12-04": 1
+    },
+    "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2012%2F10%2F28%2Fprosperitat-angel-pestaya%2F": {
+      "2026-12-04": 1
+    },
+    "/tag/chance/feed": {
+      "2026-12-04": 1
+    },
+    "/wp-json/wp/v2/posts/2884": {
+      "2026-12-04": 1
+    },
+    "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2018%2F09%2F24%2Ffestes-de-la-merce-2018%2F": {
+      "2026-12-04": 1
     },
     "/tag/supervihvents": {
       "2026-12-03": 1
@@ -21842,39 +21897,6 @@
     },
     "/tag/conferencia": {
       "2026-11-10": 1
-    },
-    "/tag/fotografia-narrativa": {
-      "2026-11-10": 1
-    },
-    "/tag/espai-nag": {
-      "2026-11-10": 1
-    },
-    "/tag/pentaxk1000": {
-      "2026-11-10": 1
-    },
-    "/tag/isadora-passos": {
-      "2026-11-10": 1
-    },
-    "/tag/nikon-fm": {
-      "2026-11-10": 1
-    },
-    "/tag/a-contra-blues": {
-      "2026-11-10": 1
-    },
-    "/tag/skate": {
-      "2026-11-10": 1
-    },
-    "/tag/copia-en-paper": {
-      "2026-11-10": 1
-    },
-    "/category/canon-g11": {
-      "2026-11-10": 1
-    },
-    "/tag/musica-analogica-barcelona": {
-      "2026-11-10": 1
-    },
-    "/tag/musica-en-viu": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -21916,7 +21938,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1467,
+      "2026-11-10": 1457,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -21928,7 +21950,9 @@
       "2026-11-27": 1,
       "2026-11-29": 6,
       "2026-11-30": 1,
-      "2026-12-03": 2
+      "2026-12-03": 2,
+      "2026-12-04": 4,
+      "2026-12-05": 1
     },
     "posts": {
       "2026-07-07": 16,
@@ -22009,7 +22033,7 @@
       "2026-09-26": 5,
       "2026-09-27": 5,
       "2026-09-28": 4,
-      "2026-09-29": 20,
+      "2026-09-29": 21,
       "2026-09-30": 5,
       "2026-10-01": 4,
       "2026-10-02": 9,
@@ -22042,7 +22066,7 @@
       "2026-10-29": 7,
       "2026-10-30": 2,
       "2026-10-31": 12,
-      "2026-11-01": 5,
+      "2026-11-01": 6,
       "2026-11-02": 3,
       "2026-11-03": 8,
       "2026-11-04": 2,
@@ -22073,7 +22097,8 @@
       "2026-11-30": 3,
       "2026-12-01": 17,
       "2026-12-02": 13,
-      "2026-12-03": 28
+      "2026-12-03": 28,
+      "2026-12-04": 16
     },
     "inici": {
       "2026-07-07": 5,
@@ -22204,7 +22229,8 @@
       "2026-11-30": 3,
       "2026-12-01": 3,
       "2026-12-02": 4,
-      "2026-12-03": 4
+      "2026-12-03": 4,
+      "2026-12-04": 3
     },
     "category": {
       "2026-08-13": 69,
@@ -22219,7 +22245,7 @@
       "2026-10-11": 1,
       "2026-10-25": 1,
       "2026-11-07": 1,
-      "2026-11-10": 45,
+      "2026-11-10": 44,
       "2026-11-15": 1,
       "2026-11-17": 1,
       "2026-11-19": 1,
@@ -22251,7 +22277,8 @@
       "2026-11-26": 1,
       "2026-11-27": 2,
       "2026-11-30": 6,
-      "2026-12-03": 12
+      "2026-12-03": 12,
+      "2026-12-04": 3
     },
     "cerca": {
       "2026-07-07": 1,
@@ -22458,6 +22485,9 @@
       "2026-07-12": 1,
       "2026-07-18": 2
     },
+    "wp-json": {
+      "2026-12-04": 4
+    },
     "2022": {
       "2026-11-11": 1,
       "2026-11-12": 3
@@ -22638,16 +22668,16 @@
       "count": 41
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "count": 35
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 40
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
-      "count": 35
+      "count": 36
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 33
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
+      "count": 35
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -22690,17 +22720,17 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3335
+      "count": 3358
     },
     {
       "name": "Firefox",
       "id": "Firefox",
-      "count": 646
+      "count": 648
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 630
+      "count": 632
     },
     {
       "name": "Desconegut",
@@ -22717,7 +22747,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1710
+      "count": 1725
     },
     {
       "name": "macOS",
@@ -22727,17 +22757,17 @@
     {
       "name": "Linux",
       "id": "Linux",
-      "count": 469
+      "count": 470
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 467
+      "count": 469
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 455
+      "count": 464
     },
     {
       "name": "Desconegut",
@@ -22749,12 +22779,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2939
+      "count": 2955
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 896
+      "count": 907
     },
     {
       "name": "desktophd",
@@ -22776,7 +22806,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 1989
+      "count": 2000
     },
     {
       "name": "Seychelles",
@@ -22786,7 +22816,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 500
+      "count": 505
     },
     {
       "name": "Singapore",
@@ -22796,7 +22826,7 @@
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 107
+      "count": 109
     },
     {
       "name": "Pakistan",
@@ -22834,14 +22864,14 @@
       "count": 52
     },
     {
+      "name": "United Kingdom",
+      "id": "GB",
+      "count": 45
+    },
+    {
       "name": "Nigeria",
       "id": "NG",
       "count": 44
-    },
-    {
-      "name": "United Kingdom",
-      "id": "GB",
-      "count": 43
     },
     {
       "name": "Mexico",
@@ -22853,12 +22883,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2899
+      "count": 2918
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 217
+      "count": 220
     },
     {
       "name": "9barrisimatge.org",
@@ -22873,12 +22903,12 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 38
+      "count": 39
     },
     {
       "name": "pocallum.cat",
       "id": "pocallum.cat",
-      "count": 29
+      "count": 32
     },
     {
       "name": "ig",
