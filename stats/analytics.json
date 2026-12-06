@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T09:05:53.817586Z",
+  "generated": "2026-12-06T00:06:39.663687Z",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-05"
+    "start": "2025-12-06",
+    "end": "2026-12-06"
   },
-  "total": 3959,
+  "total": 3970,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1525
+      "count": 1502
     },
     {
       "date": "2026-11-11",
@@ -609,13 +609,17 @@
     },
     {
       "date": "2026-12-05",
+      "count": 34
+    },
+    {
+      "date": "2026-12-06",
       "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 414
+      "count": 415
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -630,12 +634,12 @@
       "count": 46
     },
     {
-      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 41
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 43
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 40
+      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
+      "count": 41
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
@@ -778,6 +782,10 @@
       "count": 10
     },
     {
+      "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
+      "count": 9
+    },
+    {
       "path": "/2026/10/26/2026-10-24-10-anys-de-date-una-huerta",
       "count": 9
     },
@@ -808,10 +816,6 @@
     {
       "path": "/2026/10/25/2026-10-24-ciutat-flamenco-yoel-vargas-%C3%B3bito",
       "count": 8
-    },
-    {
-      "path": "/2026/10/09/2026-10-08-renovaci%C3%B3-de-lart-urb%C3%A0-a-la-nau-bostik",
-      "count": 8
     }
   ],
   "hits_windows": [
@@ -820,13 +824,13 @@
       "d7": 20,
       "d30": 58,
       "d90": 284,
-      "d365": 414
+      "d365": 415
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
       "d7": 0,
       "d30": 0,
-      "d90": 8,
+      "d90": 7,
       "d365": 86
     },
     {
@@ -838,10 +842,17 @@
     },
     {
       "path": "/cerca",
-      "d7": 2,
+      "d7": 1,
       "d30": 9,
-      "d90": 34,
+      "d90": 33,
       "d365": 46
+    },
+    {
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "d7": 43,
+      "d30": 43,
+      "d90": 43,
+      "d365": 43
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -849,13 +860,6 @@
       "d30": 41,
       "d90": 41,
       "d365": 41
-    },
-    {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 40,
-      "d30": 40,
-      "d90": 40,
-      "d365": 40
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
@@ -894,7 +898,7 @@
     },
     {
       "path": "/arxiu",
-      "d7": 2,
+      "d7": 1,
       "d30": 6,
       "d90": 25,
       "d365": 25
@@ -1103,6 +1107,13 @@
       "d365": 10
     },
     {
+      "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
+      "d7": 9,
+      "d30": 9,
+      "d90": 9,
+      "d365": 9
+    },
+    {
       "path": "/2026/10/26/2026-10-24-10-anys-de-date-una-huerta",
       "d7": 0,
       "d30": 2,
@@ -1118,7 +1129,7 @@
     },
     {
       "path": "/2026/06/27/2026-06-22a25-barcelona-big-blues-band-al-beatgarden-studios",
-      "d7": 2,
+      "d7": 1,
       "d30": 2,
       "d90": 8,
       "d365": 9
@@ -1134,7 +1145,7 @@
       "path": "/2026/06/28/2026-06-27-44a-la-cultura-va-de-festa",
       "d7": 1,
       "d30": 1,
-      "d90": 4,
+      "d90": 3,
       "d365": 9
     },
     {
@@ -1201,13 +1212,6 @@
       "d365": 8
     },
     {
-      "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "d7": 7,
-      "d30": 7,
-      "d90": 7,
-      "d365": 7
-    },
-    {
       "path": "/2024/11/17/2024-11-16-jam-session-tribut-a-malick",
       "d7": 0,
       "d30": 7,
@@ -1231,7 +1235,7 @@
     {
       "path": "/2026/10/03/2026-11-06-quasi-sis-anys-retratant-el-blues-presentem-40-anys-de-blues-a-barcelona",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 7,
       "d365": 7
     },
@@ -1240,6 +1244,13 @@
       "d7": 0,
       "d30": 1,
       "d90": 7,
+      "d365": 7
+    },
+    {
+      "path": "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla",
+      "d7": 1,
+      "d30": 2,
+      "d90": 6,
       "d365": 7
     },
     {
@@ -1306,17 +1317,10 @@
       "d365": 6
     },
     {
-      "path": "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla",
-      "d7": 0,
-      "d30": 1,
-      "d90": 5,
-      "d365": 6
-    },
-    {
       "path": "/2026/07/20/revivint-la-vella-woody-cam",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 6
     },
     {
@@ -1705,6 +1709,13 @@
       "d365": 3
     },
     {
+      "path": "/page/14",
+      "d7": 2,
+      "d30": 3,
+      "d90": 3,
+      "d365": 3
+    },
+    {
       "path": "/page/6",
       "d7": 2,
       "d30": 3,
@@ -1761,9 +1772,30 @@
       "d365": 3
     },
     {
+      "path": "/2011/05/06/video-assaig-de-la-barcelona-big-blues-band",
+      "d7": 2,
+      "d30": 2,
+      "d90": 3,
+      "d365": 3
+    },
+    {
       "path": "/2011/04/07/assaig-de-la-barcelona-big-blues-band",
       "d7": 1,
       "d30": 1,
+      "d90": 3,
+      "d365": 3
+    },
+    {
+      "path": "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues",
+      "d7": 2,
+      "d30": 2,
+      "d90": 3,
+      "d365": 3
+    },
+    {
+      "path": "/2011/02/07/9binblack-barcelona-big-blues-band-amb-mark-t",
+      "d7": 2,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
@@ -1904,7 +1936,7 @@
       "path": "/2026/09/04/2026-08-22-te-v-1009",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 3
     },
     {
@@ -2091,7 +2123,7 @@
     },
     {
       "path": "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2197,13 +2229,6 @@
     {
       "path": "/2020/11/12/alfonso-de-castro",
       "d7": 0,
-      "d30": 2,
-      "d90": 2,
-      "d365": 2
-    },
-    {
-      "path": "/page/14",
-      "d7": 1,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2475,27 +2500,6 @@
       "d365": 2
     },
     {
-      "path": "/2011/05/06/video-assaig-de-la-barcelona-big-blues-band",
-      "d7": 1,
-      "d30": 1,
-      "d90": 2,
-      "d365": 2
-    },
-    {
-      "path": "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues",
-      "d7": 1,
-      "d30": 1,
-      "d90": 2,
-      "d365": 2
-    },
-    {
-      "path": "/2011/02/07/9binblack-barcelona-big-blues-band-amb-mark-t",
-      "d7": 1,
-      "d30": 1,
-      "d90": 2,
-      "d365": 2
-    },
-    {
       "path": "/2014/12/24/taboo-a-lapolo-amb-la-barcelona-big-blues-band",
       "d7": 1,
       "d30": 1,
@@ -2616,7 +2620,7 @@
     },
     {
       "path": "/arxiu/2010",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 2
@@ -2827,7 +2831,7 @@
     {
       "path": "/2026/02/21/2026-02-20-nou-barris-naits-the-capaces-elektra",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -3609,6 +3613,167 @@
       "d365": 2
     },
     {
+      "path": "/tag/9bacullorg/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/canbast/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/anormanas/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/page/203",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/fotografia-moguda/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/categories/1023",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/32788",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/paisatge-fotografic/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/tags/1127",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/6654",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/pati-band/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/capibola-blues/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/blancinegre/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/762",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/4520",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/posts/2559",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/wp/v2/categories/986",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2024%2F09%2F28%2F2024-09-28-vermutsical-al-casal-de-barri-de-prosperitat-improviciados%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/casal-de-barri-de-prosperitat/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2025%2F03%2F03%2F2025-03-01-rua-de-carnestoltes-a-nou-barris%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2011%2F07%2F01%2Ffotos-dun-embaras%2F",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/mambojambo/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/circus-circuli/feed",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
       "path": "/tag/experiencies/feed",
       "d7": 1,
       "d30": 1,
@@ -3785,21 +3950,21 @@
     },
     {
       "path": "/2010/12/30/concert-solidari-la-nit-dels-innocents",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2010/12/21/molt-aviat-les-fotografies-dels-premis-de-cir",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2010/12/23/cartelleria-i-cds",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -14653,175 +14818,14 @@
       "d30": 1,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/jazz-2026",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/120-film",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/arxiu-musical",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/can",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/fotoperiodisme-internacional",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/esdeveniment-cerveser",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/manual",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/festes-nou-barris",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/cuina",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/cultura-ballroom",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/festivadejazzdebarcleona",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/blues-station",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/ciutat",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/capibila-blues",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/day",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/estany-de-dellui",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/dj-owey",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/fotoperiodisme-musical",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/espacioharleydavidsonbcn",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/maquinaria-de-cafe",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/nit-de-la-llum",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/kiss",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/conferencia",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
-    "inici": 414,
-    "posts": 1311,
+    "inici": 415,
+    "posts": 1320,
     "cerca": 46,
     "arxiu": 39,
-    "page": 93,
+    "page": 95,
     "contact": 17,
     "about": 16,
     "categories": 15,
@@ -14829,7 +14833,7 @@
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
     "category": 145,
-    "tag": 1590,
+    "tag": 1578,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -14884,7 +14888,7 @@
     "?query-0-page=13": 2,
     "?query-0-page=16": 2,
     "?query-0-page=9": 2,
-    "wp-json": 4,
+    "wp-json": 15,
     "2015": 5,
     "2022": 4,
     "2014": 13,
@@ -15030,7 +15034,8 @@
       "2026-12-01": 3,
       "2026-12-02": 4,
       "2026-12-03": 4,
-      "2026-12-04": 3
+      "2026-12-04": 3,
+      "2026-12-05": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -15115,6 +15120,13 @@
       "2026-11-28": 1,
       "2026-11-29": 1
     },
+    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
+      "2026-12-01": 6,
+      "2026-12-02": 9,
+      "2026-12-03": 18,
+      "2026-12-04": 7,
+      "2026-12-05": 3
+    },
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.": {
       "2026-11-15": 12,
       "2026-11-16": 19,
@@ -15123,12 +15135,6 @@
       "2026-11-19": 1,
       "2026-11-20": 1,
       "2026-11-22": 1
-    },
-    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
-      "2026-12-01": 6,
-      "2026-12-02": 9,
-      "2026-12-03": 18,
-      "2026-12-04": 7
     },
     "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar": {
       "2026-08-19": 6,
@@ -15545,6 +15551,11 @@
       "2026-09-15": 1,
       "2026-10-04": 1
     },
+    "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls": {
+      "2026-12-03": 5,
+      "2026-12-04": 2,
+      "2026-12-05": 2
+    },
     "/2026/10/26/2026-10-24-10-anys-de-date-una-huerta": {
       "2026-10-25": 1,
       "2026-10-26": 5,
@@ -15644,10 +15655,6 @@
       "2026-10-30": 1,
       "2026-10-31": 1
     },
-    "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls": {
-      "2026-12-03": 5,
-      "2026-12-04": 2
-    },
     "/2024/11/17/2024-11-16-jam-session-tribut-a-malick": {
       "2026-11-11": 7
     },
@@ -15677,6 +15684,14 @@
       "2026-09-25": 1,
       "2026-10-11": 1,
       "2026-11-09": 1
+    },
+    "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla": {
+      "2026-07-23": 1,
+      "2026-09-28": 1,
+      "2026-10-21": 1,
+      "2026-10-25": 2,
+      "2026-11-22": 1,
+      "2026-12-06": 1
     },
     "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona": {
       "2026-10-27": 1,
@@ -15733,13 +15748,6 @@
       "2026-08-10": 3,
       "2026-08-11": 2,
       "2026-08-16": 1
-    },
-    "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla": {
-      "2026-07-23": 1,
-      "2026-09-28": 1,
-      "2026-10-21": 1,
-      "2026-10-25": 2,
-      "2026-11-22": 1
     },
     "/2026/07/20/revivint-la-vella-woody-cam": {
       "2026-07-20": 2,
@@ -16037,6 +16045,11 @@
       "2026-11-22": 1,
       "2026-11-27": 1
     },
+    "/page/14": {
+      "2026-11-09": 1,
+      "2026-12-03": 1,
+      "2026-12-05": 1
+    },
     "/page/6": {
       "2026-11-09": 1,
       "2026-11-30": 1,
@@ -16075,10 +16088,25 @@
       "2026-11-07": 1,
       "2026-11-29": 1
     },
+    "/2011/05/06/video-assaig-de-la-barcelona-big-blues-band": {
+      "2026-10-15": 1,
+      "2026-11-29": 1,
+      "2026-12-05": 1
+    },
     "/2011/04/07/assaig-de-la-barcelona-big-blues-band": {
       "2026-10-15": 1,
       "2026-10-31": 1,
       "2026-11-29": 1
+    },
+    "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues": {
+      "2026-10-15": 1,
+      "2026-11-29": 1,
+      "2026-12-05": 1
+    },
+    "/2011/02/07/9binblack-barcelona-big-blues-band-amb-mark-t": {
+      "2026-10-15": 1,
+      "2026-11-29": 1,
+      "2026-12-05": 1
     },
     "/2014/05/01/barcelona-big-blues-band-tercer-dia-a-lestudi": {
       "2026-10-15": 1,
@@ -16348,10 +16376,6 @@
     "/2020/11/12/alfonso-de-castro": {
       "2026-11-10": 2
     },
-    "/page/14": {
-      "2026-11-09": 1,
-      "2026-12-03": 1
-    },
     "/page/13": {
       "2026-11-09": 1,
       "2026-12-03": 1
@@ -16500,18 +16524,6 @@
       "2026-10-20": 1
     },
     "/2012/01/28/barcelona-blues-big-band-a-la-placa-reial": {
-      "2026-10-15": 1,
-      "2026-11-29": 1
-    },
-    "/2011/05/06/video-assaig-de-la-barcelona-big-blues-band": {
-      "2026-10-15": 1,
-      "2026-11-29": 1
-    },
-    "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues": {
-      "2026-10-15": 1,
-      "2026-11-29": 1
-    },
-    "/2011/02/07/9binblack-barcelona-big-blues-band-amb-mark-t": {
       "2026-10-15": 1,
       "2026-11-29": 1
     },
@@ -17094,6 +17106,75 @@
     "/tag/berta-cots": {
       "2026-07-07": 1,
       "2026-10-20": 1
+    },
+    "/tag/9bacullorg/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/canbast/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/anormanas/feed": {
+      "2026-12-05": 1
+    },
+    "/page/203": {
+      "2026-12-05": 1
+    },
+    "/tag/fotografia-moguda/feed": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/categories/1023": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/posts/32788": {
+      "2026-12-05": 1
+    },
+    "/tag/paisatge-fotografic/feed": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/tags/1127": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/posts/6654": {
+      "2026-12-05": 1
+    },
+    "/tag/pati-band/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/capibola-blues/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/blancinegre/feed": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/posts/762": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/posts/4520": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/posts/2559": {
+      "2026-12-05": 1
+    },
+    "/wp-json/wp/v2/categories/986": {
+      "2026-12-05": 1
+    },
+    "/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.pocallum.cat%2F2024%2F09%2F28%2F2024-09-28-vermutsical-al-casal-de-barri-de-prosperitat-improviciados%2F": {
+      "2026-12-05": 1
+    },
+    "/tag/casal-de-barri-de-prosperitat/feed": {
+      "2026-12-05": 1
+    },
+    "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2025%2F03%2F03%2F2025-03-01-rua-de-carnestoltes-a-nou-barris%2F": {
+      "2026-12-05": 1
+    },
+    "/wp-json/oembed/1.0/embed?format=xml&url=https%3A%2F%2Fblog.pocallum.cat%2F2011%2F07%2F01%2Ffotos-dun-embaras%2F": {
+      "2026-12-05": 1
+    },
+    "/tag/mambojambo/feed": {
+      "2026-12-05": 1
+    },
+    "/tag/circus-circuli/feed": {
+      "2026-12-05": 1
     },
     "/tag/experiencies/feed": {
       "2026-12-05": 1
@@ -21828,75 +21909,6 @@
     },
     "/tag/centre-cultural": {
       "2026-11-10": 1
-    },
-    "/tag/jazz-2026": {
-      "2026-11-10": 1
-    },
-    "/tag/120-film": {
-      "2026-11-10": 1
-    },
-    "/tag/arxiu-musical": {
-      "2026-11-10": 1
-    },
-    "/tag/can": {
-      "2026-11-10": 1
-    },
-    "/tag/fotoperiodisme-internacional": {
-      "2026-11-10": 1
-    },
-    "/tag/esdeveniment-cerveser": {
-      "2026-11-10": 1
-    },
-    "/tag/manual": {
-      "2026-11-10": 1
-    },
-    "/tag/festes-nou-barris": {
-      "2026-11-10": 1
-    },
-    "/tag/cuina": {
-      "2026-11-10": 1
-    },
-    "/tag/cultura-ballroom": {
-      "2026-11-10": 1
-    },
-    "/tag/festivadejazzdebarcleona": {
-      "2026-11-10": 1
-    },
-    "/tag/blues-station": {
-      "2026-11-10": 1
-    },
-    "/tag/ciutat": {
-      "2026-11-10": 1
-    },
-    "/tag/capibila-blues": {
-      "2026-11-10": 1
-    },
-    "/tag/day": {
-      "2026-11-10": 1
-    },
-    "/tag/estany-de-dellui": {
-      "2026-11-10": 1
-    },
-    "/tag/dj-owey": {
-      "2026-11-10": 1
-    },
-    "/tag/fotoperiodisme-musical": {
-      "2026-11-10": 1
-    },
-    "/tag/espacioharleydavidsonbcn": {
-      "2026-11-10": 1
-    },
-    "/tag/maquinaria-de-cafe": {
-      "2026-11-10": 1
-    },
-    "/tag/nit-de-la-llum": {
-      "2026-11-10": 1
-    },
-    "/tag/kiss": {
-      "2026-11-10": 1
-    },
-    "/tag/conferencia": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -21938,7 +21950,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1457,
+      "2026-11-10": 1434,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -21952,7 +21964,7 @@
       "2026-11-30": 1,
       "2026-12-03": 2,
       "2026-12-04": 4,
-      "2026-12-05": 1
+      "2026-12-05": 12
     },
     "posts": {
       "2026-07-07": 16,
@@ -22098,7 +22110,9 @@
       "2026-12-01": 17,
       "2026-12-02": 13,
       "2026-12-03": 28,
-      "2026-12-04": 16
+      "2026-12-04": 16,
+      "2026-12-05": 8,
+      "2026-12-06": 1
     },
     "inici": {
       "2026-07-07": 5,
@@ -22230,7 +22244,8 @@
       "2026-12-01": 3,
       "2026-12-02": 4,
       "2026-12-03": 4,
-      "2026-12-04": 3
+      "2026-12-04": 3,
+      "2026-12-05": 1
     },
     "category": {
       "2026-08-13": 69,
@@ -22278,7 +22293,8 @@
       "2026-11-27": 2,
       "2026-11-30": 6,
       "2026-12-03": 12,
-      "2026-12-04": 3
+      "2026-12-04": 3,
+      "2026-12-05": 2
     },
     "cerca": {
       "2026-07-07": 1,
@@ -22383,6 +22399,10 @@
       "2026-11-20": 1,
       "2026-12-03": 1
     },
+    "wp-json": {
+      "2026-12-04": 4,
+      "2026-12-05": 11
+    },
     "aviso-legal": {
       "2026-08-09": 2,
       "2026-08-13": 4,
@@ -22484,9 +22504,6 @@
       "2026-07-10": 1,
       "2026-07-12": 1,
       "2026-07-18": 2
-    },
-    "wp-json": {
-      "2026-12-04": 4
     },
     "2022": {
       "2026-11-11": 1,
@@ -22664,12 +22681,12 @@
       "count": 49
     },
     {
-      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 41
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 43
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 40
+      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
+      "count": 41
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
@@ -22720,7 +22737,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3369
+      "count": 3383
     },
     {
       "name": "Firefox",
@@ -22730,7 +22747,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 632
+      "count": 641
     },
     {
       "name": "Desconegut",
@@ -22747,22 +22764,22 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1736
+      "count": 1747
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1515
+      "count": 1518
+    },
+    {
+      "name": "iOS",
+      "id": "iOS",
+      "count": 478
     },
     {
       "name": "Linux",
       "id": "Linux",
       "count": 470
-    },
-    {
-      "name": "iOS",
-      "id": "iOS",
-      "count": 469
     },
     {
       "name": "Android",
@@ -22779,12 +22796,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2966
+      "count": 2980
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 907
+      "count": 916
     },
     {
       "name": "desktophd",
@@ -22806,7 +22823,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2000
+      "count": 2010
     },
     {
       "name": "Seychelles",
@@ -22816,7 +22833,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 510
+      "count": 515
     },
     {
       "name": "Singapore",
@@ -22826,7 +22843,7 @@
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 112
+      "count": 113
     },
     {
       "name": "Pakistan",
@@ -22836,7 +22853,7 @@
     {
       "name": "Argentina",
       "id": "AR",
-      "count": 85
+      "count": 86
     },
     {
       "name": "Bangladesh",
@@ -22846,17 +22863,17 @@
     {
       "name": "Colombia",
       "id": "CO",
-      "count": 59
+      "count": 60
     },
     {
       "name": "Vietnam",
       "id": "VN",
-      "count": 59
+      "count": 60
     },
     {
       "name": "India",
       "id": "IN",
-      "count": 56
+      "count": 57
     },
     {
       "name": "South Africa",
@@ -22866,7 +22883,7 @@
     {
       "name": "United Kingdom",
       "id": "GB",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Nigeria",
@@ -22883,7 +22900,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2918
+      "count": 2943
     },
     {
       "name": "Google",
@@ -22913,7 +22930,7 @@
     {
       "name": "ig",
       "id": "ig",
-      "count": 25
+      "count": 26
     },
     {
       "name": "l.instagram.com",
@@ -22921,14 +22938,14 @@
       "count": 21
     },
     {
-      "name": "barcelonabigbluesband.com",
-      "id": "barcelonabigbluesband.com",
+      "name": "ivankovacevic.com",
+      "id": "ivankovacevic.com",
       "count": 13
     },
     {
-      "name": "ivankovacevic.com",
-      "id": "ivankovacevic.com",
-      "count": 10
+      "name": "barcelonabigbluesband.com",
+      "id": "barcelonabigbluesband.com",
+      "count": 13
     }
   ]
 }
