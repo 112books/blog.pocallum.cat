@@ -1,16 +1,21 @@
 ---
-title: "1420 – HolgaWPC – Fuji T-64 a Punta Turment, Costa Brava"
+title: 1420 – HolgaWPC – Fuji T-64 a Punta Turment, Costa Brava
 date: 2015-08-12
-slug: "1420-holgawpc-fuji-t-64-a-punta-turment-costa-brava-2"
-categories: 
-  - "fotografia-estenopeica"
-  - "holga-wpc"
-author: "fatmin"
+slug: 1420-holgawpc-fuji-t-64-a-punta-turment-costa-brava-2
+categories:
+  - fotografia-estenopeica
+  - holga-wpc
 tags: []
-# Migrat de https://linuxbcn.org/1420-holgawpc-fuji-t-64-a-punta-turment-costa-brava-2/
+thumbnail: /media/1420 - HolgaWPC - FujiT4001.jpg
+thumbnail_alt: ''
+image: /media/1420 - HolgaWPC - FujiT4001.jpg
+image_alt: ''
+album_url: https://photos.app.goo.gl/1GrV7P4udbRyQJ1d6
+draft: false
+author: fatmin
+noindex: false
+title-seo: ''
+description: ''
 ---
 
-|  |
-| --- |
-|  |
-| De [1420 – HolgaWPC – FujiT64](https://picasaweb.google.com/103138221614479310970/1420HolgaWPCFujiT64?authuser=0&feat=embedwebsite) |
+| \n De [1420 – HolgaWPC – FujiT64](https://photos.app.goo.gl/1GrV7P4udbRyQJ1d6) |
