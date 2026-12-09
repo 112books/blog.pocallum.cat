@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08T20:29:14.143519Z",
+  "generated": "2026-12-09T05:47:19.015766Z",
   "period": {
-    "start": "2025-12-08",
-    "end": "2026-12-08"
+    "start": "2025-12-09",
+    "end": "2026-12-09"
   },
-  "total": 3979,
+  "total": 3987,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1498
+      "count": 1491
     },
     {
       "date": "2026-11-11",
@@ -618,12 +618,16 @@
     {
       "date": "2026-12-07",
       "count": 10
+    },
+    {
+      "date": "2026-12-08",
+      "count": 15
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 418
+      "count": 419
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -635,11 +639,11 @@
     },
     {
       "path": "/cerca",
-      "count": 46
+      "count": 47
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 44
+      "count": 45
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -734,6 +738,10 @@
       "count": 15
     },
     {
+      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
+      "count": 15
+    },
+    {
       "path": "/2026/07/06/2026-07-04-24e-festival-de-blues-de-barcelona",
       "count": 15
     },
@@ -743,10 +751,6 @@
     },
     {
       "path": "/2026/09/01/2026-08-26-aiguestortes-de-dellui-a-lestany-llong-fugint-de-la-calor-estival",
-      "count": 14
-    },
-    {
-      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
       "count": 14
     },
     {
@@ -798,6 +802,10 @@
       "count": 9
     },
     {
+      "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
+      "count": 9
+    },
+    {
       "path": "/2026/06/27/2026-06-22a25-barcelona-big-blues-band-al-beatgarden-studios",
       "count": 9
     },
@@ -816,19 +824,15 @@
     {
       "path": "/2026/10/27/2026-10-25-21%C3%A8-festival-de-sopes-del-m%C3%B3n-mundial-de-nou-barris",
       "count": 8
-    },
-    {
-      "path": "/2026/10/25/2026-10-24-ciutat-flamenco-yoel-vargas-%C3%B3bito",
-      "count": 8
     }
   ],
   "hits_windows": [
     {
       "path": "/",
-      "d7": 18,
-      "d30": 54,
-      "d90": 280,
-      "d365": 418
+      "d7": 16,
+      "d30": 53,
+      "d90": 277,
+      "d365": 419
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -839,24 +843,24 @@
     },
     {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 10,
       "d365": 49
     },
     {
       "path": "/cerca",
-      "d7": 0,
-      "d30": 8,
-      "d90": 33,
-      "d365": 46
+      "d7": 1,
+      "d30": 9,
+      "d90": 34,
+      "d365": 47
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 44,
-      "d30": 44,
-      "d90": 44,
-      "d365": 44
+      "d7": 39,
+      "d30": 45,
+      "d90": 45,
+      "d365": 45
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -874,8 +878,8 @@
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "d7": 2,
-      "d30": 26,
+      "d7": 1,
+      "d30": 12,
       "d90": 35,
       "d365": 35
     },
@@ -889,7 +893,7 @@
     {
       "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 28,
       "d365": 28
     },
@@ -902,8 +906,8 @@
     },
     {
       "path": "/arxiu",
-      "d7": 1,
-      "d30": 5,
+      "d7": 0,
+      "d30": 4,
       "d90": 25,
       "d365": 25
     },
@@ -918,7 +922,7 @@
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 15,
+      "d90": 13,
       "d365": 22
     },
     {
@@ -953,7 +957,7 @@
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
       "d7": 0,
       "d30": 3,
-      "d90": 10,
+      "d90": 9,
       "d365": 17
     },
     {
@@ -1001,14 +1005,14 @@
     {
       "path": "/2026/10/24/t%C3%ADtol-2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile",
       "d7": 0,
-      "d30": 3,
+      "d30": 1,
       "d90": 15,
       "d365": 15
     },
     {
       "path": "/categories",
       "d7": 1,
-      "d30": 7,
+      "d30": 6,
       "d90": 15,
       "d365": 15
     },
@@ -1017,6 +1021,13 @@
       "d7": 0,
       "d30": 3,
       "d90": 10,
+      "d365": 15
+    },
+    {
+      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
+      "d7": 1,
+      "d30": 1,
+      "d90": 2,
       "d365": 15
     },
     {
@@ -1037,14 +1048,7 @@
       "path": "/2026/09/01/2026-08-26-aiguestortes-de-dellui-a-lestany-llong-fugint-de-la-calor-estival",
       "d7": 0,
       "d30": 0,
-      "d90": 8,
-      "d365": 14
-    },
-    {
-      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
-      "d7": 0,
-      "d30": 0,
-      "d90": 1,
+      "d90": 7,
       "d365": 14
     },
     {
@@ -1086,7 +1090,7 @@
       "path": "/2026/09/06/visa-pour-limage-2026-una-jornada-de-fotoperiodisme-a-perpinya",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 4,
       "d365": 12
     },
     {
@@ -1120,7 +1124,7 @@
     {
       "path": "/2026/10/26/2026-10-24-10-anys-de-date-una-huerta",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 9,
       "d365": 9
     },
@@ -1128,6 +1132,13 @@
       "path": "/blog.pocallum.cat",
       "d7": 0,
       "d30": 0,
+      "d90": 9,
+      "d365": 9
+    },
+    {
+      "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
+      "d7": 1,
+      "d30": 2,
       "d90": 9,
       "d365": 9
     },
@@ -1188,13 +1199,6 @@
       "d365": 8
     },
     {
-      "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
-      "d7": 0,
-      "d30": 1,
-      "d90": 8,
-      "d365": 8
-    },
-    {
       "path": "/2026/08/15/2026-08-12-laura-a-32-oc",
       "d7": 0,
       "d30": 0,
@@ -1231,7 +1235,7 @@
     },
     {
       "path": "/2026/10/31/2026-10-28-i-29-festival-panor%C3%A0mic-fotoescriptures-al-cccb",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 7,
       "d365": 7
@@ -1343,7 +1347,7 @@
     },
     {
       "path": "/arxiu/2026/10",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 5,
       "d365": 5
@@ -1358,7 +1362,7 @@
     {
       "path": "/2023/04/30/2023-04-30-barcelona-big-blues-band-martin-burguez-al-jamboree",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 5,
       "d365": 5
     },
@@ -1504,7 +1508,7 @@
     },
     {
       "path": "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc",
-      "d7": 1,
+      "d7": 0,
       "d30": 4,
       "d90": 4,
       "d365": 4
@@ -1517,15 +1521,22 @@
       "d365": 4
     },
     {
+      "path": "/category/zero-2000-basic-version",
+      "d7": 1,
+      "d30": 4,
+      "d90": 4,
+      "d365": 4
+    },
+    {
       "path": "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges",
-      "d7": 2,
+      "d7": 1,
       "d30": 4,
       "d90": 4,
       "d365": 4
     },
     {
       "path": "/2012/01/28/barcelona-tattoo-show-2008",
-      "d7": 2,
+      "d7": 1,
       "d30": 4,
       "d90": 4,
       "d365": 4
@@ -1540,7 +1551,7 @@
     {
       "path": "/2015/07/05/vijazz-2015-barcelona-big-blues-band-dani-nel%C2%B7lo",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 4,
       "d365": 4
     },
@@ -1699,8 +1710,8 @@
       "d365": 3
     },
     {
-      "path": "/category/zero-2000-basic-version",
-      "d7": 0,
+      "path": "/category/fotografia-estenopeica",
+      "d7": 2,
       "d30": 3,
       "d90": 3,
       "d365": 3
@@ -1827,7 +1838,7 @@
     {
       "path": "/2013/07/11/barcelona-big-blues-band-backstage",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
@@ -2618,7 +2629,7 @@
     {
       "path": "/2025/04/22/2025-05-19-la-puda-un-tresor-abandonat-a-la-vora-de-montserrat",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2652,7 +2663,7 @@
     },
     {
       "path": "/edit",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 2
@@ -2843,7 +2854,7 @@
       "path": "/tag/nahomi-itzel",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3631,6 +3642,55 @@
       "d365": 2
     },
     {
+      "path": "/2020/08/12/holga120wpc-a-pedrola",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/2015/12/27/homedev59-holga-wpc-ilford-50",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/2015/08/25/homedev54-holga-wpc-ilford-50",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/2015/12/08/homedev58-holga-wpc-ilford-50",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/2015/08/12/1420-holgawpc-fuji-t-64-a-punta-turment-costa-brava-2",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/category/holga-wpc/page/3",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/category/meikai-el",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
       "path": "/2011/04/16/sofas-martinez",
       "d7": 1,
       "d30": 1,
@@ -3912,35 +3972,35 @@
     },
     {
       "path": "/2013/10/17/barcelona-tattoo-expo",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2013/03/27/expo-lomography-barcelona-tattoo-show",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2012/10/10/all-official-pictures-from-15th-barcelona-tat",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2011/10/03/barcelona-tattoo-expo-2011-diumenge",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2023/10/08/2023-10-07-barcelona-tatttoo-expo-baum-fest",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -11506,13 +11566,6 @@
       "d365": 1
     },
     {
-      "path": "/category/fotografia-estenopeica",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
       "path": "/tag/anike",
       "d7": 0,
       "d30": 1,
@@ -14773,61 +14826,12 @@
       "d30": 1,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/roby-lakatos",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/martin-zenker",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/matah",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/placa-angel-pestanya",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/fotografia-artesanal",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/compartir-fotos",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/tag/zeroimage-2000",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
-    "inici": 418,
-    "posts": 1326,
-    "cerca": 46,
+    "inici": 419,
+    "posts": 1334,
+    "cerca": 47,
     "arxiu": 39,
     "page": 96,
     "contact": 17,
@@ -14836,8 +14840,8 @@
     "aviso-legal": 13,
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
-    "category": 145,
-    "tag": 1577,
+    "category": 150,
+    "tag": 1570,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -15040,7 +15044,8 @@
       "2026-12-03": 4,
       "2026-12-04": 3,
       "2026-12-05": 1,
-      "2026-12-07": 3
+      "2026-12-07": 3,
+      "2026-12-08": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -15123,7 +15128,8 @@
       "2026-11-23": 1,
       "2026-11-27": 1,
       "2026-11-28": 1,
-      "2026-11-29": 1
+      "2026-11-29": 1,
+      "2026-12-08": 1
     },
     "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
       "2026-12-01": 6,
@@ -15131,7 +15137,8 @@
       "2026-12-03": 18,
       "2026-12-04": 7,
       "2026-12-05": 3,
-      "2026-12-07": 1
+      "2026-12-07": 1,
+      "2026-12-08": 1
     },
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.": {
       "2026-11-15": 12,
@@ -15439,6 +15446,14 @@
       "2026-11-17": 1,
       "2026-11-22": 1
     },
+    "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats": {
+      "2026-07-31": 3,
+      "2026-08-01": 3,
+      "2026-08-09": 5,
+      "2026-08-19": 2,
+      "2026-09-16": 1,
+      "2026-12-08": 1
+    },
     "/2026/07/06/2026-07-04-24e-festival-de-blues-de-barcelona": {
       "2026-07-09": 2,
       "2026-07-10": 2,
@@ -15473,13 +15488,6 @@
       "2026-09-16": 1,
       "2026-09-29": 1,
       "2026-10-07": 1
-    },
-    "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats": {
-      "2026-07-31": 3,
-      "2026-08-01": 3,
-      "2026-08-09": 5,
-      "2026-08-19": 2,
-      "2026-09-16": 1
     },
     "/2026/10/25/2026-10-23-ciutat-flamenco-ciutat-batalla": {
       "2026-10-25": 7,
@@ -15575,6 +15583,13 @@
       "2026-09-16": 1,
       "2026-09-20": 1
     },
+    "/2026/09/10/2026-08-24a28-escapada-a-taull": {
+      "2026-09-10": 4,
+      "2026-09-17": 2,
+      "2026-09-20": 1,
+      "2026-11-23": 1,
+      "2026-12-08": 1
+    },
     "/2026/06/27/2026-06-22a25-barcelona-big-blues-band-al-beatgarden-studios": {
       "2026-07-14": 1,
       "2026-10-15": 1,
@@ -15634,12 +15649,6 @@
       "2026-10-06": 1,
       "2026-10-07": 1,
       "2026-10-10": 1
-    },
-    "/2026/09/10/2026-08-24a28-escapada-a-taull": {
-      "2026-09-10": 4,
-      "2026-09-17": 2,
-      "2026-09-20": 1,
-      "2026-11-23": 1
     },
     "/2026/08/15/2026-08-12-laura-a-32-oc": {
       "2026-08-15": 1,
@@ -15905,6 +15914,12 @@
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.": {
       "2026-11-15": 4
     },
+    "/category/zero-2000-basic-version": {
+      "2026-11-10": 1,
+      "2026-11-15": 1,
+      "2026-11-23": 1,
+      "2026-12-08": 1
+    },
     "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges": {
       "2026-11-10": 1,
       "2026-11-29": 1,
@@ -16042,10 +16057,9 @@
       "2026-11-22": 1,
       "2026-12-03": 1
     },
-    "/category/zero-2000-basic-version": {
+    "/category/fotografia-estenopeica": {
       "2026-11-10": 1,
-      "2026-11-15": 1,
-      "2026-11-23": 1
+      "2026-12-08": 2
     },
     "/tag/castella": {
       "2026-11-10": 1,
@@ -17121,6 +17135,27 @@
     "/tag/berta-cots": {
       "2026-07-07": 1,
       "2026-10-20": 1
+    },
+    "/2020/08/12/holga120wpc-a-pedrola": {
+      "2026-12-08": 1
+    },
+    "/2015/12/27/homedev59-holga-wpc-ilford-50": {
+      "2026-12-08": 1
+    },
+    "/2015/08/25/homedev54-holga-wpc-ilford-50": {
+      "2026-12-08": 1
+    },
+    "/2015/12/08/homedev58-holga-wpc-ilford-50": {
+      "2026-12-08": 1
+    },
+    "/2015/08/12/1420-holgawpc-fuji-t-64-a-punta-turment-costa-brava-2": {
+      "2026-12-08": 1
+    },
+    "/category/holga-wpc/page/3": {
+      "2026-12-08": 1
+    },
+    "/category/meikai-el": {
+      "2026-12-08": 1
     },
     "/2011/04/16/sofas-martinez": {
       "2026-12-07": 1
@@ -20497,9 +20532,6 @@
     "/tag/xperience": {
       "2026-11-10": 1
     },
-    "/category/fotografia-estenopeica": {
-      "2026-11-10": 1
-    },
     "/tag/anike": {
       "2026-11-10": 1
     },
@@ -21897,27 +21929,6 @@
     },
     "/tag/sumerr": {
       "2026-11-10": 1
-    },
-    "/tag/roby-lakatos": {
-      "2026-11-10": 1
-    },
-    "/tag/martin-zenker": {
-      "2026-11-10": 1
-    },
-    "/tag/matah": {
-      "2026-11-10": 1
-    },
-    "/tag/placa-angel-pestanya": {
-      "2026-11-10": 1
-    },
-    "/tag/fotografia-artesanal": {
-      "2026-11-10": 1
-    },
-    "/tag/compartir-fotos": {
-      "2026-11-10": 1
-    },
-    "/tag/zeroimage-2000": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -21959,7 +21970,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1430,
+      "2026-11-10": 1423,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -22124,7 +22135,8 @@
       "2026-12-04": 16,
       "2026-12-05": 8,
       "2026-12-06": 3,
-      "2026-12-07": 4
+      "2026-12-07": 4,
+      "2026-12-08": 8
     },
     "inici": {
       "2026-07-07": 5,
@@ -22258,7 +22270,8 @@
       "2026-12-03": 4,
       "2026-12-04": 3,
       "2026-12-05": 1,
-      "2026-12-07": 3
+      "2026-12-07": 3,
+      "2026-12-08": 1
     },
     "category": {
       "2026-08-13": 69,
@@ -22281,7 +22294,8 @@
       "2026-11-24": 1,
       "2026-11-30": 2,
       "2026-12-02": 1,
-      "2026-12-03": 3
+      "2026-12-03": 3,
+      "2026-12-08": 5
     },
     "page": {
       "2026-09-18": 1,
@@ -22347,7 +22361,8 @@
       "2026-11-23": 1,
       "2026-11-27": 1,
       "2026-11-28": 1,
-      "2026-11-29": 1
+      "2026-11-29": 1,
+      "2026-12-08": 1
     },
     "arxiu": {
       "2026-09-15": 1,
@@ -22696,7 +22711,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 44
+      "count": 45
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -22761,7 +22776,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 643
+      "count": 644
     },
     {
       "name": "Desconegut",
@@ -22788,7 +22803,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 480
+      "count": 481
     },
     {
       "name": "Linux",
@@ -22815,7 +22830,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 923
+      "count": 924
     },
     {
       "name": "desktophd",
@@ -22847,7 +22862,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 515
+      "count": 516
     },
     {
       "name": "Singapore",
@@ -22914,7 +22929,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2947
+      "count": 2951
     },
     {
       "name": "Google",
