@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09T05:47:19.015766Z",
+  "generated": "2026-12-10T09:39:43.921767Z",
   "period": {
-    "start": "2025-12-09",
-    "end": "2026-12-09"
+    "start": "2025-12-10",
+    "end": "2026-12-10"
   },
-  "total": 3987,
+  "total": 3990,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1491
+      "count": 1490
     },
     {
       "date": "2026-11-11",
@@ -622,12 +622,16 @@
     {
       "date": "2026-12-08",
       "count": 15
+    },
+    {
+      "date": "2026-12-09",
+      "count": 4
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 419
+      "count": 420
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -643,7 +647,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 45
+      "count": 46
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -829,10 +833,10 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 16,
-      "d30": 53,
-      "d90": 277,
-      "d365": 419
+      "d7": 13,
+      "d30": 52,
+      "d90": 275,
+      "d365": 420
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -852,15 +856,15 @@
       "path": "/cerca",
       "d7": 1,
       "d30": 9,
-      "d90": 34,
+      "d90": 33,
       "d365": 47
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 39,
-      "d30": 45,
-      "d90": 45,
-      "d365": 45
+      "d7": 31,
+      "d30": 46,
+      "d90": 46,
+      "d365": 46
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -878,14 +882,14 @@
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 12,
       "d90": 35,
       "d365": 35
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 29,
       "d365": 29
@@ -914,7 +918,7 @@
     {
       "path": "/page/2",
       "d7": 1,
-      "d30": 6,
+      "d30": 5,
       "d90": 23,
       "d365": 23
     },
@@ -922,7 +926,7 @@
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 13,
+      "d90": 12,
       "d365": 22
     },
     {
@@ -935,7 +939,7 @@
     {
       "path": "/2026/10/18/2026-10-19-ciutat-flamenco-esperanza-garrido-firmamento",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 18,
       "d365": 18
     },
@@ -984,7 +988,7 @@
     {
       "path": "/page/3",
       "d7": 2,
-      "d30": 5,
+      "d30": 4,
       "d90": 16,
       "d365": 16
     },
@@ -1048,7 +1052,7 @@
       "path": "/2026/09/01/2026-08-26-aiguestortes-de-dellui-a-lestany-llong-fugint-de-la-calor-estival",
       "d7": 0,
       "d30": 0,
-      "d90": 7,
+      "d90": 6,
       "d365": 14
     },
     {
@@ -1082,7 +1086,7 @@
     {
       "path": "/page/4",
       "d7": 2,
-      "d30": 4,
+      "d30": 3,
       "d90": 12,
       "d365": 12
     },
@@ -1096,7 +1100,7 @@
     {
       "path": "/page/5",
       "d7": 1,
-      "d30": 4,
+      "d30": 3,
       "d90": 10,
       "d365": 10
     },
@@ -1139,7 +1143,7 @@
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
       "d7": 1,
       "d30": 2,
-      "d90": 9,
+      "d90": 5,
       "d365": 9
     },
     {
@@ -1158,7 +1162,7 @@
     },
     {
       "path": "/2026/06/28/2026-06-27-44a-la-cultura-va-de-festa",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 3,
       "d365": 9
@@ -1257,7 +1261,7 @@
     {
       "path": "/2026/09/21/2026-09-20-marian-barahona-blues-reunion-presenten-el-disc-randez-blue-al-jamboree",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 7,
       "d365": 7
     },
@@ -1271,7 +1275,7 @@
     {
       "path": "/2026/10/22/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 6,
       "d365": 6
     },
@@ -1377,7 +1381,7 @@
       "path": "/tag/festa-major-prosperitat-2026",
       "d7": 0,
       "d30": 1,
-      "d90": 5,
+      "d90": 4,
       "d365": 5
     },
     {
@@ -1466,7 +1470,7 @@
     },
     {
       "path": "/2014/04/21/ivan-kovacevic-5-spots-en-campari-milano",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 5
@@ -1476,6 +1480,13 @@
       "d7": 0,
       "d30": 1,
       "d90": 1,
+      "d365": 5
+    },
+    {
+      "path": "/2025/10/24/2025-10-23-captura-u-fuga-jose-manuel-alvarez-dins-el-festival-ciutat-flamenco",
+      "d7": 1,
+      "d30": 1,
+      "d90": 3,
       "d365": 5
     },
     {
@@ -1594,7 +1605,7 @@
       "path": "/2025/09/17/2025-08-26-28-aiguestortes-amb-fotografia-analogica",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 4
     },
     {
@@ -1629,13 +1640,6 @@
       "path": "/2026/03/12/2026-03-11-jazz-im-al-molino",
       "d7": 0,
       "d30": 2,
-      "d90": 2,
-      "d365": 4
-    },
-    {
-      "path": "/2025/10/24/2025-10-23-captura-u-fuga-jose-manuel-alvarez-dins-el-festival-ciutat-flamenco",
-      "d7": 0,
-      "d30": 1,
       "d90": 2,
       "d365": 4
     },
@@ -1726,21 +1730,21 @@
     {
       "path": "/page/14",
       "d7": 2,
-      "d30": 3,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/page/10",
       "d7": 2,
-      "d30": 3,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/page/6",
       "d7": 1,
-      "d30": 3,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
@@ -1965,7 +1969,7 @@
       "path": "/?query-0-page=3",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 3
     },
     {
@@ -2091,7 +2095,7 @@
       "path": "/2025/10/17/estrenant-la-camera-estenopeica-zero-2000",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 3
     },
     {
@@ -2201,7 +2205,7 @@
     },
     {
       "path": "/category/fujinon-16mm-f2-8",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2272,42 +2276,42 @@
     {
       "path": "/page/13",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/page/12",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/page/11",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/page/9",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/page/8",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/page/7",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2847,7 +2851,7 @@
       "path": "/tag/fotografia-de-paisatge",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3640,6 +3644,13 @@
       "d30": 0,
       "d90": 1,
       "d365": 2
+    },
+    {
+      "path": "/2013/10/05/barcelona-tattoo-expo-2013-divendres",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
     },
     {
       "path": "/2020/08/12/holga120wpc-a-pedrola",
@@ -14819,18 +14830,11 @@
       "d30": 1,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/sumerr",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
-    "inici": 419,
-    "posts": 1334,
+    "inici": 420,
+    "posts": 1337,
     "cerca": 47,
     "arxiu": 39,
     "page": 96,
@@ -14841,7 +14845,7 @@
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
     "category": 150,
-    "tag": 1570,
+    "tag": 1569,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -15045,7 +15049,8 @@
       "2026-12-04": 3,
       "2026-12-05": 1,
       "2026-12-07": 3,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-09": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -15138,7 +15143,8 @@
       "2026-12-04": 7,
       "2026-12-05": 3,
       "2026-12-07": 1,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-09": 1
     },
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.": {
       "2026-11-15": 12,
@@ -15882,6 +15888,13 @@
       "2026-08-15": 1,
       "2026-11-10": 1
     },
+    "/2025/10/24/2025-10-23-captura-u-fuga-jose-manuel-alvarez-dins-el-festival-ciutat-flamenco": {
+      "2026-07-23": 1,
+      "2026-09-01": 1,
+      "2026-11-03": 1,
+      "2026-11-09": 1,
+      "2026-12-09": 1
+    },
     "/2013/07/05/barcelona-big-blues-band-al-vijazz-2013-a-vilafranca-del-penedes": {
       "2026-07-18": 2,
       "2026-10-15": 1,
@@ -15998,12 +16011,6 @@
       "2026-07-24": 2,
       "2026-11-11": 1,
       "2026-11-23": 1
-    },
-    "/2025/10/24/2025-10-23-captura-u-fuga-jose-manuel-alvarez-dins-el-festival-ciutat-flamenco": {
-      "2026-07-23": 1,
-      "2026-09-01": 1,
-      "2026-11-03": 1,
-      "2026-11-09": 1
     },
     "/2012/01/22/placa-angel-pestana-prosperitat-barcelona": {
       "2026-07-14": 1,
@@ -17135,6 +17142,9 @@
     "/tag/berta-cots": {
       "2026-07-07": 1,
       "2026-10-20": 1
+    },
+    "/2013/10/05/barcelona-tattoo-expo-2013-divendres": {
+      "2026-12-09": 1
     },
     "/2020/08/12/holga120wpc-a-pedrola": {
       "2026-12-08": 1
@@ -21926,9 +21936,6 @@
     },
     "/tag/capguineueta": {
       "2026-11-10": 1
-    },
-    "/tag/sumerr": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -21970,7 +21977,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1423,
+      "2026-11-10": 1422,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -22136,7 +22143,8 @@
       "2026-12-05": 8,
       "2026-12-06": 3,
       "2026-12-07": 4,
-      "2026-12-08": 8
+      "2026-12-08": 8,
+      "2026-12-09": 3
     },
     "inici": {
       "2026-07-07": 5,
@@ -22271,7 +22279,8 @@
       "2026-12-04": 3,
       "2026-12-05": 1,
       "2026-12-07": 3,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-09": 1
     },
     "category": {
       "2026-08-13": 69,
@@ -22711,7 +22720,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 45
+      "count": 46
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -22771,12 +22780,12 @@
     {
       "name": "Firefox",
       "id": "Firefox",
-      "count": 651
+      "count": 652
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 644
+      "count": 646
     },
     {
       "name": "Desconegut",
@@ -22793,7 +22802,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1749
+      "count": 1750
     },
     {
       "name": "macOS",
@@ -22803,7 +22812,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 481
+      "count": 483
     },
     {
       "name": "Linux",
@@ -22825,12 +22834,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2987
+      "count": 2988
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 924
+      "count": 926
     },
     {
       "name": "desktophd",
@@ -22852,7 +22861,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2034
+      "count": 2037
     },
     {
       "name": "Seychelles",
@@ -22949,7 +22958,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 39
+      "count": 40
     },
     {
       "name": "pocallum.cat",
@@ -22959,7 +22968,7 @@
     {
       "name": "ig",
       "id": "ig",
-      "count": 26
+      "count": 27
     },
     {
       "name": "l.instagram.com",
