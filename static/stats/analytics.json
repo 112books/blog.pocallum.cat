@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13T02:55:53.863690Z",
+  "generated": "2026-12-14T07:55:35.382220Z",
   "period": {
-    "start": "2025-12-13",
-    "end": "2026-12-13"
+    "start": "2025-12-14",
+    "end": "2026-12-14"
   },
-  "total": 4019,
+  "total": 4022,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "date": "2026-07-15",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-07-16",
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1484
+      "count": 1483
     },
     {
       "date": "2026-11-11",
@@ -641,7 +641,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1
+      "count": 4
     }
   ],
   "hits": [
@@ -654,12 +654,12 @@
       "count": 87
     },
     {
-      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
       "count": 49
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 48
+      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "count": 49
     },
     {
       "path": "/cerca",
@@ -851,7 +851,7 @@
       "path": "/",
       "d7": 10,
       "d30": 52,
-      "d90": 278,
+      "d90": 275,
       "d365": 425
     },
     {
@@ -862,18 +862,18 @@
       "d365": 87
     },
     {
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "d7": 6,
+      "d30": 49,
+      "d90": 49,
+      "d365": 49
+    },
+    {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
       "d7": 0,
       "d30": 1,
       "d90": 10,
       "d365": 49
-    },
-    {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 5,
-      "d30": 48,
-      "d90": 48,
-      "d365": 48
     },
     {
       "path": "/cerca",
@@ -884,7 +884,7 @@
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "d7": 1,
+      "d7": 0,
       "d30": 42,
       "d90": 42,
       "d365": 42
@@ -899,7 +899,7 @@
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "d7": 0,
-      "d30": 11,
+      "d30": 9,
       "d90": 35,
       "d365": 35
     },
@@ -942,7 +942,7 @@
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 11,
+      "d90": 10,
       "d365": 22
     },
     {
@@ -1032,7 +1032,7 @@
     {
       "path": "/2026/10/25/2026-10-24-10-anys-de-date-una-huerta",
       "d7": 0,
-      "d30": 3,
+      "d30": 2,
       "d90": 15,
       "d365": 15
     },
@@ -1241,7 +1241,7 @@
     },
     {
       "path": "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla",
-      "d7": 2,
+      "d7": 0,
       "d30": 3,
       "d90": 7,
       "d365": 8
@@ -1257,6 +1257,13 @@
       "path": "/2024/11/17/2024-11-16-jam-session-tribut-a-malick",
       "d7": 0,
       "d30": 0,
+      "d90": 7,
+      "d365": 7
+    },
+    {
+      "path": "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona",
+      "d7": 1,
+      "d30": 3,
       "d90": 7,
       "d365": 7
     },
@@ -1280,13 +1287,6 @@
       "d30": 0,
       "d90": 7,
       "d365": 7
-    },
-    {
-      "path": "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona",
-      "d7": 0,
-      "d30": 2,
-      "d90": 6,
-      "d365": 6
     },
     {
       "path": "/2026/10/22/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile",
@@ -1397,7 +1397,7 @@
       "path": "/tag/festa-major-prosperitat-2026",
       "d7": 0,
       "d30": 0,
-      "d90": 4,
+      "d90": 3,
       "d365": 5
     },
     {
@@ -1683,7 +1683,7 @@
     {
       "path": "/2023/11/18/2023-11-18-sant-xibeco-i-santa-quinta-2023",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 4
     },
@@ -2201,7 +2201,7 @@
     {
       "path": "/2025/07/25/presentem-anonimos-exposicio-fotografica-i-narracio-que-desafien-laparenca",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2460,7 +2460,7 @@
     {
       "path": "/2023/06/21/2023-06-21-ventanas-abiertas-finestres-curioses-ateneu-popular-de-nou-barris",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -3564,6 +3564,13 @@
       "d365": 2
     },
     {
+      "path": "/2026/04/23/2026-04-22-20-anys-de-la-sbb-al-fons-de-blues-de-la-biblioteca-tecla-sala",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 2
+    },
+    {
       "path": "/2024/09/27/el-peto-de-la-mort",
       "d7": 0,
       "d30": 0,
@@ -3796,7 +3803,7 @@
     },
     {
       "path": "/tag/susana-cancer/feed",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -4273,49 +4280,49 @@
     {
       "path": "/2014/07/21/mambo-jambo-al-jamboree",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2011/02/22/assaig-al-barri",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2019/03/22/sessio-amb-elena-19-03-19",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2020/07/06/festival-de-blues-de-barcelona-sweet-marta-and-the-blues-shakers-2",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2025/12/18/2025-12-17-les-roquetes",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2013/11/29/5957-diana-f-cristal-optic-cn-400",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/2015/10/04",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -14839,18 +14846,11 @@
       "d30": 0,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/festival-de-flamenc",
-      "d7": 0,
-      "d30": 0,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
     "inici": 425,
-    "posts": 1352,
+    "posts": 1356,
     "cerca": 47,
     "arxiu": 39,
     "page": 99,
@@ -14861,7 +14861,7 @@
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
     "category": 157,
-    "tag": 1567,
+    "tag": 1566,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -15096,6 +15096,18 @@
       "2026-09-27": 1,
       "2026-12-10": 1
     },
+    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
+      "2026-12-01": 6,
+      "2026-12-02": 9,
+      "2026-12-03": 18,
+      "2026-12-04": 7,
+      "2026-12-05": 3,
+      "2026-12-07": 1,
+      "2026-12-08": 1,
+      "2026-12-09": 1,
+      "2026-12-10": 2,
+      "2026-12-13": 1
+    },
     "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra": {
       "2026-07-26": 4,
       "2026-07-27": 25,
@@ -15115,17 +15127,6 @@
       "2026-10-26": 1,
       "2026-10-29": 1,
       "2026-12-01": 1
-    },
-    "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
-      "2026-12-01": 6,
-      "2026-12-02": 9,
-      "2026-12-03": 18,
-      "2026-12-04": 7,
-      "2026-12-05": 3,
-      "2026-12-07": 1,
-      "2026-12-08": 1,
-      "2026-12-09": 1,
-      "2026-12-10": 2
     },
     "/cerca": {
       "2026-07-07": 1,
@@ -15728,6 +15729,14 @@
     "/2024/11/17/2024-11-16-jam-session-tribut-a-malick": {
       "2026-11-11": 7
     },
+    "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona": {
+      "2026-10-27": 1,
+      "2026-10-28": 1,
+      "2026-10-31": 2,
+      "2026-11-17": 1,
+      "2026-11-24": 1,
+      "2026-12-13": 1
+    },
     "/2011/07/03/montjuic-de-nit-amb-chino-the-big-bet-i-barce": {
       "2026-10-15": 1,
       "2026-10-16": 1,
@@ -15747,13 +15756,6 @@
       "2026-09-25": 1,
       "2026-10-11": 1,
       "2026-11-09": 1
-    },
-    "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona": {
-      "2026-10-27": 1,
-      "2026-10-28": 1,
-      "2026-10-31": 2,
-      "2026-11-17": 1,
-      "2026-11-24": 1
     },
     "/2026/10/22/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile": {
       "2026-10-25": 1,
@@ -17123,6 +17125,10 @@
     "/2020/06/25/sessio-al-parc-guell-amb-chiara-salvati": {
       "2026-07-18": 1,
       "2026-09-18": 1
+    },
+    "/2026/04/23/2026-04-22-20-anys-de-la-sbb-al-fons-de-blues-de-la-biblioteca-tecla-sala": {
+      "2026-07-15": 1,
+      "2026-12-13": 1
     },
     "/2024/09/27/el-peto-de-la-mort": {
       "2026-07-15": 1,
@@ -21973,9 +21979,6 @@
     },
     "/tag/baumfest": {
       "2026-11-10": 1
-    },
-    "/tag/festival-de-flamenc": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -22017,7 +22020,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1416,
+      "2026-11-10": 1415,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -22045,7 +22048,7 @@
       "2026-07-12": 56,
       "2026-07-13": 15,
       "2026-07-14": 13,
-      "2026-07-15": 5,
+      "2026-07-15": 6,
       "2026-07-16": 2,
       "2026-07-17": 3,
       "2026-07-18": 6,
@@ -22188,7 +22191,8 @@
       "2026-12-09": 3,
       "2026-12-10": 4,
       "2026-12-11": 3,
-      "2026-12-12": 8
+      "2026-12-12": 8,
+      "2026-12-13": 3
     },
     "inici": {
       "2026-07-07": 5,
@@ -22765,12 +22769,12 @@
       "count": 87
     },
     {
-      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
       "count": 49
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 48
+      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "count": 49
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -22825,7 +22829,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3418
+      "count": 3421
     },
     {
       "name": "Safari",
@@ -22865,14 +22869,14 @@
       "count": 504
     },
     {
+      "name": "Android",
+      "id": "Android",
+      "count": 474
+    },
+    {
       "name": "Linux",
       "id": "Linux",
       "count": 472
-    },
-    {
-      "name": "Android",
-      "id": "Android",
-      "count": 471
     },
     {
       "name": "Desconegut",
@@ -22889,7 +22893,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 948
+      "count": 951
     },
     {
       "name": "desktophd",
@@ -22911,7 +22915,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2066
+      "count": 2069
     },
     {
       "name": "Seychelles",
@@ -22993,7 +22997,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 227
+      "count": 228
     },
     {
       "name": "9barrisimatge.org",
