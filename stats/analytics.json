@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T09:25:02.530106Z",
+  "generated": "2026-12-15T11:18:21.623725Z",
   "period": {
     "start": "2025-12-15",
     "end": "2026-12-15"
@@ -7,6 +7,12 @@
   "data_start": "2026-07-07",
   "total": 2554,
   "total_unique": 0,
+  "bots_filtered": {
+    "count": 1482,
+    "dates": [
+      "2026-11-10"
+    ]
+  },
   "hits_by_day": [
     {
       "date": "2026-07-07",
@@ -8943,17 +8949,17 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3440
+      "count": 2280
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 678
+      "count": 679
     },
     {
       "name": "Firefox",
       "id": "Firefox",
-      "count": 653
+      "count": 149
     },
     {
       "name": "Desconegut",
@@ -8968,24 +8974,24 @@
   ],
   "systems": [
     {
-      "name": "Windows",
-      "id": "Windows",
-      "count": 1756
-    },
-    {
       "name": "macOS",
       "id": "macOS",
-      "count": 1549
+      "count": 1039
+    },
+    {
+      "name": "Windows",
+      "id": "Windows",
+      "count": 597
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 515
+      "count": 518
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 483
+      "count": 486
     },
     {
       "name": "Linux",
@@ -9002,22 +9008,22 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2997
+      "count": 1333
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 971
+      "count": 977
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 741
+      "count": 738
     },
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 67
+      "count": 65
     },
     {
       "name": "unknown",
@@ -9032,14 +9038,9 @@
       "count": 2095
     },
     {
-      "name": "Seychelles",
-      "id": "SC",
-      "count": 710
-    },
-    {
       "name": "United States",
       "id": "US",
-      "count": 518
+      "count": 506
     },
     {
       "name": "Singapore",
@@ -9049,42 +9050,7 @@
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 114
-    },
-    {
-      "name": "Pakistan",
-      "id": "PK",
-      "count": 98
-    },
-    {
-      "name": "Argentina",
-      "id": "AR",
-      "count": 86
-    },
-    {
-      "name": "Bangladesh",
-      "id": "BD",
-      "count": 84
-    },
-    {
-      "name": "Vietnam",
-      "id": "VN",
-      "count": 61
-    },
-    {
-      "name": "Colombia",
-      "id": "CO",
-      "count": 60
-    },
-    {
-      "name": "India",
-      "id": "IN",
-      "count": 57
-    },
-    {
-      "name": "South Africa",
-      "id": "ZA",
-      "count": 52
+      "count": 55
     },
     {
       "name": "United Kingdom",
@@ -9092,14 +9058,44 @@
       "count": 46
     },
     {
-      "name": "Nigeria",
-      "id": "NG",
-      "count": 44
+      "name": "Colombia",
+      "id": "CO",
+      "count": 20
+    },
+    {
+      "name": "India",
+      "id": "IN",
+      "count": 12
+    },
+    {
+      "name": "Vietnam",
+      "id": "VN",
+      "count": 8
+    },
+    {
+      "name": "Pakistan",
+      "id": "PK",
+      "count": 6
+    },
+    {
+      "name": "Bangladesh",
+      "id": "BD",
+      "count": 5
+    },
+    {
+      "name": "Argentina",
+      "id": "AR",
+      "count": 4
     },
     {
       "name": "Mexico",
       "id": "MX",
-      "count": 40
+      "count": 2
+    },
+    {
+      "name": "Seychelles",
+      "id": "SC",
+      "count": 1
     }
   ],
   "refs": [
