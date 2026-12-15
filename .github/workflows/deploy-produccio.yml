@@ -151,7 +151,9 @@ jobs:
           ok=0
           for i in 1 2 3; do
             echo "→ rsync, intent ${i}/3"
-            if rsync -rlz --delete-delay --delay-updates --partial --timeout=120 \
+            log=$(mktemp)
+            rc=0
+            rsync -rlz --delete-delay --delay-updates --partial --timeout=120 \
               --exclude='wp-content/' \
               --exclude='.well-known/' \
               --no-perms \
@@ -159,11 +161,37 @@ jobs:
               --stats \
               -e "ssh ${ssh_opts}" \
               public/ \
-              "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}/"; then
+              "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}/" >"$log" 2>&1 || rc=$?
+            cat "$log"
+
+            if [ "${rc}" -eq 0 ]; then
               ok=1
+              rm -f "$log"
               break
             fi
-            echo "⚠️ rsync ha fallat (intent ${i}/3); reintent en 10 s…"
+
+            # Error conegut des del 2026-12-04: l'usuari SSH no pot fer chmod
+            # sobre l'ARREL del docroot (Dinahosting) → rsync avisa
+            # "failed to modify permissions on ...: Operation not permitted"
+            # i surt amb codi 23 DESPRÉS d'haver transferit i aplicat tots els
+            # fitxers (--delay-updates). El desplegament és bo; només és un
+            # problema de propietat/permisos del directori arrel. Tolerem
+            # NOMÉS aquest cas exacte (codi 23 + cap altre error d'rsync +
+            # senyal que s'ha transferit): qualsevol altre error segueix fallant.
+            modif_perms=$(grep -c '^rsync: \[generator\] failed to modify permissions on' "$log" || true)
+            altres=$(grep '^rsync: ' "$log" | grep -vc 'failed to modify permissions on' || true)
+            if [ "${rc}" -eq 23 ] && [ "${modif_perms}" -gt 0 ] && [ "${altres}" -eq 0 ] \
+               && grep -q 'Number of regular files transferred' "$log"; then
+              echo "⚠️ rsync: avís conegut (no es pot canviar el permís de l'arrel del docroot;"
+              echo "   Operation not permitted). Els fitxers s'han transferit i aplicat: desplegament bo."
+              ok=1
+              rm -f "$log"
+              break
+            fi
+
+            echo "⚠️ rsync ha fallat (intent ${i}/3, codi ${rc}); reintent en 10 s…"
+            grep '^rsync: ' "$log" | head -5 || true
+            rm -f "$log"
             sleep 10
           done
           if [ "${ok}" != "1" ]; then
@@ -181,6 +209,10 @@ jobs:
       - name: Obre o actualitza un avís de fallada
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # El job no fa checkout: sense GH_REPO, gh falla amb
+          # "fatal: not a git repository" i no s'arriba a obrir mai l'Issue
+          # (incident 2026-12-15: 20 deploys fallits seguits sense cap avís).
+          GH_REPO: ${{ github.repository }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           WORKFLOW: ${{ github.workflow }}
           BRANCH: ${{ github.ref_name }}

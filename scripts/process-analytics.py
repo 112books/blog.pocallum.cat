@@ -69,6 +69,18 @@ def main():
         except (json.JSONDecodeError, OSError):
             pass
 
+    # Arxiu històric: la consulta a GoatCounter cobreix només una finestra mòbil
+    # de 365 dies. Per poder filtrar per anys i dècades al dashboard (pestanya
+    # Temporal), els dies ANTERIORS a la finestra es conserven de l'analytics.json
+    # anterior; els dies dins la finestra sempre surten de les dades fresques.
+    previous = None
+    if os.path.exists(output_file):
+        try:
+            with open(output_file) as f:
+                previous = json.load(f)
+        except (json.JSONDecodeError, OSError):
+            previous = None
+
     by_section  = {}
     total       = 0
     hits_by_day = {}
@@ -105,6 +117,18 @@ def main():
 
         if not days:
             path_days.pop(path, None)
+
+    # Fusiona l'arxiu de dies anteriors a la finestra (si n'hi ha).
+    if isinstance(previous, dict):
+        for item in previous.get("hits_by_day") or []:
+            date = (item.get("date") or "")[:10]
+            if date and date < start_date and date not in hits_by_day:
+                hits_by_day[date] = item.get("count", 0)
+        for key, daily_map in (("pages_daily", pages_daily), ("sections_daily", sections_daily)):
+            for name, series in (previous.get(key) or {}).items():
+                for date, count in (series or {}).items():
+                    if date < start_date:
+                        daily_map.setdefault(name, {}).setdefault(date, count)
 
     hits_by_day_list = [{"date": k, "count": v} for k, v in sorted(hits_by_day.items())]
     hits_top = sorted(
@@ -158,6 +182,7 @@ def main():
     output = {
         "generated":    datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
         "period":       {"start": start_date, "end": end_date},
+        "data_start":   hits_by_day_list[0]["date"] if hits_by_day_list else start_date,
         "total":        total,
         "total_unique": total_unique,
         "hits_by_day":  hits_by_day_list,

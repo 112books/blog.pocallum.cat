@@ -146,6 +146,10 @@ jobs:
       - name: Obre o actualitza un avís de fallada
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # El job no fa checkout: sense GH_REPO, gh falla amb
+          # "fatal: not a git repository" i no s'arriba a obrir mai l'Issue
+          # (incident 2026-12-15: 20 deploys fallits seguits sense cap avís).
+          GH_REPO: ${{ github.repository }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           WORKFLOW: ${{ github.workflow }}
           BRANCH: ${{ github.ref_name }}
