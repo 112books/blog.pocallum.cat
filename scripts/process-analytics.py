@@ -260,8 +260,11 @@ def main():
     total_data   = safe_get(raw, "total_data") or {}
     total_unique = safe_get(total_data, "total_unique") or 0
     # El total de l'API (tots els hits del període) ha de quadrar amb la suma
-    # de /stats/hits; si no, és que la paginació s'ha quedat curta.
-    print("total API: %s · suma de /stats/hits: %d" % (json.dumps(total_data)[:200], total))
+    # de /stats/hits MÉS els bots filtrats; si no, la paginació s'ha quedat
+    # curta (passava amb MAX_PAGES=20: 2.000 rutes, 4.036 vs 4.763).
+    api_total = total_data.get("total") if isinstance(total_data, dict) else None
+    print("total API: %s · /stats/hits: %d · bots filtrats: %d · suma: %d"
+          % (api_total, total, noise_total, total + noise_total))
 
     browsers_raw  = safe_get(safe_get(raw, "browsers")  or {}, "stats") or []
     systems_raw   = safe_get(safe_get(raw, "systems")   or {}, "stats") or []
@@ -289,7 +292,15 @@ def main():
     systems_raw   = subtract_breakdown(systems_raw,   noise_by_ep.get("systems", {}))
     sizes_raw     = subtract_breakdown(sizes_raw,     noise_by_ep.get("sizes", {}))
     locations_raw = subtract_breakdown(locations_raw, noise_by_ep.get("locations", {}))
-    refs_raw      = subtract_breakdown(refs_raw,      noise_by_ep.get("toprefs", {}))
+
+    # Referrers: /stats/toprefs d'un dia de NOISE torna buit (els bots anaven
+    # sense referrer i l'API no retorna aquell grup), així que el que queda del
+    # soroll sense referrer concret es descompta de «Desconegut».
+    refs_noise = dict(noise_by_ep.get("toprefs", {}))
+    resta = noise_total - sum(refs_noise.values())
+    if resta > 0 and noise_by_ep:
+        refs_noise["Desconegut"] = refs_noise.get("Desconegut", 0) + resta
+    refs_raw      = subtract_breakdown(refs_raw, refs_noise)
 
     output = {
         "generated":    datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
