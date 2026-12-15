@@ -13,6 +13,25 @@ def safe_get(data, key, default=None):
 def is_post_path(path):
     return bool(re.match(r'^/\d{4}/\d{2}/\d{2}/', path))
 
+# Soroll conegut: visites que no són persones i que GoatCounter compta igual.
+# Cada entrada és (data, prefix de ruta); prefix buit = tot el dia.
+# Pendent de revisar si alguna vegada se n'ha d'afegir més (el log del workflow
+# diu quantes visites s'han filtrat).
+NOISE = (
+    # 2026-11-10: un crawler va recórrer el lloc sencer — 1.476 rutes amb 1
+    # visita cadascuna (1.414 /tag/*, 44 /category/*, 5 arxiu, 4 posts, hubs) =
+    # 1.482 "visites" d'un bot en un dia. Inflava el total anual (2.002 de
+    # 4.036 visites eren de novembre) i el pic dels gràfics.
+    ("2026-11-10", ""),
+)
+
+
+def is_noise(date, path):
+    for noise_date, noise_prefix in NOISE:
+        if date == noise_date and (not noise_prefix or path.startswith(noise_prefix)):
+            return True
+    return False
+
 def extract_section(path):
     if not path or path == '/':
         return 'inici'
@@ -83,6 +102,7 @@ def main():
 
     by_section  = {}
     total       = 0
+    noise_total = 0
     hits_by_day = {}
     hits_pages  = {}
     path_days   = {}   # path -> {dia: visites} (per recalcular rànquings per període)
@@ -103,6 +123,9 @@ def main():
             count = stat.get("daily", 0)
             if not count:
                 continue
+            if is_noise(date, path):   # visites de bots conegudes: fora
+                noise_total += count
+                continue
             total += count
             days[date] = days.get(date, 0) + count
             by_section[section] = by_section.get(section, 0) + count
@@ -122,12 +145,12 @@ def main():
     if isinstance(previous, dict):
         for item in previous.get("hits_by_day") or []:
             date = (item.get("date") or "")[:10]
-            if date and date < start_date and date not in hits_by_day:
+            if date and date < start_date and date not in hits_by_day and not is_noise(date, ""):
                 hits_by_day[date] = item.get("count", 0)
         for key, daily_map in (("pages_daily", pages_daily), ("sections_daily", sections_daily)):
             for name, series in (previous.get(key) or {}).items():
                 for date, count in (series or {}).items():
-                    if date < start_date:
+                    if date < start_date and not is_noise(date, ""):
                         daily_map.setdefault(name, {}).setdefault(date, count)
 
     hits_by_day_list = [{"date": k, "count": v} for k, v in sorted(hits_by_day.items())]
@@ -206,6 +229,8 @@ def main():
     print(f"Analytics processats: {total} visites, {len(hits_by_day_list)} dies, "
           f"{len(hits_windows)} rutes, {len(posts_top)} posts top, "
           f"{len(pages_daily)} pagines i {len(sections_daily)} seccions amb detall diari")
+    if noise_total:
+        print(f"Soroll filtrat (NOISE): {noise_total} visites de bots fora del recompte")
 
 if __name__ == "__main__":
     main()

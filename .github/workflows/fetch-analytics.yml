@@ -2,9 +2,20 @@ name: Fetch GoatCounter Analytics
 
 on:
   schedule:
-    # Fora de la punta d'hora: GitHub retarda o descarta els crons a ':00'
-    - cron: '17 * * * *'
+    # Fora de la punta d'hora: GitHub retarda o descarta els crons a ':00'.
+    # 4 entrades per hora: el planificador de GitHub només estava executant
+    # ~3-4 de les 24 execucions diàries (2026-11/12) i el dashboard podia
+    # passar un dia sense dades noves. Més intents = més probabilitat que
+    # algun s'executi de debò.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+
+concurrency:
+  # Si un run s'allarga (la cua de runners de GitHub pot trigar hores), el
+  # següent espera en comptes d'acumular-se: GitHub en manté només un de
+  # pendent per grup.
+  group: fetch-analytics
+  cancel-in-progress: false
 
 jobs:
   fetch:
@@ -77,6 +88,34 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Amb el cron cada 15 min, commitejar sempre ompliria l'historial i
+          # dispararia 2 deploys cada cop. Només es commiteja si les dades han
+          # canviat (comparant sense la marca de temps "generated") o si fa més
+          # d'una hora del darrer commit d'analytics (perquè el "Actualitzat"
+          # del dashboard no quedi congelat quan no hi ha trànsit nou).
+          canvi=$(python3 - <<'PY'
+          import json, subprocess
+          nou = json.load(open('static/stats/analytics.json'))
+          try:
+              vell = json.loads(subprocess.check_output(['git', 'show', 'HEAD:static/stats/analytics.json']))
+          except Exception:
+              vell = None
+          if vell is None:
+              print('si')
+          else:
+              for d in (nou, vell):
+                  d.pop('generated', None)
+              print('si' if nou != vell else 'no')
+          PY
+          )
+          fa=$(python3 -c "import time; print(int(time.time()) - $(git log -1 --format=%ct -- static/stats/analytics.json || echo 0))")
+          if [ "${canvi}" != "si" ] && [ "${fa}" -lt 3600 ]; then
+            echo "Sense canvis a les dades (darrer commit fa ${fa}s) — no es commiteja"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
           git add static/stats/analytics.json
           if git diff --staged --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
