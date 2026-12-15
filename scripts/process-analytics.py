@@ -57,21 +57,28 @@ def noise_breakdown(endpoint, dates, token, account, limit=25):
                % (account, endpoint, d, d, limit))
         data = gc_get(url, token)
         for item in (data or {}).get("stats") or []:
-            name = (item.get("name") or item.get("id") or "").strip()
+            name = item_name(item)
             count = item.get("count", 0) or sum(
                 (s.get("daily", 0) or s.get("count", 0)) for s in item.get("stats", [])
             )
-            if name and count:
+            if count:
                 totals[name] = totals.get(name, 0) + count
     return totals
+
+
+def item_name(item):
+    """Nom d'un item de desglossament, amb la MATEIXA caiguda que norm_items:
+    els referrers desconeguts arriben amb name/id buits i norm_items els anomena
+    'Desconegut' — si aquí no es fa igual, no es podien descomptar (2026-12-15)."""
+    return (item.get("name") or item.get("browser") or item.get("system") or
+            item.get("size") or item.get("location") or item.get("id") or "Desconegut").strip()
 
 
 def subtract_breakdown(items, noise_counts):
     """Treu de cada item el recompte del soroll (per nom); fora els que queden a 0."""
     out = []
     for item in items:
-        name = (item.get("name") or item.get("browser") or item.get("system") or
-                item.get("size") or item.get("location") or item.get("id") or "").strip()
+        name = item_name(item)
         drop = noise_counts.get(name, 0)
         if not drop:
             out.append(item)
