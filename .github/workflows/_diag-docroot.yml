@@ -1,0 +1,36 @@
+name: _diag docroot
+
+# TEMPORAL — només per llegir els permisos del docroot (2026-12-15). S'esborra
+# en la mateixa sessió. No fa cap canvi al servidor: només stat/id.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Permisos del docroot (nomes lectura)
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY_DINAHOSTING }}
+          KNOWN_HOSTS: ${{ secrets.DINAHOSTING_KNOWN_HOSTS }}
+          REMOTE_HOST: ${{ secrets.DINAHOSTING_HOST }}
+          REMOTE_USER: ${{ secrets.DINAHOSTING_USER }}
+          REMOTE_PATH: ${{ secrets.DINAHOSTING_PATH }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          echo "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+          ssh -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o ConnectTimeout=15 \
+            "$REMOTE_USER@$REMOTE_HOST" "
+              echo '== id =='; id;
+              echo '== docroot =='; stat -c '%A %u:%g %U:%G %n' '$REMOTE_PATH' 2>&1 | sed 's#/home/[^/]*/www/blog#***#g';
+              echo '== pare =='; stat -c '%A %u:%g %U:%G' '$REMOTE_PATH/..' 2>&1;
+              echo '== home =='; stat -c '%A %u:%g %U:%G' '~' 2>&1;
+              echo '== test -w docroot =='; test -w '$REMOTE_PATH' && echo writable || echo NOT-writable;
+              echo '== test -O (soc propietari?) =='; test -O '$REMOTE_PATH' && echo owner || echo NOT-owner;
+              echo '== altres dins docroot =='; ls -ld '$REMOTE_PATH/wp-content' '$REMOTE_PATH/.htaccess' 2>&1 | sed 's#/home/[^/]*/www/blog#***#g';
+              echo '== chmod disponible? (no s executa) =='; stat -c '%a' '$REMOTE_PATH';
+            "
