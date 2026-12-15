@@ -1,13 +1,15 @@
 # Manual del CMS — publicar al blog
 
 > Guia per a qui publica (usuari del CMS). Els detalls tècnics del projecte són a `CLAUDE.md`.
-> Última actualització: 2026-10-26.
+> Última actualització: 2026-12-15.
 
 ## Accés
 
 - **Producció:** <https://blog.pocallum.cat/admin/>
 - **Staging:** <https://112books.github.io/blog.pocallum.cat/admin/>
-- Login amb el compte de GitHub (botó «Inicia sessió amb GitHub»). No hi ha contrasenya pròpia.
+- **Login amb el botó «Sign In Using Access Token»**: s'hi enganxa un *personal access token* de GitHub amb permís d'escriptura sobre el repo `112books/blog.pocallum.cat`. No hi ha contrasenya pròpia. El token es desa al navegador: només cal enganxar-lo una vegada per navegador (si caduca o el revoques, torna a passar-ne un de nou).
+  - **Com crear-lo:** GitHub → Settings → Developer settings → *Fine-grained tokens* → **Generate new token**; *Repository access*: només `112books/blog.pocallum.cat`; *Permissions*: **Contents → Read and write** (i **Pull requests → Read and write** si mai s'activa el flux editorial). Amb un token clàssic n'hi ha prou amb l'scope `repo`.
+  - ⚠️ El botó **«Sign In with GitHub» NO funciona en aquest lloc**: Sveltia no suporta PKCE per a GitHub i cau a l'OAuth de Netlify (`api.netlify.com/auth?provider=github&site_id=blog.pocallum.cat` → *Not Found*, perquè el web no és a Netlify). Si el cliques, surt «Authentication aborted» / una finestra amb *Not Found*: és normal, fes servir el token.
 
 Cada desament desa un commit a la branca `develop` i llança sols dos desplegaments (staging i producció). No cal fer res més: al cap de 2–3 minuts el post és en línia.
 
@@ -64,7 +66,7 @@ Els **2.353 posts migrats del WordPress** tenen només dia. Si un dia et molesta
 | 404 en un post acabat de crear | Segurament és **Draft**. Desmarca'l i desa. |
 | El títol i l'URL porten la data dues vegades | No escriguis la data al títol: el camp «Data i hora» ja la posa a l'URL i als llistats. |
 | La pujada d'imatge falla amb un fitxer molt gran | Redueix-lo abans (2500 px, ~1,5 MB). El workflow ho fa sol, però el CMS puja el fitxer original. |
-| No puc fer login | Cal tenir sessió de GitHub al navegador i permís sobre el repo `112books/blog.pocallum.cat`. |
+| No puc fer login | Fes servir el botó **«Sign In Using Access Token»** amb un token de GitHub amb *Contents: Read and write* sobre `112books/blog.pocallum.cat` (vegeu «Accés»). El botó «Sign In with GitHub» no funciona: porta a l'OAuth de Netlify (*Not Found*). Si el token ha caducat o s'ha revocat, l'CMS dona 401: genera'n un de nou i torna'l a enganxar. |
 
 ## On mirar més
 
