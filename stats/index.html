@@ -491,10 +491,15 @@
         <button class="period-btn" data-days="30">30d</button>
         <button class="period-btn" data-days="90">3m</button>
         <button class="period-btn" data-days="365">1a</button>
+        <!-- Un botó per cada any amb dades (i un per dècada quan hi ha més
+             d'un any): els injecta buildChartHistoryButtons() des de
+             hits_by_day, així el selector creix sol amb els anys. -->
+        <span id="chart-history" style="display:contents"></span>
         <div class="chart-sep"></div>
         <button class="group-btn active" data-group="day">dia</button>
         <button class="group-btn" data-group="week">setm.</button>
         <button class="group-btn" data-group="month">mes</button>
+        <button class="group-btn" data-group="year">any</button>
       </div>
       <div class="chart-wrap"><canvas id="chart-canvas" role="img" aria-label="Gràfic de visites per període"></canvas></div>
       <div class="chart-summary" id="chart-summary"></div>
@@ -610,17 +615,93 @@ function showTab(id, btn) {
 /* ══ ESTAT GLOBAL ═════════════════════════════════════════════ */
 let globalData = null;
 let visitsChart = null;
-let chartPeriodDays = 7;
+// Rang del gràfic de la pestanya Temporal:
+//   {mode:'days', days:7|30|90|365} · {mode:'year', year:2026} · {mode:'decade', decade:2020}
+let chartRange = { mode: 'days', days:7 };
 let chartGroup = 'day';
 let pagesPeriod = 'all';    // període de Posts, Seccions i Pàgines (dia/setm./mes/trim./any/tot)
 const pieCharts = {};       // gràfics circulars instanciats (es destrueixen en re-render)
 
+function chartRangeBounds(range) {
+  if (range.mode === 'year')   return { from: range.year + '-01-01',   to: range.year + '-12-31' };
+  if (range.mode === 'decade') return { from: range.decade + '-01-01', to: (range.decade + 9) + '-12-31' };
+  return { from: daysAgo(range.days), to: isoToday() };
+}
+
+function syncChartButtons() {
+  document.querySelectorAll('.chart-controls .period-btn').forEach(b => {
+    const on = chartRange.mode === 'days' && parseInt(b.dataset.days, 10) === chartRange.days;
+    b.classList.toggle('active', !!on);
+  });
+  document.querySelectorAll('.chart-controls .range-btn').forEach(b => {
+    b.classList.toggle('active',
+      (chartRange.mode === 'year'   && b.dataset.year   === String(chartRange.year)) ||
+      (chartRange.mode === 'decade' && b.dataset.decade === String(chartRange.decade)));
+  });
+  document.querySelectorAll('.chart-controls .group-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.group === chartGroup);
+  });
+}
+
+// Canvia el rang del gràfic i posa una agrupació coherent (l'usuari la pot
+// canviar després amb els botons dia/setm./mes/any): 30d o menys → dia;
+// 3m → setmana; 1a → mes; any → mes; dècada → any.
+function setChartRange(range) {
+  chartRange = range;
+  if (range.mode === 'year')        chartGroup = 'month';
+  else if (range.mode === 'decade') chartGroup = 'year';
+  else chartGroup = range.days <= 30 ? 'day' : range.days <= 90 ? 'week' : 'month';
+  syncChartButtons();
+  if (globalData) renderChart(globalData);
+}
+
+function setChartGroup(group) {
+  chartGroup = group;
+  syncChartButtons();
+  if (globalData) renderChart(globalData);
+}
+
+/* Botons d'any (i de dècada quan hi ha més d'un any) a partir de les dades.
+   Amb només un any no surt cap botó de dècada: seria redundant. */
+function buildChartHistoryButtons(hbd) {
+  const host = document.getElementById('chart-history');
+  if (!host) return;
+  const years = Array.from(new Set(
+    (hbd || []).map(d => String(d.date || '').slice(0, 4)).filter(y => /^\d{4}$/.test(y))
+  )).sort().reverse();
+  const key = years.join(',');
+  if (host.dataset.years === key) return;   // mateixa llista: no es refan els botons
+  host.dataset.years = key;
+  host.innerHTML = '';
+
+  const add = (data, text, title, onClick) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'period-btn range-btn';
+    Object.assign(b.dataset, data);
+    b.textContent = text;
+    b.title = title;
+    b.addEventListener('click', onClick);
+    host.appendChild(b);
+  };
+
+  if (years.length > 1) {
+    Array.from(new Set(years.map(y => Math.floor(parseInt(y, 10) / 10) * 10)))
+      .sort((a, b) => b - a)
+      .forEach(dec => add(
+        { decade: String(dec) }, dec + 's', 'Dècada ' + dec + '–' + (dec + 9),
+        () => setChartRange({ mode: 'decade', decade: dec })
+      ));
+  }
+  years.forEach(y => add(
+    { year: y }, y, 'Any ' + y,
+    () => setChartRange({ mode: 'year', year: parseInt(y, 10) })
+  ));
+}
+
 document.querySelectorAll('.chart-controls .period-btn').forEach(btn => {
   btn.addEventListener('click', () => {
-    chartPeriodDays = parseInt(btn.dataset.days, 10);
-    document.querySelectorAll('.chart-controls .period-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    if (globalData) renderChart(globalData);
+    setChartRange({ mode: 'days', days: parseInt(btn.dataset.days, 10) });
   });
 });
 
@@ -641,13 +722,8 @@ document.querySelectorAll('.pg-btn').forEach(btn => {
     animateWidths(document.getElementById('pages-wrap'));
   });
 });
-document.querySelectorAll('.group-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    chartGroup = btn.dataset.group;
-    document.querySelectorAll('.group-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    if (globalData) renderChart(globalData);
-  });
+document.querySelectorAll('.chart-controls .group-btn').forEach(btn => {
+  btn.addEventListener('click', () => setChartGroup(btn.dataset.group));
 });
 
 /* ══ CARREGA DADES ════════════════════════════════════════════ */
@@ -701,6 +777,11 @@ function renderAll(data) {
   // mostra el total del període (fallback segur, no trenca res).
   updatePagesPeriodUI(data);
 
+  // Botons d'any/dècada del gràfic Temporal (es recalcula la llista d'anys
+  // a cada càrrega de dades, també en mode «En viu»).
+  buildChartHistoryButtons(data.hits_by_day);
+  syncChartButtons();
+
   renderChart(data);
   renderPosts(data);
   renderSections(data);
@@ -721,7 +802,8 @@ function renderAll(data) {
 function renderChart(data) {
   if (typeof Chart === 'undefined') return;
   const hbd      = data.hits_by_day || [];
-  const filtered = hbd.filter(d => d.date >= daysAgo(chartPeriodDays));
+  const bounds   = chartRangeBounds(chartRange);
+  const filtered = hbd.filter(d => d.date >= bounds.from && d.date <= bounds.to);
   const grouped  = groupHits(filtered, chartGroup);
   const labels   = grouped.map(g => g.label);
   const values   = grouped.map(g => g.count);
@@ -778,11 +860,16 @@ function renderChart(data) {
     const ttl = grouped.reduce((s,g) => s+g.count, 0);
     const max = grouped.reduce((a,b) => a.count>b.count?a:b);
     const avg = Math.round(ttl / grouped.length);
-    const lbl = chartGroup==='day'?'dia':chartGroup==='week'?'setmana':'mes';
+    const lbl = chartGroup==='day' ? 'dia' : chartGroup==='week' ? 'setmana'
+              : chartGroup==='month' ? 'mes' : 'any';
+    const rng = chartRange.mode === 'year'   ? ' · <em>any ' + chartRange.year + '</em>'
+              : chartRange.mode === 'decade' ? ' · <em>dècada ' + chartRange.decade + 's</em>' : '';
     document.getElementById('chart-summary').innerHTML =
-      'Total: <strong>' + fmt(ttl) + '</strong> · ' +
+      'Total: <strong>' + fmt(ttl) + '</strong>' + rng + ' · ' +
       'Mitjana/' + lbl + ': <strong>' + fmt(avg) + '</strong> · ' +
       'Pic: <span class="hl">' + fmt(max.count) + '</span> (' + max.label + ')';
+  } else {
+    document.getElementById('chart-summary').textContent = 'Sense dades en aquest període.';
   }
 }
 
@@ -796,13 +883,17 @@ function groupHits(days, groupBy) {
       const mon = new Date(dt);
       mon.setDate(dt.getDate() - ((dt.getDay()+6)%7));
       key = mon.toISOString().slice(0,10);
+    } else if (groupBy === 'year') {
+      key = d.date.slice(0,4);
     } else {
       key = d.date.slice(0,7);
     }
     buckets[key] = (buckets[key]||0) + d.count;
   });
   return Object.keys(buckets).sort().map(k => ({
-    label: groupBy==='week' ? 'S.'+fmtDateShort(k) : fmtMonth(k),
+    label: groupBy==='week' ? 'S.'+fmtDateShort(k)
+         : groupBy==='year' ? k
+         : fmtMonth(k),
     count: buckets[k],
   }));
 }
