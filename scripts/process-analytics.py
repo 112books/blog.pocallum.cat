@@ -277,6 +277,7 @@ def main():
             for ep in ("browsers", "systems", "sizes", "locations", "toprefs"):
                 try:
                     noise_by_ep[ep] = noise_breakdown(ep, noise_dates, gc_token, gc_account)
+                    print("NOISE %s: %s" % (ep, json.dumps(noise_by_ep[ep], ensure_ascii=False)))
                 except Exception as e:
                     print(f"WARN: no s'ha pogut descomptar el soroll de {ep}: {e}")
         else:
