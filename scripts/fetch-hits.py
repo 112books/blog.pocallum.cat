@@ -17,7 +17,10 @@ import time
 import urllib.error
 import urllib.request
 
-MAX_PAGES = 20
+# 20 pàgines (2.000 rutes) s'assolia el 2026-12-15 → les rutes de la cua es
+# quedaven fora i el total no quadrava amb /stats/total (4.036 vs 4.778). Amb
+# 60 pàgines (6.000 rutes) hi cap de sobres.
+MAX_PAGES = 60
 MAX_RETRIES = 5
 
 

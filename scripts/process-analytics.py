@@ -259,6 +259,9 @@ def main():
 
     total_data   = safe_get(raw, "total_data") or {}
     total_unique = safe_get(total_data, "total_unique") or 0
+    # El total de l'API (tots els hits del període) ha de quadrar amb la suma
+    # de /stats/hits; si no, és que la paginació s'ha quedat curta.
+    print("total API: %s · suma de /stats/hits: %d" % (json.dumps(total_data)[:200], total))
 
     browsers_raw  = safe_get(safe_get(raw, "browsers")  or {}, "stats") or []
     systems_raw   = safe_get(safe_get(raw, "systems")   or {}, "stats") or []
