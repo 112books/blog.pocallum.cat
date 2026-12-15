@@ -2,12 +2,22 @@ name: Fetch GoatCounter Analytics
 
 on:
   schedule:
-    # Fora de la punta d'hora: GitHub retarda o descarta els crons a ':00'.
-    # 4 entrades per hora: el planificador de GitHub només estava executant
-    # ~3-4 de les 24 execucions diàries (2026-11/12) i el dashboard podia
-    # passar un dia sense dades noves. Més intents = més probabilitat que
-    # algun s'executi de debò.
-    - cron: '7,22,37,52 * * * *'
+    # El planificador de GitHub executa aquest workflow molt per sota del que
+    # es demana: amb `17 * * * *` (24 intents/dia) n'executava 1 cada 8-21 h
+    # (2026-11/12), i amb 4 entrades/hora tampoc no va executar res en 11 h.
+    # El mínim que permet GitHub és cada 5 min → 12 intents/hora. El pas de
+    # commit només commiteja si les dades canvien o si fa >1 h, així que els
+    # runs que vagin bé no omplen l'historial ni disparen deploys de més.
+    # Evitem el minut 0 (GitHub descarta o retarda els crons a ':00').
+    - cron: '2-57/5 * * * *'
+  # També quan es publica o es toca contingut: així el dashboard té dades
+  # fresques just després de publicar un post. NO fa bucle: el commit
+  # d'analytics es fa amb GITHUB_TOKEN i GitHub no dispara workflows per
+  # events generats amb GITHUB_TOKEN.
+  push:
+    branches: [develop]
+    paths:
+      - 'content/**'
   workflow_dispatch:
 
 concurrency:
