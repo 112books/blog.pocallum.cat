@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T07:55:35.382220Z",
+  "generated": "2026-12-15T07:52:40.043341Z",
   "period": {
-    "start": "2025-12-14",
-    "end": "2026-12-14"
+    "start": "2025-12-15",
+    "end": "2026-12-15"
   },
-  "total": 4022,
+  "total": 4036,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -509,7 +509,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 1483
+      "count": 1482
     },
     {
       "date": "2026-11-11",
@@ -642,12 +642,16 @@
     {
       "date": "2026-12-13",
       "count": 4
+    },
+    {
+      "date": "2026-12-14",
+      "count": 15
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 425
+      "count": 430
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -655,7 +659,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 49
+      "count": 50
     },
     {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
@@ -670,12 +674,12 @@
       "count": 42
     },
     {
-      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "count": 36
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "count": 35
+      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
+      "count": 36
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -799,7 +803,7 @@
     },
     {
       "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "count": 10
+      "count": 11
     },
     {
       "path": "/page/5",
@@ -849,24 +853,24 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 10,
-      "d30": 52,
+      "d7": 12,
+      "d30": 56,
       "d90": 275,
-      "d365": 425
+      "d365": 430
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
       "d7": 1,
       "d30": 1,
-      "d90": 8,
+      "d90": 6,
       "d365": 87
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
       "d7": 6,
-      "d30": 49,
-      "d90": 49,
-      "d365": 49
+      "d30": 50,
+      "d90": 50,
+      "d365": 50
     },
     {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
@@ -890,18 +894,18 @@
       "d365": 42
     },
     {
-      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
-      "d7": 0,
-      "d30": 4,
-      "d90": 9,
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
+      "d7": 1,
+      "d30": 8,
+      "d90": 36,
       "d365": 36
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
+      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
       "d7": 0,
-      "d30": 9,
-      "d90": 35,
-      "d365": 35
+      "d30": 3,
+      "d90": 8,
+      "d365": 36
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -928,7 +932,7 @@
       "path": "/arxiu",
       "d7": 0,
       "d30": 3,
-      "d90": 25,
+      "d90": 24,
       "d365": 25
     },
     {
@@ -942,7 +946,7 @@
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 10,
+      "d90": 9,
       "d365": 22
     },
     {
@@ -983,7 +987,7 @@
     {
       "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
       "d7": 1,
-      "d30": 17,
+      "d30": 16,
       "d90": 17,
       "d365": 17
     },
@@ -1068,7 +1072,7 @@
       "path": "/2026/09/01/2026-08-26-aiguestortes-de-dellui-a-lestany-llong-fugint-de-la-calor-estival",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 3,
       "d365": 14
     },
     {
@@ -1115,10 +1119,10 @@
     },
     {
       "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "d7": 1,
-      "d30": 10,
-      "d90": 10,
-      "d365": 10
+      "d7": 2,
+      "d30": 11,
+      "d90": 11,
+      "d365": 11
     },
     {
       "path": "/page/5",
@@ -1138,7 +1142,7 @@
       "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 10
     },
     {
@@ -1159,7 +1163,7 @@
       "path": "/blog.pocallum.cat",
       "d7": 0,
       "d30": 0,
-      "d90": 9,
+      "d90": 2,
       "d365": 9
     },
     {
@@ -1187,7 +1191,7 @@
       "path": "/2026/06/28/2026-06-27-44a-la-cultura-va-de-festa",
       "d7": 0,
       "d30": 1,
-      "d90": 3,
+      "d90": 2,
       "d365": 9
     },
     {
@@ -1289,6 +1293,13 @@
       "d365": 7
     },
     {
+      "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
+      "d7": 6,
+      "d30": 6,
+      "d90": 6,
+      "d365": 6
+    },
+    {
       "path": "/2026/10/22/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile",
       "d7": 0,
       "d30": 0,
@@ -1357,6 +1368,13 @@
       "d30": 0,
       "d90": 4,
       "d365": 6
+    },
+    {
+      "path": "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat",
+      "d7": 3,
+      "d30": 5,
+      "d90": 5,
+      "d365": 5
     },
     {
       "path": "/2026/11/15/2026-11-15-presentaci%C3%B3-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -1532,13 +1550,6 @@
       "d30": 2,
       "d90": 2,
       "d365": 5
-    },
-    {
-      "path": "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat",
-      "d7": 4,
-      "d30": 4,
-      "d90": 4,
-      "d365": 4
     },
     {
       "path": "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc",
@@ -1766,7 +1777,7 @@
     },
     {
       "path": "/page/10",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 3,
       "d365": 3
@@ -2264,7 +2275,7 @@
     {
       "path": "/tag/sopar-dentitats-2",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2277,7 +2288,7 @@
     },
     {
       "path": "/tag/blog-pocallum",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 2
@@ -3789,14 +3800,14 @@
     },
     {
       "path": "/2011/04/16/sofas-martinez",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/fotoreportatge",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -4273,7 +4284,7 @@
     {
       "path": "/2012/11/09/8859-holga-120-cfn-35mm-hack-nit-danimes",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -14839,18 +14850,11 @@
       "d30": 0,
       "d90": 1,
       "d365": 1
-    },
-    {
-      "path": "/tag/baumfest",
-      "d7": 0,
-      "d30": 0,
-      "d90": 1,
-      "d365": 1
     }
   ],
   "by_section": {
-    "inici": 425,
-    "posts": 1356,
+    "inici": 430,
+    "posts": 1366,
     "cerca": 47,
     "arxiu": 39,
     "page": 99,
@@ -14861,7 +14865,7 @@
     "blog.pocallum.cat": 9,
     "?query-0-page=2": 9,
     "category": 157,
-    "tag": 1566,
+    "tag": 1565,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -15069,7 +15073,8 @@
       "2026-12-09": 1,
       "2026-12-11": 1,
       "2026-12-12": 3,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-14": 5
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -15106,7 +15111,8 @@
       "2026-12-08": 1,
       "2026-12-09": 1,
       "2026-12-10": 2,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-14": 1
     },
     "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra": {
       "2026-07-26": 4,
@@ -15178,6 +15184,20 @@
       "2026-11-22": 1,
       "2026-12-06": 1
     },
+    "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat": {
+      "2026-11-07": 9,
+      "2026-11-08": 14,
+      "2026-11-10": 1,
+      "2026-11-13": 2,
+      "2026-11-14": 2,
+      "2026-11-15": 2,
+      "2026-11-19": 1,
+      "2026-11-20": 1,
+      "2026-11-22": 1,
+      "2026-12-01": 1,
+      "2026-12-02": 1,
+      "2026-12-14": 1
+    },
     "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar": {
       "2026-08-19": 6,
       "2026-08-20": 4,
@@ -15198,19 +15218,6 @@
       "2026-11-15": 1,
       "2026-11-18": 1,
       "2026-12-04": 1
-    },
-    "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat": {
-      "2026-11-07": 9,
-      "2026-11-08": 14,
-      "2026-11-10": 1,
-      "2026-11-13": 2,
-      "2026-11-14": 2,
-      "2026-11-15": 2,
-      "2026-11-19": 1,
-      "2026-11-20": 1,
-      "2026-11-22": 1,
-      "2026-12-01": 1,
-      "2026-12-02": 1
     },
     "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral": {
       "2026-09-20": 4,
@@ -15574,7 +15581,8 @@
       "2026-12-03": 5,
       "2026-12-04": 2,
       "2026-12-05": 2,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-14": 1
     },
     "/page/5": {
       "2026-09-20": 1,
@@ -15757,6 +15765,9 @@
       "2026-10-11": 1,
       "2026-11-09": 1
     },
+    "/2026/12/12/2026-12-12-brighton-64-se-traspasa": {
+      "2026-12-14": 6
+    },
     "/2026/10/22/2026-10-22-ciutat-flamenco-ana-morales-m%C3%A1s-que-baile": {
       "2026-10-25": 1,
       "2026-10-26": 2,
@@ -15819,6 +15830,11 @@
       "2026-10-03": 1,
       "2026-10-26": 1,
       "2026-11-06": 1
+    },
+    "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat": {
+      "2026-12-07": 2,
+      "2026-12-12": 2,
+      "2026-12-14": 1
     },
     "/2026/11/15/2026-11-15-presentaci%C3%B3-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.": {
       "2026-11-16": 5
@@ -15952,10 +15968,6 @@
       "2026-07-26": 1,
       "2026-11-20": 1,
       "2026-12-03": 1
-    },
-    "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat": {
-      "2026-12-07": 2,
-      "2026-12-12": 2
     },
     "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc": {
       "2026-11-27": 1,
@@ -21976,9 +21988,6 @@
     },
     "/tag/viatge-rural": {
       "2026-11-10": 1
-    },
-    "/tag/baumfest": {
-      "2026-11-10": 1
     }
   },
   "sections_daily": {
@@ -22020,7 +22029,7 @@
       "2026-11-02": 1,
       "2026-11-06": 1,
       "2026-11-07": 2,
-      "2026-11-10": 1415,
+      "2026-11-10": 1414,
       "2026-11-11": 5,
       "2026-11-12": 4,
       "2026-11-14": 1,
@@ -22192,7 +22201,8 @@
       "2026-12-10": 4,
       "2026-12-11": 3,
       "2026-12-12": 8,
-      "2026-12-13": 3
+      "2026-12-13": 3,
+      "2026-12-14": 10
     },
     "inici": {
       "2026-07-07": 5,
@@ -22331,7 +22341,8 @@
       "2026-12-09": 1,
       "2026-12-11": 1,
       "2026-12-12": 3,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-14": 5
     },
     "category": {
       "2026-08-13": 69,
@@ -22770,7 +22781,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 49
+      "count": 50
     },
     {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
@@ -22781,12 +22792,12 @@
       "count": 42
     },
     {
-      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "count": 36
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "count": 35
+      "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
+      "count": 36
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -22829,12 +22840,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3421
+      "count": 3431
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 667
+      "count": 677
     },
     {
       "name": "Firefox",
@@ -22856,22 +22867,22 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1751
+      "count": 1752
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1545
+      "count": 1547
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 504
+      "count": 514
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 474
+      "count": 481
     },
     {
       "name": "Linux",
@@ -22893,12 +22904,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 951
+      "count": 968
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 736
+      "count": 739
     },
     {
       "name": "tablet",
@@ -22915,7 +22926,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2069
+      "count": 2087
     },
     {
       "name": "Seychelles",
@@ -22992,12 +23003,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2957
+      "count": 2962
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 228
+      "count": 229
     },
     {
       "name": "9barrisimatge.org",
