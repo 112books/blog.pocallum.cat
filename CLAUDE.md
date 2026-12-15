@@ -416,6 +416,8 @@ collections:
 
 **Data i hora (2026-10-12):** el camp `date` dels posts accepta **hora** a més del dia (`time_format: "HH:mm"`, `format: "YYYY-MM-DDTHH:mm:ssZ"`, `default: "{{now}}"`). L'ordre de la portada, els llistats, l'arxiu i la tira del single surt de `.Date` (`.ByDate.Reverse`): amb hora, dos posts del mateix dia queden en l'ordre correcte (el més recent primer) en lloc de desempatar-se pel títol. L'URL no canvia (segueix sent `/:year/:month/:day/:slug/`). Les 13 dates que el CMS havia escrit amb hora d'un sol dígit (`T0:00:00`) s'han normalitzat a `T00:00:00` perquè el widget les torni a llegir bé.
 
+**Actualització del CMS (2026-12-15): Sveltia 0.234.0 → 5.6.3.** El bundle autoallotjat passa a la versió 5.x, que ja no és un únic fitxer: `static/admin/vendor/sveltia-cms.js` (2,6 MB) **més `static/admin/vendor/chunks/`** (14 mòduls + `chunks/assets/`), carregats dinàmicament en relació al bundle (i amb `https://unpkg.com/@sveltia/cms@5.6.3/dist/` com a alternativa si faltessin — el CSP de `/admin/` ja ho permet). `static/admin/index.html` passa a carregar-lo **sense `type="module"`** (`<script src="./vendor/sveltia-cms.js">`). Els `.bak-20261206-*` no es commitejen (la 0.234.0 és a l'historial de git). Verificat en local amb Chrome headless: la pantalla d'accés del CMS es pinta, **0 errors de consola i 0 peticions fallides**. Cal verificar-ho també a producció (CSP de `/admin/`) i provar un login + pujada.
+
 ### Workflow: deploy-produccio.yml (ja creat)
 
 - Trigger: push a `develop` o `workflow_dispatch`
