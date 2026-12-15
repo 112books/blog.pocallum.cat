@@ -74,6 +74,11 @@ jobs:
 
       - name: Process analytics
         if: steps.fetch.outputs.token_ok == 'true'
+        env:
+          # Cal per descomptar els dies de NOISE dels desglossaments (navegadors,
+          # sistemes, mides, localitzacions, referrers), que l'API dóna sense filtre.
+          GC_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          GC_ACCOUNT: "pocallum-blog"
         run: |
           python3 scripts/process-analytics.py \
             /tmp/raw_all.json \

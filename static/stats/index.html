@@ -468,6 +468,7 @@
       (sense cookies ni seguiment personal). La primera visita registrada és del
       <strong>7 de juliol de 2026</strong>; abans d'aquesta data no hi ha cap dada.
       Les xifres cobreixen una finestra mòbil dels darrers 12 mesos, no tot l'històric.
+      <span id="noise-note"></span>
     </p>
 
     <!-- KPIs -->
@@ -476,7 +477,7 @@
       <div class="kpi"><dt>7 dies</dt><dd><div class="kpi-value" id="kpi-7d">—</div><div class="kpi-sub">últims 7 dies</div></dd></div>
       <div class="kpi"><dt>30 dies</dt><dd><div class="kpi-value" id="kpi-30d">—</div><div class="kpi-sub">últims 30 dies</div></dd></div>
       <div class="kpi"><dt>Total any</dt><dd><div class="kpi-value" id="kpi-total">—</div><div class="kpi-sub" id="sub-total"></div></dd></div>
-      <div class="kpi"><dt>Mitjana/dia</dt><dd><div class="kpi-value" id="kpi-pps">—</div><div class="kpi-sub">visites diàries</div></dd></div>
+      <div class="kpi"><dt>Mitjana/dia</dt><dd><div class="kpi-value" id="kpi-pps">—</div><div class="kpi-sub" id="sub-pps">visites diàries</div></dd></div>
     </dl>
 
     <!-- Tabs -->
@@ -767,8 +768,24 @@ function renderAll(data) {
   setText('kpi-30d',   fmt(mes30));
   setText('kpi-total', fmt(total));
   setText('sub-total', fmtPeriod(effStart, p.end));
-  const daysWithData = hbd.filter(d => d.count > 0).length;
-  setText('kpi-pps',   daysWithData > 0 ? (total / daysWithData).toFixed(1) : '—');
+
+  // Quantes visites de bots s'han descomptat (NOISE del pipeline) i quins dies:
+  // sense això el número "net" no se sap d'on surt.
+  const nf = data.bots_filtered || {};
+  setText('noise-note', (nf.count && nf.dates && nf.dates.length)
+    ? " S'han descomptat " + fmt(nf.count) + ' visites de rastreig automàtic (' + nf.dates.map(fmtDateShort).join(', ') + ').'
+    : '');
+
+  // Mitjana per dia NATURAL de la sèrie (del primer dia amb dades fins a
+  // l'últim), no només pels dies que han tingut visites: abans el divisor era
+  // "dies amb dades" i la mitjana sortia una mica inflada.
+  const firstDay = data.data_start || (hbd.length ? hbd[0].date : null);
+  const lastDay  = hbd.length ? hbd[hbd.length - 1].date : null;
+  const calDays  = (firstDay && lastDay)
+    ? Math.round((new Date(lastDay + 'T12:00:00') - new Date(firstDay + 'T12:00:00')) / 86400000) + 1
+    : 0;
+  setText('kpi-pps', calDays > 0 ? (total / calDays).toFixed(1) : '—');
+  setText('sub-pps', calDays > 0 ? 'mitjana de ' + calDays + ' dies' : 'visites diàries');
 
   const gen = data.generated
     ? new Date(data.generated).toLocaleString('ca-ES', {day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})

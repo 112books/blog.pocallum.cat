@@ -32,6 +32,63 @@ def is_noise(date, path):
             return True
     return False
 
+
+def noise_dates_in(start_date, end_date):
+    """Dies de NOISE dins de la finestra consultada."""
+    return sorted({d for d, _ in NOISE if start_date <= d <= end_date})
+
+
+def gc_get(url, token):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.load(r)
+
+
+def noise_breakdown(endpoint, dates, token, account, limit=25):
+    """Recompte per nom de les visites d'un desglossament (browsers, systems,
+    sizes, locations, toprefs) fetes els dies de NOISE. L'API de GoatCounter
+    els dóna SENSE filtre: cal restar-les perquè Navegadors, Dispositius i
+    Referrers quadrin amb el total filtrat (el crawler del 2026-11-10 era
+    Chrome d'escriptori i sense referrer, i inflava tot el repartiment)."""
+    totals = {}
+    for d in dates:
+        url = ("https://%s.goatcounter.com/api/v0/stats/%s?start=%s&end=%s&limit=%d"
+               % (account, endpoint, d, d, limit))
+        data = gc_get(url, token)
+        for item in (data or {}).get("stats") or []:
+            name = (item.get("name") or item.get("id") or "").strip()
+            count = item.get("count", 0) or sum(
+                (s.get("daily", 0) or s.get("count", 0)) for s in item.get("stats", [])
+            )
+            if name and count:
+                totals[name] = totals.get(name, 0) + count
+    return totals
+
+
+def subtract_breakdown(items, noise_counts):
+    """Treu de cada item el recompte del soroll (per nom); fora els que queden a 0."""
+    out = []
+    for item in items:
+        name = (item.get("name") or item.get("browser") or item.get("system") or
+                item.get("size") or item.get("location") or item.get("id") or "").strip()
+        drop = noise_counts.get(name, 0)
+        if not drop:
+            out.append(item)
+            continue
+        count = item.get("count", 0) or sum(
+            (s.get("daily", 0) or s.get("count", 0)) for s in item.get("stats", [])
+        )
+        rest = count - drop
+        if rest <= 0:
+            continue
+        copy = dict(item)
+        copy["count"] = rest
+        copy["stats"] = []
+        copy["total"] = 0
+        out.append(copy)
+    return out
+
 def extract_section(path):
     if not path or path == '/':
         return 'inici'
@@ -202,12 +259,36 @@ def main():
     locations_raw = safe_get(safe_get(raw, "locations") or {}, "stats") or []
     refs_raw      = safe_get(safe_get(raw, "refs")      or {}, "stats") or []
 
+    # Descompta els dies de NOISE dels desglossaments (arriben de l'API sense
+    # filtre) perquè els números quadrin amb el total.
+    noise_dates = noise_dates_in(start_date, end_date)
+    noise_by_ep = {}
+    gc_token = os.environ.get("GC_TOKEN")
+    gc_account = os.environ.get("GC_ACCOUNT") or "pocallum-blog"
+    if noise_dates:
+        if gc_token:
+            for ep in ("browsers", "systems", "sizes", "locations", "toprefs"):
+                try:
+                    noise_by_ep[ep] = noise_breakdown(ep, noise_dates, gc_token, gc_account)
+                except Exception as e:
+                    print(f"WARN: no s'ha pogut descomptar el soroll de {ep}: {e}")
+        else:
+            print("WARN: sense GC_TOKEN; els desglossaments NO s'han descomptat del soroll")
+    browsers_raw  = subtract_breakdown(browsers_raw,  noise_by_ep.get("browsers", {}))
+    systems_raw   = subtract_breakdown(systems_raw,   noise_by_ep.get("systems", {}))
+    sizes_raw     = subtract_breakdown(sizes_raw,     noise_by_ep.get("sizes", {}))
+    locations_raw = subtract_breakdown(locations_raw, noise_by_ep.get("locations", {}))
+    refs_raw      = subtract_breakdown(refs_raw,      noise_by_ep.get("toprefs", {}))
+
     output = {
         "generated":    datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
         "period":       {"start": start_date, "end": end_date},
         "data_start":   hits_by_day_list[0]["date"] if hits_by_day_list else start_date,
         "total":        total,
         "total_unique": total_unique,
+        # Visites de bots conegudes que s'han descomptat (perquè el dashboard
+        # ho pugui dir: el número no és "net" sense saber què s'ha tret).
+        "bots_filtered": {"count": noise_total, "dates": noise_dates},
         "hits_by_day":  hits_by_day_list,
         "hits":         hits_top,
         "hits_windows": hits_windows,
