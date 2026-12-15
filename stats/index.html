@@ -119,6 +119,9 @@
       letter-spacing: .04em;
     }
     .topbar-gen strong { color: var(--fg); }
+    /* Avís quan les dades són velles: el cron d'analytics és cada 15 min, però
+       el planificador de GitHub de vegades reté l'execució hores. */
+    .topbar-gen .stale-note { color: #ffb366; }
     .topbar-actions { display: flex; gap: .6rem; align-items: center; flex-shrink: 0; }
     .btn-sm {
       background: transparent;
@@ -770,7 +773,14 @@ function renderAll(data) {
   const gen = data.generated
     ? new Date(data.generated).toLocaleString('ca-ES', {day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})
     : '–';
-  document.getElementById('topbar-gen').innerHTML = 'Actualitzat: <strong>' + gen + '</strong>';
+  // Si les dades tenen més de 2,5 h, avisem: el cron és cada 15 min, així que
+  // vol dir que GitHub ha retingut les execucions (passa sovint).
+  const ageH = data.generated ? (Date.now() - new Date(data.generated).getTime()) / 3600000 : null;
+  const stale = ageH != null && ageH > 2.5;
+  document.getElementById('topbar-gen').innerHTML =
+    'Actualitzat: <strong>' + gen + '</strong>' +
+    (stale ? ' <span class="stale-note" title="Fa més de 2,5 h que no arriba cap actualització: GitHub ha retingut les execucions del workflow (el cron és cada 15 min).">⚠ dades de fa ' +
+             (ageH >= 48 ? Math.round(ageH / 24) + ' dies' : Math.round(ageH) + ' h') + '</span>' : '');
 
   // Selector de període de Posts/Seccions/Pàgines: depèn de pages_daily i
   // sections_daily. Amb un analytics.json antic els botons es desactiven i es
