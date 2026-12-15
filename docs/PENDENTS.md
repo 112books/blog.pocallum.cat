@@ -1,7 +1,7 @@
 # Tasques pendents — blog.pocallum.cat
 
 > Llista de coses detectades i **no fetes**, per reprendre quan convingui.
-> Última revisió: 2026-10-20.
+> Última revisió: 2026-12-15.
 
 ## P1
 
@@ -47,15 +47,20 @@ Els posts nous no hi són. Ja no cal per al hero (s'anuncia la variant de 2500 p
 ### 6. KPI «Avui» del dashboard en hora local
 A `static/stats/index.html`, el dia es calcula en **UTC** i GoatCounter usa **Europe/Madrid** → a la matinada el KPI pot anar 2 h desfasat.
 
-### 7. Avís de fallada del deploy
-Durant l'incident de GitHub del 2026-10-19 el job `notifica` (obre l'Issue `deploy-failure`) **també va fallar**, així que no hi va haver avís.
-- **Què cal:** revisar permisos/`gh` del pas i provar-ho amb una fallada controlada.
+### 7. ✅ FET (2026-12-15) — Avís de fallada del deploy
+El job `notifica` fallava perquè **no fa checkout** i `gh` necessita context de repo (`failed to run git: fatal: not a git repository`) → no s'obria mai l'Issue `deploy-failure` (per això els 20 deploys fallits del 4 al 15 de desembre no van avisar ningú). Fix: `GH_REPO: ${{ github.repository }}` a l'env del pas, als dos workflows de deploy (`deploy-produccio.yml` i `deploy-staging.yml`). Comprovat que `gh issue list` funciona sense repo amb `GH_REPO`. **Pendent de veure'l disparar-se en una fallada real.**
 
 ### 8. `Sitemap:` al `robots.txt` del web mare
 És un altre repo (`../pocallum.cat`); no s'ha de tocar des d'aquí.
 
 ### 9. Caché dels previews a WhatsApp/Facebook
 El `og:image` ja és correcte (1200 px, ~95 KB), però les xarxes guarden el preview antic. Per forçar-lo: compartir amb `?v=2` o passar la URL pel depurador de Facebook.
+
+### 10. Docroot de Dinahosting: el propietari és `www-data` (2026-12-15)
+L'arrel del docroot (i el seu pare, `~/www`) és `d--xrwx--- 33:1009`: **propietari `www-data` (uid 33)**, grup del compte SSH amb `rwx` i **cap permís per a l'amo**. Per això l'usuari SSH pot escriure-hi però **no pot fer `chmod`**, i `rsync` acaba amb **codi 23** (`failed to modify permissions on "…/."`: intenta `chmod u+rwx` i no pot). El deploy ja ho tolera (avís, no error), però queda brut.
+- **Què cal:** demanar a **Dinahosting** que faci `chown` del docroot a l'usuari del compte. Text suggerit per al tiquet:
+  > Hola, el domini `blog.pocallum.cat` té el directori `~/www/blog` (i `~/www`) propietat de l'usuari `www-data`: `d--xrwx---`. L'usuari del compte pot escriure-hi però no pot canviar-ne els permisos ni els del directori arrel, i per això un `rsync` acabat de fer falla amb "Operation not permitted". Podeu canviar la propietat (`chown`) d'aquests directoris a l'usuari del compte, mantenint el grup i els permisos actuals? Gràcies.
+- Un cop fet, el rsync sortirà net i la tolerància no s'activarà.
 
 ## Fet (per memòria)
 - **Pàgines legals:** *Avís Legal*, *Política de Privacitat* i *Política de Cookies* **tenen contingut** (2,1 / 3,4 / 1,4 KB) i serveixen 200. La nota antiga deia que estaven buides *al WordPress*; al passar a Hugo es van omplir.
