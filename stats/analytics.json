@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T22:30:00.656540Z",
+  "generated": "2026-12-18T01:40:43.261984Z",
   "period": {
-    "start": "2025-12-17",
-    "end": "2026-12-17"
+    "start": "2025-12-18",
+    "end": "2026-12-18"
   },
   "data_start": "2026-07-07",
-  "total": 3178,
+  "total": 3183,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -657,12 +657,16 @@
     {
       "date": "2026-12-16",
       "count": 17
+    },
+    {
+      "date": "2026-12-17",
+      "count": 5
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 434
+      "count": 435
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -864,21 +868,21 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 17,
+      "d7": 18,
       "d30": 56,
-      "d90": 267,
-      "d365": 434
+      "d90": 264,
+      "d365": 435
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
-      "d7": 2,
+      "d7": 1,
       "d30": 2,
       "d90": 7,
       "d365": 88
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 5,
+      "d7": 3,
       "d30": 51,
       "d90": 51,
       "d365": 51
@@ -887,7 +891,7 @@
       "path": "/cerca",
       "d7": 4,
       "d30": 11,
-      "d90": 33,
+      "d90": 32,
       "d365": 51
     },
     {
@@ -900,7 +904,7 @@
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
       "d7": 0,
-      "d30": 11,
+      "d30": 6,
       "d90": 42,
       "d365": 42
     },
@@ -950,14 +954,14 @@
       "path": "/arxiu",
       "d7": 0,
       "d30": 3,
-      "d90": 24,
+      "d90": 22,
       "d365": 25
     },
     {
       "path": "/page/2",
       "d7": 1,
       "d30": 6,
-      "d90": 24,
+      "d90": 23,
       "d365": 24
     },
     {
@@ -976,7 +980,7 @@
     },
     {
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
-      "d7": 2,
+      "d7": 1,
       "d30": 5,
       "d90": 11,
       "d365": 19
@@ -1005,7 +1009,7 @@
     {
       "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
       "d7": 1,
-      "d30": 4,
+      "d30": 2,
       "d90": 17,
       "d365": 17
     },
@@ -1075,7 +1079,7 @@
     {
       "path": "/2026/09/04/2026-09-04-lanomala",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 8,
       "d365": 14
     },
@@ -1292,7 +1296,7 @@
     {
       "path": "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona",
       "d7": 1,
-      "d30": 3,
+      "d30": 2,
       "d90": 7,
       "d365": 7
     },
@@ -1377,7 +1381,7 @@
       "path": "/2026/07/20/revivint-la-vella-woody-cam",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 6
     },
     {
@@ -1433,7 +1437,7 @@
       "path": "/2026/09/18/2026-09-17-provant-ladox-scala-50",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 4,
       "d365": 5
     },
     {
@@ -1510,7 +1514,7 @@
       "path": "/2021/12/18/entrega-de-premis-del-31e-concurs-de-fotografia-josep-anton-cordoncillo",
       "d7": 0,
       "d30": 1,
-      "d90": 4,
+      "d90": 3,
       "d365": 5
     },
     {
@@ -1629,14 +1633,14 @@
       "path": "/2020/07/12/festival-de-blues-de-barcelona-barcelona-big-blues-band-amb-dani-nello-2",
       "d7": 0,
       "d30": 1,
-      "d90": 4,
+      "d90": 3,
       "d365": 4
     },
     {
       "path": "/2024/12/14/lliurament-de-premis-del-34e-concurs-fotografic-josep-anton-cordoncillo-jo-solana-trio",
       "d7": 0,
       "d30": 0,
-      "d90": 3,
+      "d90": 2,
       "d365": 4
     },
     {
@@ -2189,14 +2193,14 @@
       "path": "/category/leica-m4-2",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
       "path": "/tag/josep-anton-cordoncillo",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -2221,6 +2225,13 @@
       "d365": 2
     },
     {
+      "path": "/2026/12/17/2026-12-16-de-nou-al-jazzsi-amb-la-setmana-de-jazz-de-barcelona",
+      "d7": 2,
+      "d30": 2,
+      "d90": 2,
+      "d365": 2
+    },
+    {
       "path": "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba",
       "d7": 0,
       "d30": 2,
@@ -2237,7 +2248,7 @@
     {
       "path": "/tag/trapezi",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2588,7 +2599,7 @@
       "path": "/2020/07/04/festival-de-blues-de-barcelona-a-ciegas",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3169,7 +3180,7 @@
       "path": "/2020/06/25/sessio-al-parc-guell-amb-chiara-salvati",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 2
     },
     {
@@ -3378,6 +3389,13 @@
     {
       "path": "/category/brightin-star-28mmf-2-8",
       "d7": 0,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/tag/backstage",
+      "d7": 1,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -3610,14 +3628,14 @@
       "path": "/tag/adox-scala-50",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/tag/sopar",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -3751,6 +3769,13 @@
       "d7": 0,
       "d30": 0,
       "d90": 0,
+      "d365": 1
+    },
+    {
+      "path": "/2025/01/02/palmes-i-diapasons",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
       "d365": 1
     },
     {
@@ -4470,7 +4495,7 @@
     {
       "path": "/category/leica-m6/page/31",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -6697,91 +6722,91 @@
       "path": "/Admin",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2026/09/18/2026-09-17-per-primera-vegafa-adox-escala-50-pasa-per-les-meves-mans",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2019/12/13/festa-sopar-amics-de-la-bostik",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/07/26/mati-al-parc-del-laberint-dhorta",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/07/09/festival-de-blues-de-barcelona-enma-fernandez-the-bcn-fireballs-2",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/07/07/festival-de-blues-de-barcelona-the-flat-pack-2",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/06/16/freel-ebike",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/06/07/one-hour-one-km-one-roll-2020-06-04",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/06/01/one-hour-one-km-one-roll-2020-05-31",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2020/05/24/one-hour-one-km-one-roll-2020-05-24",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/tag/minitar-1-art-lens-32mmf-2-8",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2025/03/21/2025-03-19-primeres-proves-amb-la-nova-optica-brightin-star-28mmf-2-8",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2015/02/12/lomotaller-bn-revelado-lc-a-lady-grey-400",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9166,8 +9191,8 @@
     }
   ],
   "by_section": {
-    "inici": 434,
-    "posts": 1654,
+    "inici": 435,
+    "posts": 1657,
     "cerca": 51,
     "arxiu": 37,
     "page": 113,
@@ -9178,7 +9203,7 @@
     "blog.pocallum.cat": 24,
     "?query-0-page=2": 9,
     "category": 219,
-    "tag": 200,
+    "tag": 201,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -9483,7 +9508,8 @@
       "2026-12-13": 1,
       "2026-12-14": 5,
       "2026-12-15": 5,
-      "2026-12-16": 2
+      "2026-12-16": 2,
+      "2026-12-17": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -10812,6 +10838,9 @@
       "2026-08-08": 1,
       "2026-12-12": 1
     },
+    "/2026/12/17/2026-12-16-de-nou-al-jazzsi-amb-la-setmana-de-jazz-de-barcelona": {
+      "2026-12-17": 2
+    },
     "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba": {
       "2026-11-27": 1,
       "2026-11-28": 1
@@ -11405,6 +11434,9 @@
     "/category/brightin-star-28mmf-2-8": {
       "2026-11-23": 1
     },
+    "/tag/backstage": {
+      "2026-12-17": 1
+    },
     "/tag/festival-de-blues": {
       "2026-11-12": 1
     },
@@ -11563,6 +11595,9 @@
     },
     "/tag/rene-robert": {
       "2026-07-08": 1
+    },
+    "/2025/01/02/palmes-i-diapasons": {
+      "2026-12-17": 1
     },
     "/2013/04/06/3987-meikai-el": {
       "2026-12-16": 1
@@ -14042,7 +14077,8 @@
       "2026-12-13": 3,
       "2026-12-14": 10,
       "2026-12-15": 56,
-      "2026-12-16": 11
+      "2026-12-16": 11,
+      "2026-12-17": 3
     },
     "inici": {
       "2026-07-07": 5,
@@ -14183,7 +14219,8 @@
       "2026-12-13": 1,
       "2026-12-14": 5,
       "2026-12-15": 5,
-      "2026-12-16": 2
+      "2026-12-16": 2,
+      "2026-12-17": 1
     },
     "category": {
       "2026-07-12": 1,
@@ -14284,7 +14321,8 @@
       "2026-12-07": 2,
       "2026-12-12": 4,
       "2026-12-15": 2,
-      "2026-12-16": 3
+      "2026-12-16": 3,
+      "2026-12-17": 1
     },
     "page": {
       "2026-07-12": 14,
@@ -15217,7 +15255,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1317
+      "count": 1320
     },
     {
       "name": "Google",
@@ -15237,7 +15275,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 43
+      "count": 44
     },
     {
       "name": "pocallum.cat",
