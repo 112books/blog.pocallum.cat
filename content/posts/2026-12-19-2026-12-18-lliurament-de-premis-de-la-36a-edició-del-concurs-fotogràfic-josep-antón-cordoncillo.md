@@ -40,4 +40,4 @@ A més —pobres veïnes—, vaig segrestar el senyal Bluetooth del barri per po
 
 A l’àlbum que comparteixo aquí podeu veure el lliurament dels premis, l’actuació dels col·leguis rockers i la postfesteta al Casal de Barri de la Prosperitat.
 
-Si voleu veure les fotografies guanyadores, haureu de passar pel web de [9BarrisImatge](https://9barrisimatge.org).
+Si voleu veure les fotografies guanyadores —i els seus noms, haureu de passar pel web de [9BarrisImatge](https://9barrisimatge.org).
