@@ -20,7 +20,7 @@ tags:
   - fotografia de concerts
   - fotografia musical
   - jazz contemporani
-thumbnail: /media/L1580599.jpg
+thumbnail: /media/L1580568.jpg
 thumbnail_alt: Héctor Tejedo amb el seu Trio en un moment a la seva actuació al JazzSi
 image: /media/L1580635.jpg
 image_alt: Héctor Tejedo Trio al concert dins la Setmana de Jazz de Barcelona
