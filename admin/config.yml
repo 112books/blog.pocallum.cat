@@ -42,7 +42,7 @@ collections:
       - { label: "URL àlbum (Google Fotos, etc.)", name: "album_url", widget: "string", required: false, hint: "Opcional — enllaç a l'àlbum complet de fotos" }
       - { label: "Draft", name: "draft", widget: "boolean", default: false }
       - { label: "Autor", name: "author", widget: "hidden", default: "Pocallum" }
-      - { label: "Contingut", name: "body", widget: "markdown", hint: "Vimeo: {{< vimeo 123456789 >}} · Imatges: posa sempre el text alternatiu dins els claudàtors → ![descripció de la foto](URL)" }
+      - { label: "Contingut", name: "body", widget: "markdown", hint: "Vídeos: enganxa la URL de Vimeo o YouTube (p. ex. https://vimeo.com/123456789 o https://youtu.be/XXXXXXXXXXX) tota sola a una línia i s'empotra automàticament. · Imatges: posa sempre el text alternatiu dins els claudàtors → ![descripció de la foto](URL)" }
       - { label: "— SEO —", name: "noindex", widget: "boolean", default: false, hint: "Marcar si NO vols que Google indexi aquest post" }
       - { label: "Títol SEO", name: "title-seo", widget: "string", required: false, hint: "Títol alternatiu per a Google (si diferent del visible)" }
       - { label: "Descripció SEO", name: "description", widget: "string", hint: "Màx. 155 caràcters per a Google", required: false }
