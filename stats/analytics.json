@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T13:40:04.487201Z",
+  "generated": "2026-12-20T21:00:34.882990Z",
   "period": {
     "start": "2025-12-20",
     "end": "2026-12-20"
   },
   "data_start": "2026-07-07",
-  "total": 3203,
+  "total": 4874,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -213,6 +213,10 @@
     {
       "date": "2026-08-25",
       "count": 8
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
     },
     {
       "date": "2026-08-27",
@@ -513,6 +517,10 @@
     {
       "date": "2026-11-09",
       "count": 20
+    },
+    {
+      "date": "2026-11-10",
+      "count": 1671
     },
     {
       "date": "2026-11-11",
@@ -15152,12 +15160,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2351
+      "count": 2352
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 698
+      "count": 699
     },
     {
       "name": "Firefox",
@@ -15167,7 +15175,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Dalvik",
@@ -15189,12 +15197,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 538
+      "count": 540
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 507
+      "count": 508
     },
     {
       "name": "Linux",
@@ -15216,7 +15224,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 1016
+      "count": 1019
     },
     {
       "name": "desktophd",
@@ -15238,7 +15246,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2174
+      "count": 2177
     },
     {
       "name": "United States",
