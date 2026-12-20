@@ -45,12 +45,20 @@
   <div class="single-body">
     <div class="prose">
       {{ $contingut := .Content }}
-      {{ $reAnchor := `<a[^>]*href="[^"]*vimeo\.com/(?:video/)?([0-9]+)[^"]*"[^>]*>.*?</a>` }}
-      {{ $reBare   := `([\s>([])(?:https?:)?//(?:www\.|player\.)?vimeo\.com/(?:video/)?([0-9]+)[^ <>"'()\\]*` }}
-      {{ $iframeAnchor := `<div class="video-wrap"><iframe src="https://player.vimeo.com/video/$1" title="Vídeo de Vimeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
-      {{ $iframeBare   := `$1<div class="video-wrap"><iframe src="https://player.vimeo.com/video/$2" title="Vídeo de Vimeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
-      {{ $contingut = replaceRE $reAnchor $iframeAnchor $contingut }}
-      {{ $contingut = replaceRE $reBare   $iframeBare   $contingut }}
+      {{/* Vimeo: enllaç o URL plana → iframe */}}
+      {{ $vimeoAnchor := `<a[^>]*href="[^"]*vimeo\.com/(?:video/)?([0-9]+)[^"]*"[^>]*>.*?</a>` }}
+      {{ $vimeoBare   := `([\s>([])(?:https?:)?//(?:www\.|player\.)?vimeo\.com/(?:video/)?([0-9]+)[^ <>"'()\\]*` }}
+      {{ $vimeoIframeA := `<div class="video-wrap"><iframe src="https://player.vimeo.com/video/$1" title="Vídeo de Vimeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
+      {{ $vimeoIframeB := `$1<div class="video-wrap"><iframe src="https://player.vimeo.com/video/$2" title="Vídeo de Vimeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
+      {{ $contingut = replaceRE $vimeoAnchor $vimeoIframeA $contingut }}
+      {{ $contingut = replaceRE $vimeoBare   $vimeoIframeB $contingut }}
+      {{/* YouTube: enllaç o URL plana (watch, youtu.be, embed, shorts) → iframe */}}
+      {{ $ytAnchor := `<a[^>]*href="[^"]*(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})[^"]*"[^>]*>.*?</a>` }}
+      {{ $ytBare   := `([\s>([])(?:https?:)?//(?:www\.|m\.)?(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})[^ <>"'()\\]*` }}
+      {{ $ytIframeA := `<div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/$1" title="Vídeo de YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
+      {{ $ytIframeB := `$1<div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/$2" title="Vídeo de YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="640" height="360"></iframe></div>` }}
+      {{ $contingut = replaceRE $ytAnchor $ytIframeA $contingut }}
+      {{ $contingut = replaceRE $ytBare   $ytIframeB $contingut }}
       {{ $contingut | safeHTML }}
     </div>
 
