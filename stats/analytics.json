@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T23:14:02.379754Z",
+  "generated": "2026-12-20T01:56:56.870757Z",
   "period": {
-    "start": "2025-12-19",
-    "end": "2026-12-19"
+    "start": "2025-12-20",
+    "end": "2026-12-20"
   },
   "data_start": "2026-07-07",
-  "total": 3193,
+  "total": 3203,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -668,13 +668,17 @@
     },
     {
       "date": "2026-12-19",
+      "count": 10
+    },
+    {
+      "date": "2026-12-20",
       "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 439
+      "count": 442
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -833,6 +837,10 @@
       "count": 12
     },
     {
+      "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
+      "count": 11
+    },
+    {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
       "count": 10
     },
@@ -842,10 +850,6 @@
     },
     {
       "path": "/2026/07/06/2026-07-03a05-24-festival-de-blues-de-barcelona",
-      "count": 10
-    },
-    {
-      "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
       "count": 10
     },
     {
@@ -877,15 +881,15 @@
     {
       "path": "/",
       "d7": 21,
-      "d30": 58,
-      "d90": 265,
-      "d365": 439
+      "d30": 60,
+      "d90": 258,
+      "d365": 442
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
       "d7": 1,
       "d30": 2,
-      "d90": 7,
+      "d90": 5,
       "d365": 88
     },
     {
@@ -906,20 +910,20 @@
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
       "d7": 0,
       "d30": 1,
-      "d90": 8,
+      "d90": 7,
       "d365": 49
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
       "d7": 0,
-      "d30": 4,
+      "d30": 3,
       "d90": 42,
       "d365": 42
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "d7": 1,
-      "d30": 6,
+      "d30": 5,
       "d90": 35,
       "d365": 35
     },
@@ -941,7 +945,7 @@
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
       "d30": 1,
-      "d90": 29,
+      "d90": 25,
       "d365": 29
     },
     {
@@ -962,14 +966,14 @@
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 25,
+      "d90": 20,
       "d365": 25
     },
     {
       "path": "/page/2",
-      "d7": 1,
+      "d7": 0,
       "d30": 5,
-      "d90": 23,
+      "d90": 21,
       "d365": 24
     },
     {
@@ -983,7 +987,7 @@
       "path": "/2026/08/19/2026-08-18-despedida-anike-lamoso",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 4,
       "d365": 20
     },
     {
@@ -1002,21 +1006,21 @@
     },
     {
       "path": "/2026/10/17/2026-10-16-sopar-dentitats-al-casal-de-barri-de-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 18,
       "d365": 18
     },
     {
       "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
-      "d7": 2,
+      "d7": 0,
       "d30": 4,
       "d90": 4,
       "d365": 18
     },
     {
       "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 17,
       "d365": 17
@@ -1030,9 +1034,9 @@
     },
     {
       "path": "/page/3",
-      "d7": 1,
+      "d7": 0,
       "d30": 4,
-      "d90": 17,
+      "d90": 16,
       "d365": 17
     },
     {
@@ -1079,7 +1083,7 @@
     },
     {
       "path": "/categories",
-      "d7": 3,
+      "d7": 2,
       "d30": 5,
       "d90": 14,
       "d365": 14
@@ -1121,9 +1125,9 @@
     },
     {
       "path": "/page/4",
-      "d7": 1,
+      "d7": 0,
       "d30": 4,
-      "d90": 13,
+      "d90": 12,
       "d365": 13
     },
     {
@@ -1135,7 +1139,7 @@
     },
     {
       "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "d7": 3,
+      "d7": 2,
       "d30": 12,
       "d90": 12,
       "d365": 12
@@ -1155,10 +1159,17 @@
       "d365": 12
     },
     {
+      "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
+      "d7": 1,
+      "d30": 1,
+      "d90": 2,
+      "d365": 11
+    },
+    {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
       "d7": 1,
       "d30": 3,
-      "d90": 4,
+      "d90": 3,
       "d365": 10
     },
     {
@@ -1172,26 +1183,19 @@
       "path": "/2026/07/06/2026-07-03a05-24-festival-de-blues-de-barcelona",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
-      "d365": 10
-    },
-    {
-      "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
-      "d7": 0,
-      "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 10
     },
     {
       "path": "/page/5",
       "d7": 0,
       "d30": 2,
-      "d90": 9,
+      "d90": 8,
       "d365": 9
     },
     {
       "path": "/2026/10/31/2026-10-28-i-29-festival-panor%C3%A0mic-fotoescriptures-al-cccb",
-      "d7": 1,
+      "d7": 0,
       "d30": 3,
       "d90": 9,
       "d365": 9
@@ -1207,7 +1211,7 @@
       "path": "/blog.pocallum.cat",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 9
     },
     {
@@ -1408,7 +1412,7 @@
     },
     {
       "path": "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat",
-      "d7": 3,
+      "d7": 1,
       "d30": 5,
       "d90": 5,
       "d365": 5
@@ -1521,7 +1525,7 @@
     {
       "path": "/2021/12/18/entrega-de-premis-del-31e-concurs-de-fotografia-josep-anton-cordoncillo",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 5
     },
@@ -1593,6 +1597,13 @@
       "d7": 0,
       "d30": 0,
       "d90": 0,
+      "d365": 4
+    },
+    {
+      "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
+      "d7": 4,
+      "d30": 4,
+      "d90": 4,
       "d365": 4
     },
     {
@@ -1690,6 +1701,13 @@
       "path": "/2012/01/22/placa-angel-pestana-prosperitat-barcelona",
       "d7": 0,
       "d30": 0,
+      "d90": 3,
+      "d365": 4
+    },
+    {
+      "path": "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat",
+      "d7": 1,
+      "d30": 2,
       "d90": 3,
       "d365": 4
     },
@@ -2065,13 +2083,6 @@
       "d365": 3
     },
     {
-      "path": "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat",
-      "d7": 0,
-      "d30": 1,
-      "d90": 2,
-      "d365": 3
-    },
-    {
       "path": "/2024/11/16/2024-11-15-sant-xibeco-el-persianas-los-influencers-muertos",
       "d7": 0,
       "d30": 0,
@@ -2116,6 +2127,13 @@
     {
       "path": "/category/fotografia-estenopeica",
       "d7": 0,
+      "d30": 2,
+      "d90": 2,
+      "d365": 2
+    },
+    {
+      "path": "/tag/blog-pocallum",
+      "d7": 1,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2234,7 +2252,7 @@
     },
     {
       "path": "/tag/viatges",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 2
@@ -2249,7 +2267,7 @@
     {
       "path": "/2023/10/05/2023-10-05-mixtur-sondar-te-electric-ensemble",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2549,7 +2567,7 @@
     },
     {
       "path": "/category/jupiter-12-35mm-f-2-8",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 2
@@ -2670,7 +2688,7 @@
       "path": "/2011/05/08/fotografia-la-cultura-va-de-festa-parc-de-la",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 2
     },
     {
@@ -3312,7 +3330,7 @@
     },
     {
       "path": "/category/leica-m6",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -3333,14 +3351,14 @@
     },
     {
       "path": "/category/jupiter-8-50-mm-f-2",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/category/nikon-28-mm-f2-8",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -3374,16 +3392,9 @@
       "d365": 1
     },
     {
-      "path": "/tag/blog-pocallum",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
       "path": "/category/superheadz-digital-harinezumi",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -3970,35 +3981,35 @@
     },
     {
       "path": "/category/cosina-cx-2",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/category/diana-f",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/baum-fest-2026",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/jorge-carri%C3%B3n",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/cafe%C3%AFna",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -6730,7 +6741,7 @@
       "path": "/2019/01/18/expo-efemerides-de-lany-1919-i-presentacio-25-documents-basics-sobre-prosperitat",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9206,8 +9217,8 @@
     }
   ],
   "by_section": {
-    "inici": 439,
-    "posts": 1661,
+    "inici": 442,
+    "posts": 1667,
     "cerca": 51,
     "arxiu": 38,
     "page": 113,
@@ -9218,7 +9229,7 @@
     "blog.pocallum.cat": 24,
     "?query-0-page=2": 9,
     "category": 219,
-    "tag": 201,
+    "tag": 202,
     "?query-0-page=10": 5,
     "?query-0-page=191": 5,
     "?query-0-page=188": 5,
@@ -9525,7 +9536,8 @@
       "2026-12-15": 5,
       "2026-12-16": 2,
       "2026-12-17": 1,
-      "2026-12-18": 4
+      "2026-12-18": 4,
+      "2026-12-19": 3
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -10045,6 +10057,17 @@
       "2026-10-02": 1,
       "2026-10-07": 1
     },
+    "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris": {
+      "2026-07-07": 2,
+      "2026-07-08": 1,
+      "2026-07-09": 1,
+      "2026-07-12": 1,
+      "2026-07-21": 2,
+      "2026-08-02": 1,
+      "2026-09-15": 1,
+      "2026-10-04": 1,
+      "2026-12-19": 1
+    },
     "/2026/09/10/2026-08-24a28-escapada-a-taull": {
       "2026-09-10": 4,
       "2026-09-17": 2,
@@ -10075,16 +10098,6 @@
       "2026-08-12": 1,
       "2026-08-28": 1,
       "2026-09-20": 1
-    },
-    "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris": {
-      "2026-07-07": 2,
-      "2026-07-08": 1,
-      "2026-07-09": 1,
-      "2026-07-12": 1,
-      "2026-07-21": 2,
-      "2026-08-02": 1,
-      "2026-09-15": 1,
-      "2026-10-04": 1
     },
     "/page/5": {
       "2026-09-20": 1,
@@ -10449,6 +10462,9 @@
       "2026-08-11": 1,
       "2026-08-15": 1
     },
+    "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo": {
+      "2026-12-19": 4
+    },
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.": {
       "2026-11-15": 4
     },
@@ -10519,6 +10535,12 @@
       "2026-09-25": 1,
       "2026-11-04": 1,
       "2026-11-06": 1
+    },
+    "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat": {
+      "2026-07-12": 1,
+      "2026-10-13": 1,
+      "2026-11-20": 1,
+      "2026-12-20": 1
     },
     "/2023/11/18/2023-11-18-sant-xibeco-i-santa-quinta-2023": {
       "2026-07-12": 2,
@@ -10763,11 +10785,6 @@
       "2026-12-13": 1,
       "2026-12-15": 1
     },
-    "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat": {
-      "2026-07-12": 1,
-      "2026-10-13": 1,
-      "2026-11-20": 1
-    },
     "/2024/11/16/2024-11-15-sant-xibeco-el-persianas-los-influencers-muertos": {
       "2026-07-12": 2,
       "2026-09-29": 1
@@ -10796,6 +10813,10 @@
     },
     "/category/fotografia-estenopeica": {
       "2026-12-08": 2
+    },
+    "/tag/blog-pocallum": {
+      "2026-12-07": 1,
+      "2026-12-19": 1
     },
     "/tag/castella": {
       "2026-11-22": 1,
@@ -11442,9 +11463,6 @@
     },
     "/tag/10-anys-de-date-una-huerta": {
       "2026-11-15": 1
-    },
-    "/tag/blog-pocallum": {
-      "2026-12-07": 1
     },
     "/category/superheadz-digital-harinezumi": {
       "2026-11-19": 1
@@ -14104,7 +14122,8 @@
       "2026-12-16": 11,
       "2026-12-17": 3,
       "2026-12-18": 3,
-      "2026-12-19": 1
+      "2026-12-19": 6,
+      "2026-12-20": 1
     },
     "inici": {
       "2026-07-07": 5,
@@ -14247,7 +14266,8 @@
       "2026-12-15": 5,
       "2026-12-16": 2,
       "2026-12-17": 1,
-      "2026-12-18": 4
+      "2026-12-18": 4,
+      "2026-12-19": 3
     },
     "category": {
       "2026-07-12": 1,
@@ -14349,7 +14369,8 @@
       "2026-12-12": 4,
       "2026-12-15": 2,
       "2026-12-16": 3,
-      "2026-12-17": 1
+      "2026-12-17": 1,
+      "2026-12-19": 1
     },
     "page": {
       "2026-07-12": 14,
@@ -15284,12 +15305,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1324
+      "count": 1327
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 232
+      "count": 234
     },
     {
       "name": "9barrisimatge.org",
