@@ -20,6 +20,7 @@ tags:
   - fotografia de concerts
   - fotografia musical
   - jazz contemporani
+  - Pocallum
 thumbnail: /media/L1580568.jpg
 thumbnail_alt: Héctor Tejedo amb el seu Trio en un moment a la seva actuació al JazzSi
 image: /media/L1580635.jpg
