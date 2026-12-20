@@ -30,7 +30,7 @@ Cada desament desa un commit a la branca `develop` i llança sols dos desplegame
 | **Text alt de la imatge principal** | Descripció curta. Si és buit, s'usa el títol. |
 | **URL àlbum** | Opcional: enllaç a Google Fotos o similar («Veure l'àlbum complet →»). |
 | **Draft** | Marcat = esborrany: **no es publica** a staging ni a producció. |
-| **Contingut** | El text en Markdown. Imatges: `![descripció de la foto](URL)`. Vimeo: `{{< vimeo 123456789 >}}`. |
+| **Contingut** | El text en Markdown. Imatges: `![descripció de la foto](URL)`. Vimeo: **enganxa la URL** (`https://vimeo.com/123456789`) tot sol a una línia — s'empotra sol. També funciona dins un enllaç (`[clip](https://vimeo.com/123456789)`). |
 | **— SEO —** | `noindex` (no indexar), «Títol SEO» i «Descripció SEO» (màx. 155 car.). Opcionals. |
 
 ## Data i hora: per a què serveix

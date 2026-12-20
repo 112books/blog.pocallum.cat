@@ -54,4 +54,4 @@ Sens dubte, una proposta ben interessant que ara mateix torno a gaudir escoltant
 - [**Danilo Tarso**](https://www.danilotarso.com/ca/home-catala/) — _piano_
 - [**Lluís Naval**](https://www.jazzterrassa.org/ca/artista/lluis-naval) — _bateria_
 
-{{< 1256817561 >}}
+https://vimeo.com/1256817561
