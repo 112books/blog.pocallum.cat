@@ -33,14 +33,28 @@ De l'auditoria del 2026-10-02: 10 de `pocallum.cat/sites/default/files/*` (rutes
 Comprovat el 2026-10-20: `blog.pocallum.cat` té el TXT `google-site-verification=DEMhy57yvKrKuqiZ4Ym1_suj13AmNy5DyAzr3OklaKM` (i l'àpex `pocallum.cat` el seu, `HA1EtBzA-…`) i l'usuari confirma que la propietat **està verificada des de fa anys**. No cal cap token ni meta tag al codi.
 - **Opcional:** assegurar que el `sitemap.xml` estigui enviat a la propietat de `blog.pocallum.cat`.
 
+### 4. Deploys de producció fallits per timeout SSH a Dinahosting (2026-12-21)
+Dos runs del 2026-12-21 (`50738089558` a les 05:52 i `50798150770` a les 12:20), tots dos disparats per commits del bot d'analítica, van fallar amb `ssh: connect to host ... port 22: Connection timed out` als 3 intents d'rsync. El build i la resta del job són correctes; el deploy del commit de codi del mateix dia (`50812371427`) va sortir bé.
+- **Què cal:** esbrinar si Dinahosting limita connexions SSH seguides (n'hi ha hagut moltes en pocs minuts per l'analítica) o si és inestabilitat de xarxa.
+- **Mitigacions possibles:** reintents amb espera més llarga (ara 10 s), una sola connexió SSH amb `ControlMaster`, o baixar la freqüència dels commits d'analítica que disparen deploy (ara el workflow només desplega si les dades canvien).
+- **Nota:** el job `notifica` ja obre (o comenta) l'Issue `deploy-failure` i menciona `@112books`, així que l'avís funciona.
+
 ## P2
 
 ### 3b. Extreure el tema a un repositori propi (MIT) — ✅ FET (2026-12-21)
 Decidit (2026-12-21): el **codi** del tema es publica sota **MIT** i els **continguts, fotografies i marca** queden reservats.
-- **Publicat:** https://github.com/112books/hugo-theme-pocallum (públic, GitHub detecta **MIT**). Conté `layouts/`, `assets/`, `static/fonts/` (OFL/PD), `archetypes/`, `theme.toml`, `LICENSE`, `NOTICE.md`, `README.md` (llista completa de `[params]`) i `exampleSite/` amb 3 posts i imatges placeholder. Còpia local: `../hugo-theme-pocallum`.
+- **Publicat:** https://github.com/112books/hugo-theme-pocallum (públic, GitHub detecta **MIT**). Conté `layouts/`, `assets/`, `static/fonts/` (OFL/PD), `archetypes/`, `theme.toml`, `LICENSE`, `NOTICE.md`, `README.md` (llista completa de `[params]`) i `exampleSite/` amb 3 posts i imatges placeholder. El repo del tema és la font de veritat; **no hi ha encara clon local** a `../hugo-theme-pocallum` (el directori existeix buit).
 - **Marca parametritzada** a `themes/blog/` (i al repo del tema): `params.brand`, `brandDomain`, `tagline`, `heroEyebrow`, `heroSub`, `authorShort`, `authorRole`, `authorBio`, `contactEmail`, `webPare*`, `poweredBy*`, `llmsIntro`, `archiveEyebrow`, `legacyImageBase` + el partial nou `partials/brand.html`. Verificat: el build del blog surt idèntic (les úniques diferències del diff són el títol nondeterminista de les taxonomies de Hugo, que ja varia entre dos builds iguals).
 - **Arxers d'aquest repo:** `LICENSE` (MIT net, perquè GitHub el reconegui), `NOTICE.md` (abast + tercers), `README.md`, `theme.toml`, `content/aviso-legal.md` («Codi i llicències»).
 - **Pendent opcional:** que aquest repo faci servir el tema com a submòdul del repo nou (ara `themes/blog/` i el repo del tema són còpia idèntica; caldrà mantenir-los sincronitzats a mà o fer el canvi a submòdul).
+
+### 3c. Decidir si el tema es fa servir com a submòdul
+Ara `themes/blog/` d'aquest repo i el repo [hugo-theme-pocallum](https://github.com/112books/hugo-theme-pocallum) són **còpia idèntica**: cada canvi del tema s'ha de fer als dos llocs.
+- **Opció:** `git submodule add https://github.com/112books/hugo-theme-pocallum.git themes/blog` (mateix nom de carpeta) i treure `themes/blog/` d'aquest repo. Els workflows no referencien `themes/`, així que en principi no cal tocar res més.
+- **Atenció:** un push a `develop` desplega a producció; fer-ho en un moment tranquil i verificant el build.
+
+### 3d. Fitxa pròpia del tema a linuxbcn.com (opcional)
+`docs/linuxbcn-projecte/` ja té la fitxa actualitzada del blog (`blog-pocallum`). Si es vol, es pot crear `content/projectes/hugo-theme-pocallum/` a `linuxbcn-2026` com a projecte de programari lliure (què és, què resol, instal·lació, llicència MIT, enllaços al repo i a l'exampleSite).
 
 ### 4. Aprimar el repositori (`.git` = 960 MB)
 El codi no pesa això: són **blobs històrics** (imatges antigues i commits de migració). Retallar les imatges d'avui no els elimina.
