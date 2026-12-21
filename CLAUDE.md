@@ -20,6 +20,25 @@ Blog personal de **Pocallum** (Joan Linux Martínez), fotògraf cultural a Barce
 
 ---
 
+## Llicències (decidit 2026-12-21)
+
+Separació explícita entre **codi lliure** i **continguts reservats** (decisió de l'usuari: el tema pot ser lliure, els textos/fotografies/disseny/marca no).
+
+| Què | Llicència | On |
+|-----|-----------|-----|
+| **Codi** (layouts, CSS, JS, scripts, workflows, panells, `.htaccess`, `hugo.toml` com a plantilla) | **MIT** © 2026 Joan Linux Martínez (titular triat per l'usuari: persona física) | `LICENSE` |
+| **Continguts** (`content/**`), **fotografies** (`static/media/**`, `static/linuxbcn-org/**`, `static/images/**`), **marca i identitat visual** (nom Pocallum / blog.pocallum.cat, logo, favicon, composició gràfica), **dades** (`static/stats/analytics.json`, `data/**`) i **docs** (`docs/**`, `CLAUDE.md`) | **Tots els drets reservats** | `NOTICE.md` |
+| **Tipografies** autoallotjades | Inter, Syne i IBM Plex Sans Condensed = **SIL OFL 1.1**; ChicagoFLF = **domini públic** (declaració literal de Robin Casady a la taula `name` del TTF original: nameID 0 + nameID 13 «Public Domain») | `static/fonts/OFL.txt` |
+| **Tercers dins del repo** | Chart.js 4.4.0 (**MIT**, `static/stats/vendor/chart.umd.min.js`) · Sveltia CMS 0.234.0 (**MIT**, `static/admin/vendor/sveltia-cms.js`) | `NOTICE.md` |
+| **Serveis/eines externes** | Hugo (Apache 2.0) · Pagefind (MIT) · giscus (MIT) · GoatCounter (**EUPL 1.2 modificada**; el `count.js` es carrega del CDN `gc.zgo.at`) | `NOTICE.md` |
+
+- `themes/blog/theme.toml` ja declara `license = "MIT"` i `licenselink` → `blob/main/LICENSE` (abans apuntava a un `LICENSE` **que no existia**; s'ha creat).
+- `content/aviso-legal.md`: l'apartat de propietat intel·lectual ara separa continguts/marca (reservat) del **codi (MIT)**, amb un apartat nou «Codi i llicències». Abans deia que el «codi» també era reservat, en contradicció amb `theme.toml`.
+- `README.md` nou a l'arrel: guia de muntatge (requisits, local, tema en un altre lloc, què cal canviar de marca, configuració, contingut, cerca, analytics, CMS, deploy i secrets, scripts, llicències).
+- **Pendent:** extreure `themes/blog/` a un repo propi de tema amb `exampleSite/` → `docs/PENDENTS.md` § 3b.
+
+---
+
 ## Estat actual del WordPress (radiografia)
 
 | Dada | Valor |

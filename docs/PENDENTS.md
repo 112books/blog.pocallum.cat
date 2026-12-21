@@ -35,6 +35,12 @@ Comprovat el 2026-10-20: `blog.pocallum.cat` té el TXT `google-site-verificatio
 
 ## P2
 
+### 3b. Extreure el tema a un repositori propi (MIT)
+Decidit (2026-12-21): el **codi** del tema es publica sota **MIT** i els **continguts, fotografies i marca** queden reservats. Ja és fet a l'arrel d'aquest repo: `LICENSE`, `NOTICE.md`, `README.md`, `themes/blog/theme.toml` i l'apartat «Codi i llicències» de `content/aviso-legal.md`.
+- **Què queda:** crear un repo nou (p. ex. `hugo-theme-pocallum`) amb només `themes/blog/**` + `LICENSE` + `README.md` + un `exampleSite/` amb 2-3 posts inventats i imatges d'exemple, i enllaçar-lo des d'aquest repo.
+- **Abans de publicar-lo:** parametritzar la marca (ara fixada a `header.html`, `footer.html`, `seo.html`, `img.html`, `home.llms.txt`, `home.llmsfull.txt`, `404.html`, `static/images/logo.svg`, `static/favicon.ico`) i treure'n `static/.htaccess` amb regles de pocallum.cat.
+- **Atenció:** un push a `develop` desplega a producció. Els canvis de llicències no necessiten deploy de contingut però sí que surten al lloc (`/aviso-legal/` i `/fonts/OFL.txt`).
+
 ### 4. Aprimar el repositori (`.git` = 960 MB)
 El codi no pesa això: són **blobs històrics** (imatges antigues i commits de migració). Retallar les imatges d'avui no els elimina.
 - **Com:** `git filter-repo --strip-blobs-bigger-than 2M` (o per rutes) → `git push --force` a `develop` i `main` → **cal re-clonar** tots els clons, i el CMS (Sveltia) treballa sobre `develop`, així que s'ha de fer en un moment tranquil.

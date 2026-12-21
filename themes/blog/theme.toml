@@ -1,10 +1,23 @@
-name = "Blog"
+name = "Blog Pocallum"
 license = "MIT"
 licenselink = "https://github.com/112books/blog.pocallum.cat/blob/main/LICENSE"
-description = "Tema del blog de Pocallum — derivat del sistema de disseny de pocallum.cat (PROVISIONAL, fase 4)"
+description = "Tema Hugo del blog fotogràfic de Pocallum: llistat cronològic, arxiu mensual, taxonomies de càmeres i òptiques, cerca Pagefind, lightbox, SEO/JSON-LD, llms.txt i RSS. El codi és MIT; la marca, el contingut i les fotografies no s'inclouen (vegeu NOTICE.md)."
 homepage = "https://blog.pocallum.cat/"
-tags = ["blog", "photography", "minimal"]
-features = []
+demosite = "https://blog.pocallum.cat/"
+tags = ["blog", "photography", "minimal", "catalan", "search", "seo"]
+features = [
+  "cronological-list",
+  "monthly-archive",
+  "camera-lens-taxonomies",
+  "pagefind-search",
+  "lightbox",
+  "seo-partial",
+  "json-ld",
+  "llms-txt",
+  "rss",
+  "static-comments",
+  "404-page",
+]
 min_version = "0.146.0"
 
 [author]
