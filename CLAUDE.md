@@ -35,7 +35,9 @@ Separació explícita entre **codi lliure** i **continguts reservats** (decisió
 - `themes/blog/theme.toml` ja declara `license = "MIT"` i `licenselink` → `blob/main/LICENSE` (abans apuntava a un `LICENSE` **que no existia**; s'ha creat).
 - `content/aviso-legal.md`: l'apartat de propietat intel·lectual ara separa continguts/marca (reservat) del **codi (MIT)**, amb un apartat nou «Codi i llicències». Abans deia que el «codi» també era reservat, en contradicció amb `theme.toml`.
 - `README.md` nou a l'arrel: guia de muntatge (requisits, local, tema en un altre lloc, què cal canviar de marca, configuració, contingut, cerca, analytics, CMS, deploy i secrets, scripts, llicències).
-- **Pendent:** extreure `themes/blog/` a un repo propi de tema amb `exampleSite/` → `docs/PENDENTS.md` § 3b.
+- **Tema publicat (2026-12-21):** https://github.com/112books/hugo-theme-pocallum — repo propi, públic, GitHub reconeix **MIT**. Conté el tema sol + `exampleSite/` + README amb tots els `[params]`. **La marca està parametritzada** (`params.brand`, `brandDomain`, `tagline`, `heroEyebrow`, `heroSub`, `authorShort`, `authorRole`, `authorBio`, `contactEmail`, `webPare*`, `poweredBy*`, `llmsIntro`, `archiveEyebrow`, `legacyImageBase`) amb el partial `partials/brand.html`.
+- ⚠️ `themes/blog/` d'aquest repo i el repo del tema són **còpia idèntica**: qualsevol canvi al tema s'ha de fer als dos llocs (o passar a submòdul, pendent de decidir).
+- `LICENSE` ha de ser el text MIT **net** (sense notes al mateix fitxer): si hi ha text extra, GitHub no detecta la llicència. L'abast va a `NOTICE.md`.
 
 ---
 

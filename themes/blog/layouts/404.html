@@ -22,7 +22,7 @@
 
   <main class="e404-main" id="main-content">
     <a href="{{ .Site.Home.RelPermalink }}" class="e404-logo" aria-label="{{ .Site.Title }}">
-      blog<span class="e404-logo-dot">.</span>pocallum<span class="e404-logo-dot">.</span>cat
+      {{ partial "brand.html" (dict "class" "e404-logo-dot") }}
     </a>
 
     <div class="e404-content">

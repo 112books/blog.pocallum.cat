@@ -5,7 +5,7 @@
 {{ $abbrs := dict "1" "gen" "2" "feb" "3" "mar" "4" "abr" "5" "mai" "6" "jun" "7" "jul" "8" "ago" "9" "set" "10" "oct" "11" "nov" "12" "des" }}
 <header class="page-header">
   <div class="container">
-    <p class="page-eyebrow">Des de desembre de 2010</p>
+    <p class="page-eyebrow">{{ site.Params.archiveEyebrow | default "Arxiu" }}</p>
     <h1 class="page-title">Arxiu</h1>
     <p class="page-intro">El túnel del temps de la crònica: els anys, un darrere l&#39;altre.</p>
   </div>

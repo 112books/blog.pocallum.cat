@@ -2,8 +2,8 @@
   <div class="footer-inner">
 
     <div class="footer-brand">
-      <p class="footer-logo">blog<span class="footer-logo-dot">.</span>pocallum<span class="footer-logo-dot">.</span>cat</p>
-      <p class="footer-tagline">Crònica fotogràfica des del 2010</p>
+      <p class="footer-logo">{{ partial "brand.html" (dict "class" "footer-logo-dot") }}</p>
+      <p class="footer-tagline">{{ site.Params.tagline | default site.Params.description }}</p>
     </div>
 
     <nav class="footer-nav-row" aria-label="Navegació peu de pàgina">
@@ -40,16 +40,18 @@
 
   <div class="footer-legal">
     <div class="footer-legal-left">
-      <p>&copy; {{ now.Year }} Pocallum · {{ .Site.Params.author }}</p>
+      <p>&copy; {{ now.Year }} {{ site.Params.brand | default .Site.Title }} · {{ .Site.Params.author }}</p>
       <nav class="footer-legal-links" aria-label="Pàgines legals">
         <a href="{{ "aviso-legal/" | relURL }}">Avís legal</a>
         <a href="{{ "politica-de-privacidad/" | relURL }}">Privacitat</a>
         <a href="{{ "politica-de-cookies/" | relURL }}">Cookies</a>
       </nav>
     </div>
+    {{ with site.Params.poweredBy }}
     <div class="footer-powered">
-      <a href="https://linuxbcn.com" target="_blank" rel="noopener noreferrer" class="footer-powered-link">Powered by <strong>LinuxBCN.com</strong></a>
-      <p class="footer-powered-services">Consultancy | Development | Hosting | Design</p>
+      <a href="{{ site.Params.poweredByUrl }}" target="_blank" rel="noopener noreferrer" class="footer-powered-link">Powered by <strong>{{ . }}</strong></a>
+      <p class="footer-powered-services">{{ site.Params.poweredByServices | default "Consultancy | Development | Hosting | Design" }}</p>
     </div>
+    {{ end }}
   </div>
 </footer>

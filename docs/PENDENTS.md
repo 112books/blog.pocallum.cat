@@ -35,11 +35,12 @@ Comprovat el 2026-10-20: `blog.pocallum.cat` té el TXT `google-site-verificatio
 
 ## P2
 
-### 3b. Extreure el tema a un repositori propi (MIT)
-Decidit (2026-12-21): el **codi** del tema es publica sota **MIT** i els **continguts, fotografies i marca** queden reservats. Ja és fet a l'arrel d'aquest repo: `LICENSE`, `NOTICE.md`, `README.md`, `themes/blog/theme.toml` i l'apartat «Codi i llicències» de `content/aviso-legal.md`.
-- **Què queda:** crear un repo nou (p. ex. `hugo-theme-pocallum`) amb només `themes/blog/**` + `LICENSE` + `README.md` + un `exampleSite/` amb 2-3 posts inventats i imatges d'exemple, i enllaçar-lo des d'aquest repo.
-- **Abans de publicar-lo:** parametritzar la marca (ara fixada a `header.html`, `footer.html`, `seo.html`, `img.html`, `home.llms.txt`, `home.llmsfull.txt`, `404.html`, `static/images/logo.svg`, `static/favicon.ico`) i treure'n `static/.htaccess` amb regles de pocallum.cat.
-- **Atenció:** un push a `develop` desplega a producció. Els canvis de llicències no necessiten deploy de contingut però sí que surten al lloc (`/aviso-legal/` i `/fonts/OFL.txt`).
+### 3b. Extreure el tema a un repositori propi (MIT) — ✅ FET (2026-12-21)
+Decidit (2026-12-21): el **codi** del tema es publica sota **MIT** i els **continguts, fotografies i marca** queden reservats.
+- **Publicat:** https://github.com/112books/hugo-theme-pocallum (públic, GitHub detecta **MIT**). Conté `layouts/`, `assets/`, `static/fonts/` (OFL/PD), `archetypes/`, `theme.toml`, `LICENSE`, `NOTICE.md`, `README.md` (llista completa de `[params]`) i `exampleSite/` amb 3 posts i imatges placeholder. Còpia local: `../hugo-theme-pocallum`.
+- **Marca parametritzada** a `themes/blog/` (i al repo del tema): `params.brand`, `brandDomain`, `tagline`, `heroEyebrow`, `heroSub`, `authorShort`, `authorRole`, `authorBio`, `contactEmail`, `webPare*`, `poweredBy*`, `llmsIntro`, `archiveEyebrow`, `legacyImageBase` + el partial nou `partials/brand.html`. Verificat: el build del blog surt idèntic (les úniques diferències del diff són el títol nondeterminista de les taxonomies de Hugo, que ja varia entre dos builds iguals).
+- **Arxers d'aquest repo:** `LICENSE` (MIT net, perquè GitHub el reconegui), `NOTICE.md` (abast + tercers), `README.md`, `theme.toml`, `content/aviso-legal.md` («Codi i llicències»).
+- **Pendent opcional:** que aquest repo faci servir el tema com a submòdul del repo nou (ara `themes/blog/` i el repo del tema són còpia idèntica; caldrà mantenir-los sincronitzats a mà o fer el canvi a submòdul).
 
 ### 4. Aprimar el repositori (`.git` = 960 MB)
 El codi no pesa això: són **blobs històrics** (imatges antigues i commits de migració). Retallar les imatges d'avui no els elimina.

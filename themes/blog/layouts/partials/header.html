@@ -2,7 +2,7 @@
   <nav class="nav" aria-label="Navegació principal">
 
     <a href="{{ .Site.Home.RelPermalink }}" class="nav-logo" aria-label="{{ .Site.Title }}">
-      <span class="nav-logo-name">blog<span class="nav-logo-dot">.</span>pocallum<span class="nav-logo-dot">.</span>cat</span>
+      <span class="nav-logo-name">{{ partial "brand.html" (dict "class" "nav-logo-dot") }}</span>
     </a>
 
     <button class="nav-toggle" id="js-nav-toggle" aria-expanded="false" aria-controls="js-nav-menu"

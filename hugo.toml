@@ -64,6 +64,24 @@ defaultContentLanguage = "ca"
   author      = "Joan Linux Martínez"
   description = "Crònica fotogràfica tal com raja. Des del 2010."
   brandShort  = "Pocallum"   # sufix curt del <title> (el nom complet fa els títols massa llargs a SERP)
+
+  # ── Marca i textos del tema (theme/blog) ──────────────────────────────
+  brand       = "Pocallum"                 # nom curt: peu, descripcions SEO, schema, llms
+  brandDomain = "blog.pocallum.cat"        # text del logotip (capçalera, peu, 404, portada)
+  tagline     = "Crònica fotogràfica des del 2010"
+  heroEyebrow = "Crònica fotogràfica tal com raja · Barcelona des del 2010"
+  heroSub     = 'Camera<span class="home-hero-amp">&amp;</span>action<span class="home-hero-bang">!</span>'
+  authorShort = "Joan Linux"               # CTA al final dels posts
+  authorRole  = "fotògraf de cultura en directe"
+  authorBio   = "fotògraf de cultura en directe a Barcelona (actiu des del 2002)"
+  contactEmail = "hola@pocallum.cat"
+  webPareLabel = "Pocallum.cat"            # etiqueta de l'enllaç al web pare (llms.txt)
+  webPareContact = "contacte/"             # pàgina de contacte del web pare
+  archiveEyebrow = "Des de desembre de 2010"   # text sobre el títol de /arxiu/
+  llmsIntro   = "Crònica fotogràfica de Pocallum (Joan Linux Martínez), fotògraf cultural a Barcelona. Concerts, festivals, càmeres analògiques i digitals, òptiques, viatges i vida de barri, des del 2010. Contingut en català."
+  legacyImageBase = "https://blog.pocallum.cat/wp-content/"   # imatges del llegat WordPress (opcional)
+  poweredBy    = "LinuxBCN.com"            # crèdit del peu (buit = no surt)
+  poweredByUrl = "https://linuxbcn.com"
   instagram   = "https://www.instagram.com/pocallum"
   facebook    = "https://www.facebook.com/pocallum"
   webPare     = "https://pocallum.cat"

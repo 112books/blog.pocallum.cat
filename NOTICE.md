@@ -23,8 +23,21 @@ lliurement, inclòs en productes propis, **sempre que**:
 1. Es conservi l'avís de copyright i el text de la llicència (a `LICENSE`).
 2. No se n'usurpi la marca ni se n'atribuïssin els continguts.
 
+Concretament, l'MIT cobreix (el que hi ha dins del repositori):
+
+- `themes/blog/layouts/**` — plantilles de Hugo (HTML, `llms.txt`, `robots.txt`, sitemap)
+- `themes/blog/assets/**` — CSS i JavaScript del tema
+- `themes/blog/theme.toml` — metadades del tema
+- `archetypes/**` — arquetips de contingut
+- `scripts/**` — scripts d'automatització (Python, shell)
+- `.github/workflows/**` — workflows de CI/CD (plantilles)
+- `static/admin/index.html`, `static/stats/index.html` i els `.htaccess` — codi dels panells i regles del servidor
+- `hugo.toml` — com a plantilla de configuració
+
 La llicència **no** s'estén als continguts, les imatges, la marca ni la
 documentació interna: aquests queden amb tots els drets reservats (secció 2).
+El mateix tema també es publica com a tema independent a
+[112books/hugo-theme-pocallum](https://github.com/112books/hugo-theme-pocallum) (MIT).
 
 ## 2. Continguts, imatges i marca — tots els drets reservats
 

@@ -1,0 +1,6 @@
+{{- /* Domini del lloc amb els punts embolcallats en un <span> (logotip tipogràfic).
+       Es pot sobreescriure amb params.brandDomain; si no, es deriva de baseURL. */ -}}
+{{- $domain := site.Params.brandDomain | default (replaceRE "^https?://" "" site.BaseURL | replaceRE "/.*$" "") -}}
+{{- $cls := .class | default "brand-dot" -}}
+{{- $span := printf `<span class="%s">.</span>` $cls -}}
+{{- replace $domain "." $span | safeHTML -}}

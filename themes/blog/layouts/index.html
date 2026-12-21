@@ -3,13 +3,13 @@
 {{ $pag   := .Paginate $posts 8 }}
 
 {{ if eq $pag.PageNumber 1 }}
-{{ $bg := site.Home.Params.imatgeFons | default "https://blog.pocallum.cat/wp-content/uploads/2025/09/2025-09-16-LC-A-Foma400-Varies-0007-1536x942.jpg" }}
+{{ $bg := site.Home.Params.imatgeFons | default site.Params.defaultOgImage }}
 {{ $bgSm := replaceRE "-1536x942" "-1024x628" $bg }}
 <div class="home-hero" style="background-image:url('{{ $bg }}');background-image:image-set(url('{{ $bgSm }}') 1x,url('{{ $bg }}') 2x)" aria-hidden="false">
   <div class="home-hero-overlay" aria-hidden="true"></div>
   <div class="home-hero-content container">
-    <p class="home-hero-eyebrow">Crònica fotogràfica tal com raja · Barcelona des del 2010</p>
-    <h1 class="home-hero-title">blog<span class="home-hero-dot">.</span>pocallum<span class="home-hero-dot">.</span>cat<br><span class="home-hero-sub">Camera<span class="home-hero-amp">&amp;</span>action<span class="home-hero-bang">!</span></span></h1>
+    <p class="home-hero-eyebrow">{{ site.Params.heroEyebrow | default site.Params.description }}</p>
+    <h1 class="home-hero-title">{{ partial "brand.html" (dict "class" "home-hero-dot") }}<br><span class="home-hero-sub">{{ site.Params.heroSub | default "Camera&amp;action!" | safeHTML }}</span></h1>
   </div>
 </div>
 {{ else }}

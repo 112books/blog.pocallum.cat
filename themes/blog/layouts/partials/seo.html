@@ -10,6 +10,7 @@
 
 {{/* ── Títol: es respecta el títol original dels posts (amb la data inclosa) ── */}}
 {{- $titleSEO := index .Params "title-seo" | default .Title -}}
+{{- $brand := .Site.Params.brand | default .Site.Title -}}
 
 {{/* ── Description ── */}}
 {{- $desc := .Site.Params.description | plainify | strings.TrimSpace -}}
@@ -18,21 +19,21 @@
 {{- else if and (eq .Kind "term") .Pages -}}
   {{- $n := len .Pages -}}
   {{- if eq .Data.Singular "category" -}}
-    {{- $desc = printf "%d %s fotografiades amb %s. Crònica fotogràfica de Pocallum." $n (cond (eq $n 1) "crònica" "cròniques") .Title -}}
+    {{- $desc = printf "%d %s fotografiades amb %s. Crònica fotogràfica de %s." $n (cond (eq $n 1) "crònica" "cròniques") .Title $brand -}}
   {{- else -}}
-    {{- $desc = printf "%d %s amb l'etiqueta «%s». Crònica fotogràfica de Pocallum." $n (cond (eq $n 1) "crònica" "cròniques") .Title -}}
+    {{- $desc = printf "%d %s amb l'etiqueta «%s». Crònica fotogràfica de %s." $n (cond (eq $n 1) "crònica" "cròniques") .Title $brand -}}
   {{- end -}}
 {{- else if and (eq .Kind "taxonomy") .Data.Terms -}}
   {{- if eq .Data.Singular "category" -}}
-    {{- $desc = printf "Índex de càmeres i òptiques del blog de Pocallum: %d equips amb què s'han fet les cròniques." (len .Data.Terms) -}}
+    {{- $desc = printf "Índex de càmeres i òptiques del blog de %s: %d equips amb què s'han fet les cròniques." $brand (len .Data.Terms) -}}
   {{- else -}}
-    {{- $desc = printf "Índex d'etiquetes del blog de Pocallum: %d temes, tècniques i conceptes de les cròniques." (len .Data.Terms) -}}
+    {{- $desc = printf "Índex d'etiquetes del blog de %s: %d temes, tècniques i conceptes de les cròniques." $brand (len .Data.Terms) -}}
   {{- end -}}
 {{- else if .Summary -}}
   {{- $desc = .Summary | plainify | strings.TrimSpace -}}
 {{- end -}}
 {{- if eq (strings.TrimSpace $desc) "" -}}
-  {{- $desc = printf "%s. Crònica fotogràfica de Pocallum." .Title -}}
+  {{- $desc = printf "%s. Crònica fotogràfica de %s." .Title $brand -}}
 {{- end -}}
 {{- $desc = $desc | plainify | strings.TrimSpace | truncate 155 -}}
 
@@ -110,7 +111,7 @@
 {{ if $ogImage }}<meta name="twitter:image" content="{{ $ogImage }}">{{ end }}
 
 {{/* ── JSON-LD ── */}}
-{{- $org := dict "@type" "Organization" "@id" (printf "%s#organization" .Site.BaseURL) "name" "Pocallum" "url" .Site.Params.webPare "logo" (dict "@type" "ImageObject" "url" ("images/logo.svg" | absURL)) "sameAs" (slice .Site.Params.webPare .Site.Params.instagram .Site.Params.facebook) -}}
+{{- $org := dict "@type" "Organization" "@id" (printf "%s#organization" .Site.BaseURL) "name" $brand "url" .Site.Params.webPare "logo" (dict "@type" "ImageObject" "url" ("images/logo.svg" | absURL)) "sameAs" (slice .Site.Params.webPare .Site.Params.instagram .Site.Params.facebook) -}}
 {{- $author := dict "@type" "Person" "@id" (printf "%s#author" .Site.BaseURL) "name" .Site.Params.author "url" ("about/" | absURL) "sameAs" (slice .Site.Params.webPare .Site.Params.instagram .Site.Params.facebook) -}}
 {{ if .IsHome }}
 <script type="application/ld+json">

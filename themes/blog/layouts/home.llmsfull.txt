@@ -1,11 +1,12 @@
-# Blog de Pocallum — índex complet
+# Blog de {{ site.Params.brand | default .Site.Title }} — índex complet
 
-> Crònica fotogràfica de Pocallum (Joan Linux Martínez), fotògraf cultural a Barcelona. Concerts, festivals, càmeres analògiques i digitals, òptiques, viatges i vida de barri, des del 2010. Contingut en català.
+> {{ site.Params.llmsIntro | default .Site.Params.description }}
 
 ## Sobre l'autor
 
-- Joan Linux Martínez, fotògraf de cultura en directe a Barcelona (actiu des del 2002).
-- Web professional i serveis: https://pocallum.cat
+- {{ site.Params.author }}, {{ site.Params.authorBio | default site.Params.authorRole }}.
+{{ with site.Params.webPare }}- Web professional i serveis: {{ . }}
+{{ end }}
 - Sobre el blog: {{ .Site.BaseURL }}about/
 - Contacte: {{ .Site.BaseURL }}contact/
 

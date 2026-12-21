@@ -70,39 +70,35 @@ rsync -avz USUARI@SERVIDOR:~/www/blog/wp-content/uploads/ static/uploads/
 
 ## 4. Fer servir el tema en un altre lloc
 
-El tema **encara no és un repositori independent**: viu dins de `themes/blog/`.
-Pots reutilitzar-lo de dues maneres:
+El tema es publica **com a tema independent**:
+
+👉 **[github.com/112books/hugo-theme-pocallum](https://github.com/112books/hugo-theme-pocallum)** (MIT)
+
+Allà hi ha el tema sol (`layouts/`, `assets/`, `static/fonts/`, `exampleSite/`
+amb 3 posts de mostra i imatges placeholders), la llista completa de
+`[params]` i el README de muntatge. El codi és el mateix que el de
+`themes/blog/` d'aquest repo.
 
 ```bash
-# A) Copiar-lo (el més simple)
-cp -r themes/blog ~/el-meu-blog/themes/blog
-# i al teu hugo.toml:  theme = "blog"
-
-# B) Afegir-lo com a submòdul / mòdul de Hugo
-git submodule add https://github.com/112books/blog.pocallum.cat.git vendor/blog-theme
-# i muntar només el tema des del mòdul (hugo.toml → [module])
+git submodule add https://github.com/112books/hugo-theme-pocallum.git themes/hugo-theme-pocallum
+# i al teu hugo.toml:  theme = "hugo-theme-pocallum"
 ```
 
 ### Què has de canviar (la marca no s'estén amb l'MIT)
 
-Abans de publicar, substituïx la marca i els textos propis:
+La marca ja és parametritzada: posa els teus valors a `[params]`
+(`brand`, `brandDomain`, `tagline`, `heroEyebrow`, `heroSub`, `author*`,
+`contactEmail`, `webPare*`, `poweredBy*`, `llmsIntro`, `archiveEyebrow`…).
+A més, per publicar el teu lloc:
 
-1. `themes/blog/layouts/partials/header.html` i `footer.html`: el nom del lloc
-   («blog.pocallum.cat»), «Powered by LinuxBCN.com» i l'any del copyright.
-2. `themes/blog/layouts/partials/seo.html`: les descripcions generades
-   automàticament («Crònica fotogràfica de Pocallum…») i el `Organization`
-   del JSON-LD.
-3. `themes/blog/layouts/partials/img.html`: les rutes `/media/` i
-   `https://blog.pocallum.cat/` hi estan fixades.
-4. `themes/blog/layouts/home.llms.txt` i `home.llmsfull.txt`: el mapa del lloc.
-5. `themes/blog/layouts/404.html` i `themes/blog/static/images/404.jpg`.
-6. `static/images/logo.svg` i `static/favicon.ico`: **substituïx-los** per
-   els teus (són marca registrada visual del projecte).
-7. `static/.htaccess`: les regles de paritat d'URLs són específiques del
+1. `static/images/logo.svg` i `static/favicon.ico`: **substituïx-los** per
+   els teus (són marca visual d'aquest projecte).
+2. `static/images/404.jpg` (fons de la pàgina 404) i les imatges de portada
+   (`content/_index.md → imatgeFons`).
+3. `static/.htaccess`: les regles de paritat d'URLs són específiques del
    WordPress antic d'aquest blog (categories jeràrquiques, `/feed/`, etc.).
-8. `hugo.toml`: `baseURL`, `title`, `params.author`, `params.instagram`,
-   `params.facebook`, `params.webPare`, `params.defaultOgImage`,
-   `params.goatcounterSite`, `params.giscus*` i el correu de `contact`/CTA.
+4. `hugo.toml`: `baseURL`, `title`, `instagram`, `facebook`,
+   `goatcounterSite`, `giscus*`, menús i permalinks.
 
 ### Què reutilitzar segons el que vulguis
 

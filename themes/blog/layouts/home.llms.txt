@@ -1,16 +1,17 @@
-# Blog de Pocallum
+# Blog de {{ site.Params.brand | default .Site.Title }}
 
-> Crònica fotogràfica de Pocallum (Joan Linux Martínez), fotògraf cultural a Barcelona. Concerts, festivals, càmeres analògiques i digitals, òptiques, viatges i vida de barri, des del 2010. Contingut en català.
+> {{ site.Params.llmsIntro | default .Site.Params.description }}
 
 ## Mapa del lloc
 
 - [Inici]({{ .Site.BaseURL }}): crònica fotogràfica, llistat cronològic
-- [Arxiu]({{ .Site.BaseURL }}arxiu/): cronologia completa per mesos (des de desembre 2010)
+- [Arxiu]({{ .Site.BaseURL }}arxiu/): cronologia completa per mesos
 - [Càmeres i òptiques]({{ .Site.BaseURL }}categories/): índex de totes les càmeres i òptiques amb què s'ha fotografiat
 - [Etiquetes]({{ .Site.BaseURL }}tags/): tots els temes, tècniques i conceptes
-- [Pocallum.cat](https://pocallum.cat): fotografia professional de cultura en directe (serveis i portfoli)
+{{ with site.Params.webPare }}- [{{ site.Params.webPareLabel | default . }}]({{ . }}): fotografia professional de cultura en directe (serveis i portfoli)
+{{ end }}
 - [Índex complet (llms-full)]({{ .Site.BaseURL }}llms-full.txt): tots els posts i taxonomies
-- [About]({{ .Site.BaseURL }}about/): sobre Pocallum i aquest blog
+- [About]({{ .Site.BaseURL }}about/): sobre {{ site.Params.brand | default .Site.Title }} i aquest blog
 - [Contacte]({{ .Site.BaseURL }}contact/): formulari de contacte
 - [Cerca]({{ .Site.BaseURL }}cerca/): cerca a tot el blog
 - [Feed RSS]({{ .Site.BaseURL }}feed.xml): últimes cròniques

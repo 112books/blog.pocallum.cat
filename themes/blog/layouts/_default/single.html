@@ -74,7 +74,10 @@
 
   {{/* ── CTA de contacte ── */}}
   <aside class="cta-pare" aria-label="Contacte">
-    <p class="cta-pare__text">Soc en <strong>Joan Linux</strong>, fotògraf de cultura en directe.<br>Tens un concert, festival o espectacle? <a class="js-email" data-u="hola" data-d="pocallum.cat" href="#">hola<span aria-hidden="true">&#64;</span>pocallum.cat</a></p>
+    {{- $mail := site.Params.contactEmail | default "hola@exemple.cat" -}}
+    {{- $mu := index (split $mail "@") 0 -}}
+    {{- $md := index (split $mail "@") 1 -}}
+    <p class="cta-pare__text">Soc en <strong>{{ site.Params.authorShort | default site.Params.author }}</strong>, {{ site.Params.authorRole | default "fotògraf de cultura en directe" }}.<br>Tens un concert, festival o espectacle? <a class="js-email" data-u="{{ $mu }}" data-d="{{ $md }}" href="#">{{ $mu }}<span aria-hidden="true">&#64;</span>{{ $md }}</a></p>
   </aside>
 
   {{/* ── Comentaris giscus ── */}}
