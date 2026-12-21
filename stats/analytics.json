@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T21:00:34.882990Z",
+  "generated": "2026-12-21T00:17:43.945575Z",
   "period": {
-    "start": "2025-12-20",
-    "end": "2026-12-20"
+    "start": "2025-12-21",
+    "end": "2026-12-21"
   },
   "data_start": "2026-07-07",
-  "total": 4874,
+  "total": 4893,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -680,17 +680,21 @@
     },
     {
       "date": "2026-12-20",
+      "count": 19
+    },
+    {
+      "date": "2026-12-21",
       "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 442
+      "count": 445
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
-      "count": 88
+      "count": 89
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
@@ -706,7 +710,7 @@
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 42
+      "count": 43
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
@@ -718,7 +722,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "count": 32
+      "count": 33
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -849,6 +853,10 @@
       "count": 11
     },
     {
+      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
+      "count": 10
+    },
+    {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
       "count": 10
     },
@@ -879,30 +887,26 @@
     {
       "path": "/2025/01/25/2025-01-25-ladies-first-al-sax-o-rama-2025",
       "count": 9
-    },
-    {
-      "path": "/2026/04/08/superheadz-digital-harinezumila-magia-low-fi",
-      "count": 9
     }
   ],
   "hits_windows": [
     {
       "path": "/",
-      "d7": 21,
-      "d30": 60,
-      "d90": 258,
-      "d365": 442
+      "d7": 23,
+      "d30": 62,
+      "d90": 248,
+      "d365": 445
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
-      "d7": 1,
-      "d30": 2,
+      "d7": 2,
+      "d30": 3,
       "d90": 5,
-      "d365": 88
+      "d365": 89
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 3,
+      "d7": 2,
       "d30": 51,
       "d90": 51,
       "d365": 51
@@ -910,8 +914,8 @@
     {
       "path": "/cerca",
       "d7": 4,
-      "d30": 10,
-      "d90": 32,
+      "d30": 9,
+      "d90": 31,
       "d365": 51
     },
     {
@@ -923,15 +927,15 @@
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "d7": 0,
+      "d7": 1,
       "d30": 3,
-      "d90": 42,
-      "d365": 42
+      "d90": 43,
+      "d365": 43
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "d7": 1,
-      "d30": 5,
+      "d30": 4,
       "d90": 35,
       "d365": 35
     },
@@ -944,16 +948,16 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "d7": 32,
-      "d30": 32,
-      "d90": 32,
-      "d365": 32
+      "d7": 33,
+      "d30": 33,
+      "d90": 33,
+      "d365": 33
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
       "d30": 1,
-      "d90": 25,
+      "d90": 22,
       "d365": 29
     },
     {
@@ -967,28 +971,28 @@
       "path": "/arxiu",
       "d7": 1,
       "d30": 4,
-      "d90": 23,
+      "d90": 20,
       "d365": 26
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 20,
+      "d90": 15,
       "d365": 25
     },
     {
       "path": "/page/2",
       "d7": 0,
       "d30": 5,
-      "d90": 21,
+      "d90": 20,
       "d365": 24
     },
     {
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 7,
+      "d90": 6,
       "d365": 22
     },
     {
@@ -1029,7 +1033,7 @@
     {
       "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 17,
       "d365": 17
     },
@@ -1051,7 +1055,7 @@
       "path": "/contact",
       "d7": 0,
       "d30": 0,
-      "d90": 6,
+      "d90": 5,
       "d365": 17
     },
     {
@@ -1092,7 +1096,7 @@
     {
       "path": "/categories",
       "d7": 2,
-      "d30": 5,
+      "d30": 4,
       "d90": 14,
       "d365": 14
     },
@@ -1174,6 +1178,13 @@
       "d365": 11
     },
     {
+      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
+      "d7": 10,
+      "d30": 10,
+      "d90": 10,
+      "d365": 10
+    },
+    {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
       "d7": 1,
       "d30": 3,
@@ -1233,7 +1244,7 @@
       "path": "/2026/04/08/superheadz-digital-harinezumila-magia-low-fi",
       "d7": 0,
       "d30": 0,
-      "d90": 4,
+      "d90": 3,
       "d365": 9
     },
     {
@@ -1315,7 +1326,7 @@
     },
     {
       "path": "/2026/10/27/presentaci%C3%B3-del-llibre-de-fotografies-i-biografies-40-anys-de-blues-a-barcelona",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 7,
       "d365": 7
@@ -1338,7 +1349,7 @@
       "path": "/2026/09/21/2026-09-20-marian-barahona-blues-reunion-presenten-el-disc-randez-blue-al-jamboree",
       "d7": 0,
       "d30": 0,
-      "d90": 7,
+      "d90": 3,
       "d365": 7
     },
     {
@@ -1387,7 +1398,7 @@
       "path": "/2026/09/18/2026-09-17-provant-ladox-scala-50",
       "d7": 1,
       "d30": 1,
-      "d90": 4,
+      "d90": 2,
       "d365": 6
     },
     {
@@ -1417,6 +1428,13 @@
       "d30": 0,
       "d90": 3,
       "d365": 6
+    },
+    {
+      "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
+      "d7": 5,
+      "d30": 5,
+      "d90": 5,
+      "d365": 5
     },
     {
       "path": "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat",
@@ -1582,7 +1600,7 @@
     {
       "path": "/2026/06/06/2026-06-05-festes-de-prosperitat-me-pirra-la-birra-fest-mocebares-prospe-oases",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 5
     },
@@ -1605,13 +1623,6 @@
       "d7": 0,
       "d30": 0,
       "d90": 0,
-      "d365": 4
-    },
-    {
-      "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
-      "d7": 4,
-      "d30": 4,
-      "d90": 4,
       "d365": 4
     },
     {
@@ -1715,7 +1726,7 @@
     {
       "path": "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 4
     },
@@ -1792,7 +1803,7 @@
     {
       "path": "/2025/03/25/restaurant-diapositives-antigues",
       "d7": 0,
-      "d30": 3,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
@@ -2085,7 +2096,7 @@
     },
     {
       "path": "/2026/04/23/2026-04-22-20-anys-de-la-sbb-al-fons-de-blues-de-la-biblioteca-tecla-sala",
-      "d7": 2,
+      "d7": 1,
       "d30": 2,
       "d90": 2,
       "d365": 3
@@ -2263,6 +2274,13 @@
       "d7": 0,
       "d30": 1,
       "d90": 1,
+      "d365": 2
+    },
+    {
+      "path": "/2011/04/16/sofas-martinez",
+      "d7": 1,
+      "d30": 2,
+      "d90": 2,
       "d365": 2
     },
     {
@@ -2626,7 +2644,7 @@
       "path": "/2026/06/13/2026-06-12-corredissa-popular-9b",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3249,7 +3267,7 @@
       "path": "/2026/06/13/2026-06-13-vermutsical-amb-flamenc-a-carrec-de-la-pena-flamenca-del-poble-sec",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 2
     },
     {
@@ -3641,14 +3659,14 @@
       "path": "/arxiu/2026/09",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/category/sigma-70-200-mm-f-2-8-ii",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -3796,6 +3814,13 @@
       "d7": 0,
       "d30": 0,
       "d90": 0,
+      "d365": 1
+    },
+    {
+      "path": "/2013/04/21/rawestudio-jornada-de-portes-obertes",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
       "d365": 1
     },
     {
@@ -4073,13 +4098,6 @@
     },
     {
       "path": "/category/meikai-el",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/2011/04/16/sofas-martinez",
       "d7": 0,
       "d30": 1,
       "d90": 1,
@@ -6735,14 +6753,14 @@
       "path": "/2025/02/26/rokers-el-rnr-vist-per-lolaf-pla-gracia",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/2012/01/28/cristian-atanasiu-juglar-con-las-palabras-8047",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9225,8 +9243,8 @@
     }
   ],
   "by_section": {
-    "inici": 442,
-    "posts": 1667,
+    "inici": 445,
+    "posts": 1683,
     "cerca": 51,
     "arxiu": 38,
     "page": 113,
@@ -9545,7 +9563,8 @@
       "2026-12-16": 2,
       "2026-12-17": 1,
       "2026-12-18": 4,
-      "2026-12-19": 3
+      "2026-12-19": 3,
+      "2026-12-20": 3
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -9571,7 +9590,8 @@
       "2026-09-22": 1,
       "2026-09-27": 1,
       "2026-12-10": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-20": 1
     },
     "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai": {
       "2026-12-01": 6,
@@ -9657,7 +9677,8 @@
       "2026-11-19": 1,
       "2026-11-20": 1,
       "2026-11-22": 1,
-      "2026-12-06": 1
+      "2026-12-06": 1,
+      "2026-12-20": 1
     },
     "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat": {
       "2026-11-07": 9,
@@ -9695,7 +9716,8 @@
     "/2026/12/12/2026-12-12-brighton-64-se-traspasa": {
       "2026-12-14": 6,
       "2026-12-15": 25,
-      "2026-12-19": 1
+      "2026-12-19": 1,
+      "2026-12-20": 1
     },
     "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral": {
       "2026-09-20": 4,
@@ -10076,6 +10098,10 @@
       "2026-10-04": 1,
       "2026-12-19": 1
     },
+    "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi": {
+      "2026-12-20": 9,
+      "2026-12-21": 1
+    },
     "/2026/09/10/2026-08-24a28-escapada-a-taull": {
       "2026-09-10": 4,
       "2026-09-17": 2,
@@ -10326,6 +10352,10 @@
       "2026-10-26": 1,
       "2026-11-06": 1
     },
+    "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo": {
+      "2026-12-19": 4,
+      "2026-12-20": 1
+    },
     "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat": {
       "2026-12-07": 2,
       "2026-12-12": 2,
@@ -10469,9 +10499,6 @@
       "2026-07-26": 1,
       "2026-08-11": 1,
       "2026-08-15": 1
-    },
-    "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo": {
-      "2026-12-19": 4
     },
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.": {
       "2026-11-15": 4
@@ -10890,6 +10917,10 @@
     "/tag/viatges": {
       "2026-08-08": 1,
       "2026-12-12": 1
+    },
+    "/2011/04/16/sofas-martinez": {
+      "2026-12-07": 1,
+      "2026-12-20": 1
     },
     "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba": {
       "2026-11-27": 1,
@@ -11643,6 +11674,9 @@
     "/tag/rene-robert": {
       "2026-07-08": 1
     },
+    "/2013/04/21/rawestudio-jornada-de-portes-obertes": {
+      "2026-12-20": 1
+    },
     "/2024/07/21/2024-07-19-i-20-arriba-la-quarta-edicio-de-la-juganera-a-la-nau-bostik": {
       "2026-12-18": 1
     },
@@ -11762,9 +11796,6 @@
     },
     "/category/meikai-el": {
       "2026-12-08": 1
-    },
-    "/2011/04/16/sofas-martinez": {
-      "2026-12-07": 1
     },
     "/tag/fotoreportatge": {
       "2026-12-07": 1
@@ -14131,7 +14162,8 @@
       "2026-12-17": 3,
       "2026-12-18": 3,
       "2026-12-19": 6,
-      "2026-12-20": 1
+      "2026-12-20": 16,
+      "2026-12-21": 1
     },
     "inici": {
       "2026-07-07": 5,
@@ -14275,7 +14307,8 @@
       "2026-12-16": 2,
       "2026-12-17": 1,
       "2026-12-18": 4,
-      "2026-12-19": 3
+      "2026-12-19": 3,
+      "2026-12-20": 3
     },
     "category": {
       "2026-07-12": 1,
@@ -15097,7 +15130,7 @@
   "posts_top": [
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
-      "count": 88
+      "count": 89
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
@@ -15109,7 +15142,7 @@
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 42
+      "count": 43
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
@@ -15121,7 +15154,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "count": 32
+      "count": 33
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -15160,12 +15193,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2352
+      "count": 2356
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 699
+      "count": 700
     },
     {
       "name": "Firefox",
@@ -15187,7 +15220,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1079
+      "count": 1081
     },
     {
       "name": "Windows",
@@ -15197,12 +15230,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 540
+      "count": 541
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 508
+      "count": 510
     },
     {
       "name": "Linux",
@@ -15224,12 +15257,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 1019
+      "count": 1022
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 772
+      "count": 774
     },
     {
       "name": "tablet",
@@ -15246,7 +15279,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2177
+      "count": 2182
     },
     {
       "name": "United States",
@@ -15313,12 +15346,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1327
+      "count": 1333
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 234
+      "count": 235
     },
     {
       "name": "9barrisimatge.org",
@@ -15333,7 +15366,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 44
+      "count": 45
     },
     {
       "name": "pocallum.cat",
@@ -15348,7 +15381,7 @@
     {
       "name": "l.instagram.com",
       "id": "l.instagram.com",
-      "count": 21
+      "count": 23
     },
     {
       "name": "ivankovacevic.com",
@@ -15356,8 +15389,8 @@
       "count": 15
     },
     {
-      "name": "barcelonabigbluesband.com",
-      "id": "barcelonabigbluesband.com",
+      "name": "t.co",
+      "id": "t.co",
       "count": 14
     }
   ]
