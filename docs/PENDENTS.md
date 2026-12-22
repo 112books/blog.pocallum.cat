@@ -38,6 +38,16 @@ Dos runs del 2026-12-21 (`50738089558` a les 05:52 i `50798150770` a les 12:20),
 - **Què cal:** esbrinar si Dinahosting limita connexions SSH seguides (n'hi ha hagut moltes en pocs minuts per l'analítica) o si és inestabilitat de xarxa.
 - **Mitigacions possibles:** reintents amb espera més llarga (ara 10 s), una sola connexió SSH amb `ControlMaster`, o baixar la freqüència dels commits d'analítica que disparen deploy (ara el workflow només desplega si les dades canvien).
 - **Nota:** el job `notifica` ja obre (o comenta) l'Issue `deploy-failure` i menciona `@112books`, així que l'avís funciona.
+- **Fet el 2026-12-22 (detall a `docs/INCIDENCIA-DEPLOY-2026-12-22.md`):** (1) **visibilitat** — pàgina
+  `/estat/` i cartell dins del CMS `/admin/` quan un desplegament falla o triga (abans no es veia enlloc);
+  (2) **5 intents d'rsync amb espera creixent (15/30/45/60 s)** en lloc de 3 amb 10 s; (3) el pas
+  «Genera WebP» té `timeout-minutes: 6` i tots els `apt-get` tenen timeouts (el 22/12 un `apt-get`
+  encallat va endarrerir un desplegament de 3 min a 26 min).
+- **Què queda:** (a) **no desplegar a producció cada hora per un canvi d'`analytics.json`**
+  (`fetch-analytics.yml` dispara un `workflow_dispatch` de producció cada cop: 8 de cada 10 deploys
+  són aquests); (b) preguntar a **Dinahosting** si el firewall bloqueja connexions SSH repetides o
+  rangs d'IP de GitHub Actions (el port 22 respon des d'altres xarxes; els timeouts són intermitents:
+  el 20/12 hi hagué fallades i èxits en la mateixa mitja hora).
 
 ## P2
 

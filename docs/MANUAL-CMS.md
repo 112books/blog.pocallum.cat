@@ -57,6 +57,25 @@ Els **2.353 posts migrats del WordPress** tenen només dia. Si un dia et molesta
 - **Canviar un post publicat:** edita'l i desa; es redesplega sol.
 - **Esborrar:** des del CMS (acció *Delete*). L'URL passa a 404; si el post estava indexat, Google el podarà.
 
+## Saber si el post s'ha publicat de veritat
+
+El CMS desa el post al repositori, però el web no es publica fins que el desplegament automàtic acaba bé (uns 2–4 min). Si el desplegament falla, el post queda desat i **no surt** a blog.pocallum.cat fins al següent desplegament correcte.
+
+Per no haver-ho d'endevinar:
+
+- **Avís dins del CMS:** si hi ha cap problema, a baix a la dreta de la pantalla de `/admin/` surt un cartell vermell o taronja amb el motiu (i una **×** per tancar-lo). Si no surt cap cartell, tot ha anat bé.
+- **Pàgina d'estat:** <https://blog.pocallum.cat/estat/> (també <https://112books.github.io/blog.pocallum.cat/estat/> o, en local, <http://localhost:1313/estat/>). Mostra l'últim desplegament a producció i a staging, quins canvis encara no són a la web i els darrers desplegaments un a un. S'actualitza sol cada minut.
+
+Què hi surt i què vol dir:
+
+| Missatge | Què passa | Què cal fer |
+|---|---|---|
+| «El desplegament a producció ha fallat…» | El canvi és al repo però no a la web. El motiu més habitual és que el servidor de Dinahosting no respon (SSH). | Esperar: el següent desplegament (o el que es llança sol cada hora) el publica. Si tens pressa, obre el workflow a GitHub i torna'l a llançar. |
+| «El desplegament a producció fa N min que va començar» | Encara s'està fent (les fotos noves allarguen el procés). | Esperar; si passa de 20 min, mira el detall a GitHub. |
+| «El darrer canvi de contingut… encara no és a blog.pocallum.cat» | Falta desplegar. | Esperar 2–4 min i refrescar. |
+| «El post … està marcat com a esborrany» | **Draft** marcat: no es publica enlloc. | Desmarca'l i desa. |
+| «El post … té data futura» | Hugo no publica un post amb data posterior a ara: el fitxer hi és però no surt. | Posa-li una data i hora passades (o espera que arribi l'hora). |
+
 ## Errors típics
 
 | Símptoma | Causa / què fer |

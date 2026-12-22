@@ -28,8 +28,8 @@ jobs:
 
       - name: Instal·la ImageMagick
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq imagemagick
+          sudo apt-get -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=1 update -qq
+          sudo apt-get -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=1 install -y -qq imagemagick
 
       - name: Redueix les imatges que passen de 2500 px
         id: opt

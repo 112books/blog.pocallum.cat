@@ -30,8 +30,12 @@ jobs:
 
       - name: Genera WebP i derivada og (1200 px) de static/media (si cal)
         continue-on-error: true
+        # Límit de temps: el 2026-12-22 aquest pas es va quedar 23 min penjat en un
+        # apt-get (mirall d'Ubuntu lent) i va endarrerir el deploy de 3 min a 26 min.
+        # Si passa d'aquí, es continua sense generar WebP (img.html caurà a l'original).
+        timeout-minutes: 6
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq webp imagemagick
+          sudo apt-get -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=1 update -qq && sudo apt-get -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=1 install -y -qq webp imagemagick
           python3 - <<'PY'
           import glob, os, subprocess
           for src in sorted(glob.glob("static/media/*")):
@@ -148,9 +152,13 @@ jobs:
           # --no-perms --omit-dir-times: no pot canviar permisos ni timestamps del docroot arrel.
           # StrictHostKeyChecking=yes + known_hosts fix (secret): identitat del servidor verificada.
           ssh_opts="-o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o ConnectTimeout=15"
+          # 5 intents amb espera creixent (15/30/45/60 s): el 25% dels desplegaments
+          # fallaven per "ssh: connect to host ... Connection timed out" (Dinahosting
+          # no respon a estones). Amb 3 intents i 10 s de marge un bloqueig curt
+          # tomava el desplegament sencer; ara hi ha ~2,5 min de marge.
           ok=0
-          for i in 1 2 3; do
-            echo "→ rsync, intent ${i}/3"
+          for i in 1 2 3 4 5; do
+            echo "→ rsync, intent ${i}/5"
             log=$(mktemp)
             rc=0
             rsync -rlz --delete-delay --delay-updates --partial --timeout=120 \
@@ -189,13 +197,15 @@ jobs:
               break
             fi
 
-            echo "⚠️ rsync ha fallat (intent ${i}/3, codi ${rc}); reintent en 10 s…"
+            espera=15
+            case "${i}" in 2) espera=30 ;; 3) espera=45 ;; 4) espera=60 ;; esac
+            echo "⚠️ rsync ha fallat (intent ${i}/5, codi ${rc}); reintent en ${espera} s…"
             grep '^rsync: ' "$log" | head -5 || true
             rm -f "$log"
-            sleep 10
+            [ "${i}" -lt 5 ] && sleep "${espera}" || true
           done
           if [ "${ok}" != "1" ]; then
-            echo "❌ rsync no ha pogut completar el desplegament després de 3 intents."
+            echo "❌ rsync no ha pogut completar el desplegament després de 5 intents."
             exit 1
           fi
 

@@ -14,5 +14,10 @@
     </main>
   </noscript>
   <script type="module" src="vendor/sveltia-cms.js"></script>
+  <!-- Avís de publicació: mostra un cartell a baix a la dreta NOMÉS si el darrer
+       desplegament a producció ha fallat, si triga massa o si hi ha un post amb
+       data futura / marcat com a esborrany. Consulta l'API pública de GitHub
+       (permès pel connect-src de /admin/.htaccess). Codi a /estat/estat.js -->
+  <script src="/estat/estat.js" defer></script>
 </body>
 </html>
