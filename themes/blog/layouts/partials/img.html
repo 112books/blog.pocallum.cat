@@ -11,7 +11,7 @@
 {{- $decoding := .decoding | default "async" -}}
 {{- $variant := .variant | default "" -}}
 {{- $webpActivat := site.Params.imatgeswebp | default false -}}
-{{- $dim     := index site.Data.imatges_dim $src -}}
+{{- $dim     := index hugo.Data.imatges_dim $src -}}
 {{- $host := site.Params.brandDomain | default (replaceRE "^https?://" "" site.BaseURL | replaceRE "/.*$" "") -}}
 {{- $esRepo := or (strings.HasPrefix $src "/media/") (strings.HasPrefix $src (printf "https://%s/media/" $host)) -}}
 {{- $esWp   := and site.Params.legacyImageBase (strings.HasPrefix $src site.Params.legacyImageBase) -}}

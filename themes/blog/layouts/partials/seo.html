@@ -69,7 +69,7 @@
 {{/* ── Imatge OG ── */}}
 {{- $ogImage := or .Params.thumbnail .Params.image (site.Home.Params.imatgeFons) .Site.Params.defaultOgImage -}}
 {{- $ogDim := "" -}}
-{{- with (index site.Data.imatges_dim $ogImage) -}}{{- $ogDim = . -}}{{- end -}}
+{{- with (index hugo.Data.imatges_dim $ogImage) -}}{{- $ogDim = . -}}{{- end -}}
 {{- if and $ogImage (strings.HasPrefix $ogImage "/media/") -}}
   {{- /* Les fotos pujades pel CMS són originals de 5-9 MB i 5000+ px: WhatsApp,
         Facebook i X no se les baixen i el preview queda sense foto. Els
