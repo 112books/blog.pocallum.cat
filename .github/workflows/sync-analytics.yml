@@ -1,0 +1,105 @@
+name: Sync analytics → Producció (Dinahosting)
+
+# Només publica static/stats/analytics.json a producció (un fitxer, ~300 KB).
+#
+# Per què existeix (2026-12-22): el bot d'analítica llançava el desplegament
+# COMPLET de producció (build d'Hugo + Pagefind + rsync de tot el web) cada cop
+# que canviaven les dades — 8 de cada 10 desplegaments de producció eren
+# aquests. Cada un obria la seva connexió SSH (les que fallen amb "Connection
+# timed out", ~18 % dels runs) i ocupava el grup de concurrència
+# "pages-produccio", de manera que un post desat al CMS podia quedar esperant
+# darrere d'un desplegament d'analítica. Ara l'analítica va per aquí, amb grup
+# de concurrència propi, sense build i amb una connexió d'un sol fitxer.
+# Els canvis de contingut continuen desplegant amb deploy-produccio.yml, que
+# també publica l'analytics.json (el build l'agafa del repo).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Grup PROPI: no comparteix cua amb el desplegament del web ("pages-produccio").
+  # Si va malament, no atura ni endarrereix cap publicació de contingut.
+  group: analytics-produccio
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (només static/stats)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.2.2
+        with:
+          ref: develop
+          fetch-depth: 1
+          sparse-checkout: static/stats
+
+      - name: Puja static/stats/analytics.json a Dinahosting
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY_DINAHOSTING }}
+          KNOWN_HOSTS: ${{ secrets.DINAHOSTING_KNOWN_HOSTS }}
+          REMOTE_HOST: ${{ secrets.DINAHOSTING_HOST }}
+          REMOTE_USER: ${{ secrets.DINAHOSTING_USER }}
+          REMOTE_PATH: ${{ secrets.DINAHOSTING_PATH }}
+        run: |
+          test -s static/stats/analytics.json || { echo "❌ No hi ha static/stats/analytics.json al checkout"; exit 1; }
+
+          mkdir -p ~/.ssh
+          echo "${SSH_PRIVATE_KEY}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          echo "${KNOWN_HOSTS}" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+
+          # Mateixos paràmetres que deploy-produccio.yml (--no-perms i
+          # --omit-dir-times perquè l'usuari SSH no és amo del docroot;
+          # --delay-updates perquè el fitxer s'apliqui al final).
+          ssh_opts="-o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o ConnectTimeout=15"
+
+          ok=0
+          for i in 1 2 3 4 5; do
+            echo "→ sync analytics, intent ${i}/5"
+            log=$(mktemp)
+            rc=0
+            rsync -rlz --delay-updates --partial --timeout=60 \
+              --no-perms \
+              --omit-dir-times \
+              --stats \
+              -e "ssh ${ssh_opts}" \
+              static/stats/analytics.json \
+              "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}/stats/analytics.json" >"$log" 2>&1 || rc=$?
+            cat "$log"
+
+            if [ "${rc}" -eq 0 ]; then
+              ok=1
+              rm -f "$log"
+              break
+            fi
+
+            # Mateix error conegut del deploy complet: l'usuari SSH no pot fer
+            # chmod sobre l'arrel del docroot → codi 23 DESPRÉS d'haver aplicat
+            # el fitxer. Es tolera només aquest cas exacte.
+            modif_perms=$(grep -c '^rsync: \[generator\] failed to modify permissions on' "$log" || true)
+            altres=$(grep '^rsync: ' "$log" | grep -vc 'failed to modify permissions on' || true)
+            if [ "${rc}" -eq 23 ] && [ "${modif_perms}" -gt 0 ] && [ "${altres}" -eq 0 ] \
+               && grep -q 'Number of regular files transferred' "$log"; then
+              echo "⚠️ avís conegut de permisos de l'arrel del docroot: el fitxer S'HA actualitzat."
+              ok=1
+              rm -f "$log"
+              break
+            fi
+
+            espera=15
+            case "${i}" in 2) espera=30 ;; 3) espera=45 ;; 4) espera=60 ;; esac
+            echo "⚠️ rsync ha fallat (intent ${i}/5, codi ${rc}); reintent en ${espera} s…"
+            grep '^rsync: ' "$log" | head -5 || true
+            rm -f "$log"
+            [ "${i}" -lt 5 ] && sleep "${espera}" || true
+          done
+
+          if [ "${ok}" != "1" ]; then
+            echo "❌ No s'ha pogut publicar analytics.json després de 5 intents."
+            echo "   No passa res: el dashboard ensenyarà «dades de fa X h» i el pròxim desplegament de contingut el posarà al dia."
+            exit 1
+          fi

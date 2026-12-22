@@ -165,6 +165,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # Un push fet amb GITHUB_TOKEN no dispara altres workflows (protecció
-          # anti-bucle de GitHub), per això calem els deploys explícitament.
-          gh workflow run deploy-staging.yml --ref develop
-          gh workflow run deploy-produccio.yml --ref develop
+          # anti-bucle de GitHub), per això calem els desplegaments explícitament.
+          #
+          # PRODUCCIÓ: només es sincronitza analytics.json (sync-analytics.yml),
+          # NO el desplegament complet del web. Abans es llançava
+          # deploy-produccio.yml, i 8 de cada 10 desplegaments de producció eren
+          # d'analítica: obrien una connexió SSH (les que fallen per "Connection
+          # timed out", ~18 % dels runs) i ocupaven el grup "pages-produccio", on
+          # un post desat al CMS podia quedar esperant darrere seu (2026-12-22).
+          # Els canvis de contingut ja despleguen sols (push a develop) i aquell
+          # build publica també l'analytics.json del repo.
+          #
+          # STAGING: es manté el desplegament complet (GitHub Pages, sense SSH,
+          # no toca producció). Si falla, no ha d'impedir la resta.
+          gh workflow run deploy-staging.yml --ref develop || echo "::warning::no s'ha pogut llançar deploy-staging"
+          gh workflow run sync-analytics.yml --ref develop || echo "::warning::no s'ha pogut llançar sync-analytics"

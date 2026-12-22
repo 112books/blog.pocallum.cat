@@ -78,15 +78,27 @@ bloqueig de rangs d'IP de GitHub (no es pot veure des del compte).
 3. **Més marge contra els bloquejos SSH:** `deploy-produccio.yml` ara fa **5 intents d'rsync amb
    espera creixent (15 / 30 / 45 / 60 s)** en lloc de 3 intents amb 10 s → ~2,5 min de tolerància a
    un bloqueig curt (abans ~45 s).
+4. **L'analítica ja no desplega el web sencer (2026-12-22, mateix dia).**
+   - Nou workflow **`.github/workflows/sync-analytics.yml`**: publica **només**
+     `static/stats/analytics.json` a Dinahosting (un fitxer de ~300 KB, sense build d'Hugo ni
+     Pagefind, checkout amb `sparse-checkout: static/stats`), amb **grup de concurrència propi**
+     (`analytics-produccio`) i els mateixos 5 reintents amb espera creixent que el deploy complet
+     (i la mateixa tolerància del codi 23). Si falla, no passa res: el dashboard ensenya «dades de
+     fa X h» i el pròxim desplegament de contingut el posa al dia.
+   - `fetch-analytics.yml`: el pas *Trigger deploys* ara llança `deploy-staging.yml` (staging,
+     sense SSH, no toca producció) + `sync-analytics.yml`, **no** `deploy-produccio.yml`.
+   - Efecte: els desplegaments complets de producció passen de ~5 al dia a **1-2** (només quan hi
+     ha contingut o codi nou), desapareix el risc que un post desat al CMS quedi en cua darrere
+     d'un desplegament d'analítica (grup `pages-produccio`) i baixen les connexions SSH. El
+     dashboard de producció continua tan fresc com abans (el JSON es sincronitza cada hora).
+   - Provat amb un `rsync` simulacre: èxit al 1r intent, codi 23 conegut (tolerat), èxit al 3r
+     intent, i 5 intents fallits → exit 1 amb el missatge tranquil·litzador.
 
 ## 4. Què queda per fer (P1)
 
-- **No desplegar a producció cada hora per un canvi d'analytics.** Opcions: que
-  `fetch-analytics.yml` no llanci `deploy-produccio` si l'únic que ha canviat és
-  `static/stats/analytics.json` (publicar-lo per una altra via o cada N hores), o que el bot
-  commiteji a una branca que no desplegui. Menys connexions SSH = menys fallades.
 - **Preguntar a Dinahosting** si el firewall bloqueja connexions SSH repetides o rangs d'IP de
-  GitHub Actions.
+  GitHub Actions. (Ara que l'analítica ja no desplega el web, si els timeouts baixen sols, vol dir
+  que la causa era el nombre de connexions.)
 - Si els timeouts continuen: obrir un Issue *pin* amb el resum dels runs fallits, o afegir un
   reintent automàtic del deploy 5 min després d'una fallada.
 

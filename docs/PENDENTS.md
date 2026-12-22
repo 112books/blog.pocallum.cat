@@ -43,11 +43,18 @@ Dos runs del 2026-12-21 (`50738089558` a les 05:52 i `50798150770` a les 12:20),
   (2) **5 intents d'rsync amb espera creixent (15/30/45/60 s)** en lloc de 3 amb 10 s; (3) el pas
   «Genera WebP» té `timeout-minutes: 6` i tots els `apt-get` tenen timeouts (el 22/12 un `apt-get`
   encallat va endarrerir un desplegament de 3 min a 26 min).
-- **Què queda:** (a) **no desplegar a producció cada hora per un canvi d'`analytics.json`**
-  (`fetch-analytics.yml` dispara un `workflow_dispatch` de producció cada cop: 8 de cada 10 deploys
-  són aquests); (b) preguntar a **Dinahosting** si el firewall bloqueja connexions SSH repetides o
+- **Fet també el 2026-12-22 (tarda) — l'analítica ja no desplega el web sencer:** nou workflow
+  `.github/workflows/sync-analytics.yml` que publica **només** `static/stats/analytics.json` a
+  Dinahosting (sense build, sense Pagefind, `sparse-checkout: static/stats`, grup de concurrència
+  propi `analytics-produccio` i els mateixos 5 reintents + tolerància del codi 23).
+  `fetch-analytics.yml` ara llança `deploy-staging.yml` + `sync-analytics.yml` en lloc de
+  `deploy-produccio.yml`: els desplegaments complets de producció passen de ~5 al dia a 1-2 (només
+  per contingut o codi) i un post desat al CMS ja no pot quedar en cua darrere d'un deploy
+  d'analítica. Provat amb un `rsync` simulacre (èxit, codi 23, èxit al 3r intent, 5 fallits).
+- **Què queda:** preguntar a **Dinahosting** si el firewall bloqueja connexions SSH repetides o
   rangs d'IP de GitHub Actions (el port 22 respon des d'altres xarxes; els timeouts són intermitents:
-  el 20/12 hi hagué fallades i èxits en la mateixa mitja hora).
+  el 20/12 hi hagué fallades i èxits en la mateixa mitja hora). Si amb l'analítica fora del deploy
+  complet els timeouts baixen, la causa era el nombre de connexions.
 
 ## P2
 
