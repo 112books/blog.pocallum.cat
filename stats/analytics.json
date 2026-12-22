@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T12:13:46.129131Z",
+  "generated": "2026-12-22T02:56:48.082480Z",
   "period": {
-    "start": "2025-12-21",
-    "end": "2026-12-21"
+    "start": "2025-12-22",
+    "end": "2026-12-22"
   },
   "data_start": "2026-07-07",
-  "total": 4893,
+  "total": 4905,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -684,13 +684,17 @@
     },
     {
       "date": "2026-12-21",
-      "count": 1
+      "count": 13
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 445
+      "count": 448
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -734,7 +738,7 @@
     },
     {
       "path": "/arxiu",
-      "count": 26
+      "count": 28
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
@@ -837,6 +841,10 @@
       "count": 13
     },
     {
+      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
+      "count": 12
+    },
+    {
       "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
       "count": 12
     },
@@ -851,10 +859,6 @@
     {
       "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
       "count": 11
-    },
-    {
-      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
-      "count": 10
     },
     {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
@@ -892,21 +896,21 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 23,
-      "d30": 62,
-      "d90": 248,
-      "d365": 445
+      "d7": 21,
+      "d30": 65,
+      "d90": 241,
+      "d365": 448
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
       "d7": 2,
       "d30": 3,
-      "d90": 5,
+      "d90": 4,
       "d365": 89
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "d7": 2,
+      "d7": 1,
       "d30": 51,
       "d90": 51,
       "d365": 51
@@ -915,7 +919,7 @@
       "path": "/cerca",
       "d7": 4,
       "d30": 9,
-      "d90": 31,
+      "d90": 30,
       "d365": 51
     },
     {
@@ -934,7 +938,7 @@
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 4,
       "d90": 35,
       "d365": 35
@@ -948,7 +952,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "d7": 33,
+      "d7": 27,
       "d30": 33,
       "d90": 33,
       "d365": 33
@@ -957,7 +961,7 @@
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
       "d30": 1,
-      "d90": 22,
+      "d90": 15,
       "d365": 29
     },
     {
@@ -969,16 +973,16 @@
     },
     {
       "path": "/arxiu",
-      "d7": 1,
-      "d30": 4,
-      "d90": 20,
-      "d365": 26
+      "d7": 3,
+      "d30": 6,
+      "d90": 22,
+      "d365": 28
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 15,
+      "d90": 14,
       "d365": 25
     },
     {
@@ -992,7 +996,7 @@
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
       "d7": 0,
       "d30": 0,
-      "d90": 6,
+      "d90": 5,
       "d365": 22
     },
     {
@@ -1019,7 +1023,7 @@
     {
       "path": "/2026/10/17/2026-10-16-sopar-dentitats-al-casal-de-barri-de-prosperitat",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 18,
       "d365": 18
     },
@@ -1055,21 +1059,21 @@
       "path": "/contact",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 4,
       "d365": 17
     },
     {
       "path": "/2026/07/06/2026-07-05-24e-festival-de-blues-de-barcelona-jam-session-de-clausura",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 17
     },
     {
       "path": "/about",
       "d7": 0,
       "d30": 1,
-      "d90": 8,
+      "d90": 7,
       "d365": 16
     },
     {
@@ -1150,8 +1154,15 @@
       "d365": 13
     },
     {
+      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
+      "d7": 12,
+      "d30": 12,
+      "d90": 12,
+      "d365": 12
+    },
+    {
       "path": "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls",
-      "d7": 2,
+      "d7": 1,
       "d30": 12,
       "d90": 12,
       "d365": 12
@@ -1176,13 +1187,6 @@
       "d30": 1,
       "d90": 2,
       "d365": 11
-    },
-    {
-      "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
-      "d7": 10,
-      "d30": 10,
-      "d90": 10,
-      "d365": 10
     },
     {
       "path": "/2026/09/10/2026-08-24a28-escapada-a-taull",
@@ -1438,7 +1442,7 @@
     },
     {
       "path": "/2026/12/06/2026-11-04-eskamot--surroca-al-casal-de-barri-de-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 5,
       "d90": 5,
       "d365": 5
@@ -2278,6 +2282,20 @@
     },
     {
       "path": "/2011/04/16/sofas-martinez",
+      "d7": 1,
+      "d30": 2,
+      "d90": 2,
+      "d365": 2
+    },
+    {
+      "path": "/page/203",
+      "d7": 1,
+      "d30": 2,
+      "d90": 2,
+      "d365": 2
+    },
+    {
+      "path": "/2010/12/30/concert-solidari-la-nit-dels-innocents",
       "d7": 1,
       "d30": 2,
       "d90": 2,
@@ -3817,6 +3835,27 @@
       "d365": 1
     },
     {
+      "path": "/arxiu/2025/04",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/arxiu/2026/04",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
+      "path": "/2025/04/26/2025-04-25-entrega-de-premis-del-concurs-literari",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
       "path": "/2013/04/21/rawestudio-jornada-de-portes-obertes",
       "d7": 1,
       "d30": 1,
@@ -4139,13 +4178,6 @@
       "d365": 1
     },
     {
-      "path": "/page/203",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
       "path": "/tag/fotografia-moguda/feed",
       "d7": 0,
       "d30": 1,
@@ -4454,13 +4486,6 @@
       "d365": 1
     },
     {
-      "path": "/2010/12/30/concert-solidari-la-nit-dels-innocents",
-      "d7": 0,
-      "d30": 1,
-      "d90": 1,
-      "d365": 1
-    },
-    {
       "path": "/2010/12/21/molt-aviat-les-fotografies-dels-premis-de-cir",
       "d7": 0,
       "d30": 1,
@@ -4533,7 +4558,7 @@
     {
       "path": "/2025/05/04/2025-05-03-13a-prospe-creativa",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -6746,7 +6771,7 @@
       "path": "/2025/10/03/2025-09-29-physalis",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9243,11 +9268,11 @@
     }
   ],
   "by_section": {
-    "inici": 445,
-    "posts": 1683,
+    "inici": 448,
+    "posts": 1687,
     "cerca": 51,
-    "arxiu": 38,
-    "page": 113,
+    "arxiu": 42,
+    "page": 114,
     "categories": 14,
     "contact": 17,
     "about": 16,
@@ -9564,7 +9589,8 @@
       "2026-12-17": 1,
       "2026-12-18": 4,
       "2026-12-19": 3,
-      "2026-12-20": 3
+      "2026-12-20": 3,
+      "2026-12-21": 3
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -9769,7 +9795,8 @@
       "2026-11-27": 1,
       "2026-11-28": 1,
       "2026-12-01": 1,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-21": 2
     },
     "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest": {
       "2026-09-20": 5,
@@ -10065,6 +10092,10 @@
       "2026-08-15": 6,
       "2026-09-29": 1
     },
+    "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi": {
+      "2026-12-20": 9,
+      "2026-12-21": 3
+    },
     "/2026/12/03/2026-11-24-isadora-passos-pels-p%C3%A8ls": {
       "2026-12-03": 5,
       "2026-12-04": 2,
@@ -10097,10 +10128,6 @@
       "2026-09-15": 1,
       "2026-10-04": 1,
       "2026-12-19": 1
-    },
-    "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi": {
-      "2026-12-20": 9,
-      "2026-12-21": 1
     },
     "/2026/09/10/2026-08-24a28-escapada-a-taull": {
       "2026-09-10": 4,
@@ -10922,6 +10949,14 @@
       "2026-12-07": 1,
       "2026-12-20": 1
     },
+    "/page/203": {
+      "2026-12-05": 1,
+      "2026-12-21": 1
+    },
+    "/2010/12/30/concert-solidari-la-nit-dels-innocents": {
+      "2026-11-28": 1,
+      "2026-12-21": 1
+    },
     "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba": {
       "2026-11-27": 1,
       "2026-11-28": 1
@@ -11674,6 +11709,15 @@
     "/tag/rene-robert": {
       "2026-07-08": 1
     },
+    "/arxiu/2025/04": {
+      "2026-12-21": 1
+    },
+    "/arxiu/2026/04": {
+      "2026-12-21": 1
+    },
+    "/2025/04/26/2025-04-25-entrega-de-premis-del-concurs-literari": {
+      "2026-12-21": 1
+    },
     "/2013/04/21/rawestudio-jornada-de-portes-obertes": {
       "2026-12-20": 1
     },
@@ -11812,9 +11856,6 @@
     "/tag/anormanas/feed": {
       "2026-12-05": 1
     },
-    "/page/203": {
-      "2026-12-05": 1
-    },
     "/tag/fotografia-moguda/feed": {
       "2026-12-05": 1
     },
@@ -11946,9 +11987,6 @@
     },
     "/tag/big-band-2": {
       "2026-11-29": 1
-    },
-    "/2010/12/30/concert-solidari-la-nit-dels-innocents": {
-      "2026-11-28": 1
     },
     "/2010/12/21/molt-aviat-les-fotografies-dels-premis-de-cir": {
       "2026-11-28": 1
@@ -14163,7 +14201,7 @@
       "2026-12-18": 3,
       "2026-12-19": 6,
       "2026-12-20": 16,
-      "2026-12-21": 1
+      "2026-12-21": 5
     },
     "inici": {
       "2026-07-07": 5,
@@ -14308,7 +14346,8 @@
       "2026-12-17": 1,
       "2026-12-18": 4,
       "2026-12-19": 3,
-      "2026-12-20": 3
+      "2026-12-20": 3,
+      "2026-12-21": 3
     },
     "category": {
       "2026-07-12": 1,
@@ -14441,7 +14480,8 @@
       "2026-12-04": 3,
       "2026-12-05": 2,
       "2026-12-07": 1,
-      "2026-12-12": 3
+      "2026-12-12": 3,
+      "2026-12-21": 1
     },
     "cerca": {
       "2026-07-07": 1,
@@ -14506,7 +14546,8 @@
       "2026-11-27": 1,
       "2026-11-28": 2,
       "2026-12-01": 2,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-21": 4
     },
     "wp-json": {
       "2026-10-14": 1,
@@ -15193,7 +15234,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2359
+      "count": 2364
     },
     {
       "name": "Safari",
@@ -15220,12 +15261,12 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1082
+      "count": 1083
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 609
+      "count": 613
     },
     {
       "name": "iOS",
@@ -15252,7 +15293,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1359
+      "count": 1363
     },
     {
       "name": "phone",
@@ -15262,7 +15303,7 @@
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 774
+      "count": 775
     },
     {
       "name": "tablet",
@@ -15279,7 +15320,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2187
+      "count": 2192
     },
     {
       "name": "United States",
@@ -15346,12 +15387,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1333
+      "count": 1334
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 235
+      "count": 237
     },
     {
       "name": "9barrisimatge.org",
@@ -15381,7 +15422,7 @@
     {
       "name": "l.instagram.com",
       "id": "l.instagram.com",
-      "count": 23
+      "count": 24
     },
     {
       "name": "ivankovacevic.com",
