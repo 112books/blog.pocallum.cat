@@ -93,6 +93,13 @@ bloqueig de rangs d'IP de GitHub (no es pot veure des del compte).
      dashboard de producció continua tan fresc com abans (el JSON es sincronitza cada hora).
    - Provat amb un `rsync` simulacre: èxit al 1r intent, codi 23 conegut (tolerat), èxit al 3r
      intent, i 5 intents fallits → exit 1 amb el missatge tranquil·litzador.
+   - **Verificat en producció (22/12, 17:33–17:40 UTC):** push `e71edace41c` a `develop` (i `main`
+     sincronitzada, perquè `fetch-analytics` corre des de `main`); el desplegament complet de
+     producció va sortir bé (17:37:48) i el nou `sync-analytics.yml` llançat a mà (run `51125471337`)
+     va trigar **3 s**, va transferir **1 fitxer** i el `sha256` de
+     `https://blog.pocallum.cat/stats/analytics.json` coincideix amb el del repo. El mateix dia a les
+     17:17 el bot d'analítica havia tornat a fer fallar un `deploy-produccio` per timeout SSH: és
+     exactament el cas que aquest canvi elimina.
 
 ## 4. Què queda per fer (P1)
 
