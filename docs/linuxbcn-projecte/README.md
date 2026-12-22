@@ -27,6 +27,7 @@ cp docs/linuxbcn-projecte/blog-pocallum/index.en.md \
 
 - Les **imatges** ja són a la carpeta del projecte (`blog-pocallum-01.png` i
   `blog-pocallum-cms-01.png`): el document les referencia igual que abans.
+- El **repositori del blog es public** (MIT): https://github.com/112books/blog.pocallum.cat - la fitxa porta `web:` i `repo:`, i la plantilla en pinta el bloc Com accedir-hi.
 - El **frontmatter** manté els camps i valors de la fitxa existent
   (`slug: blog-pocallum`, `weight: 3`, `date: 2026-09-15`,
   `serveis: ["migracio-wordpress"]`, `image: blog-pocallum-01.png`), amb
