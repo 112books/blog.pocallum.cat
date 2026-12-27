@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T23:52:35.506220Z",
+  "generated": "2026-12-27T02:56:56.124409Z",
   "period": {
-    "start": "2025-12-26",
-    "end": "2026-12-26"
+    "start": "2025-12-27",
+    "end": "2026-12-27"
   },
   "data_start": "2026-07-07",
-  "total": 4968,
+  "total": 4971,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -704,13 +704,17 @@
     },
     {
       "date": "2026-12-26",
+      "count": 3
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 458
+      "count": 459
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -912,16 +916,16 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 19,
-      "d30": 71,
-      "d90": 232,
-      "d365": 458
+      "d7": 17,
+      "d30": 72,
+      "d90": 228,
+      "d365": 459
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
       "d7": 1,
       "d30": 3,
-      "d90": 4,
+      "d90": 3,
       "d365": 89
     },
     {
@@ -935,7 +939,7 @@
       "path": "/cerca",
       "d7": 0,
       "d30": 8,
-      "d90": 29,
+      "d90": 28,
       "d365": 51
     },
     {
@@ -968,7 +972,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "d7": 4,
+      "d7": 3,
       "d30": 35,
       "d90": 35,
       "d365": 35
@@ -984,21 +988,21 @@
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
       "d30": 1,
-      "d90": 9,
+      "d90": 8,
       "d365": 29
     },
     {
       "path": "/arxiu",
       "d7": 3,
       "d30": 7,
-      "d90": 20,
+      "d90": 18,
       "d365": 29
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 9,
+      "d90": 8,
       "d365": 25
     },
     {
@@ -1131,7 +1135,7 @@
       "path": "/2026/09/04/2026-09-04-lanomala",
       "d7": 0,
       "d30": 0,
-      "d90": 6,
+      "d90": 5,
       "d365": 14
     },
     {
@@ -1199,7 +1203,7 @@
     },
     {
       "path": "/2026/07/05/2026-07-03-05-24e-festival-de-blues-de-barcelona-organitzacio-colaboradors-amics-i-voluntaris",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 2,
       "d365": 11
@@ -1388,7 +1392,7 @@
     },
     {
       "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
-      "d7": 6,
+      "d7": 2,
       "d30": 6,
       "d90": 6,
       "d365": 6
@@ -1982,6 +1986,13 @@
       "d365": 3
     },
     {
+      "path": "/2025/04/22/2025-05-19-la-puda-un-tresor-abandonat-a-la-vora-de-montserrat",
+      "d7": 1,
+      "d30": 1,
+      "d90": 3,
+      "d365": 3
+    },
+    {
       "path": "/2017/12/16/lliurament-de-premis-del-xxviii-concurs-de-fotografia-josep-anton-cordoncillo",
       "d7": 0,
       "d30": 0,
@@ -2186,7 +2197,7 @@
     },
     {
       "path": "/tag/blog-pocallum",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2621,7 +2632,7 @@
     {
       "path": "/2025/12/04/2025-12-04-la-magia-del-caffenol",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2634,13 +2645,6 @@
     },
     {
       "path": "/2022/06/28/20e-festival-de-blues-de-barcelona-presentacio-de-preses-falses-40-anys-de-blues-a-barcelona",
-      "d7": 0,
-      "d30": 0,
-      "d90": 2,
-      "d365": 2
-    },
-    {
-      "path": "/2025/04/22/2025-05-19-la-puda-un-tresor-abandonat-a-la-vora-de-montserrat",
       "d7": 0,
       "d30": 0,
       "d90": 2,
@@ -2706,7 +2710,7 @@
       "path": "/2021/12/17/2021-12-16-trofeus-juan-sin-sangre-per-9-barris-imatge",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -3907,6 +3911,13 @@
       "d365": 1
     },
     {
+      "path": "/2019/01/13/concierto-radio-linea-4-la-coctelera-negra",
+      "d7": 1,
+      "d30": 1,
+      "d90": 1,
+      "d365": 1
+    },
+    {
       "path": "/tag/c%C3%A8rcol",
       "d7": 1,
       "d30": 1,
@@ -4728,7 +4739,7 @@
     {
       "path": "/page/104",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -6794,7 +6805,7 @@
       "path": "/2023/12/17/2023-12-16-sopar-de-festes-de-9-barris-imatge",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9466,8 +9477,8 @@
     }
   ],
   "by_section": {
-    "inici": 458,
-    "posts": 1710,
+    "inici": 459,
+    "posts": 1712,
     "cerca": 51,
     "arxiu": 61,
     "page": 114,
@@ -9791,7 +9802,8 @@
       "2026-12-21": 3,
       "2026-12-22": 5,
       "2026-12-23": 2,
-      "2026-12-24": 3
+      "2026-12-24": 3,
+      "2026-12-26": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -10981,6 +10993,11 @@
       "2026-10-15": 2,
       "2026-10-28": 1
     },
+    "/2025/04/22/2025-05-19-la-puda-un-tresor-abandonat-a-la-vora-de-montserrat": {
+      "2026-10-08": 1,
+      "2026-11-08": 1,
+      "2026-12-26": 1
+    },
     "/2017/12/16/lliurament-de-premis-del-xxviii-concurs-de-fotografia-josep-anton-cordoncillo": {
       "2026-09-17": 1,
       "2026-09-24": 1,
@@ -11353,10 +11370,6 @@
     "/2022/06/28/20e-festival-de-blues-de-barcelona-presentacio-de-preses-falses-40-anys-de-blues-a-barcelona": {
       "2026-10-08": 1,
       "2026-11-18": 1
-    },
-    "/2025/04/22/2025-05-19-la-puda-un-tresor-abandonat-a-la-vora-de-montserrat": {
-      "2026-10-08": 1,
-      "2026-11-08": 1
     },
     "/arxiu/2010": {
       "2026-10-02": 1,
@@ -11955,6 +11968,9 @@
     },
     "/tag/rene-robert": {
       "2026-07-08": 1
+    },
+    "/2019/01/13/concierto-radio-linea-4-la-coctelera-negra": {
+      "2026-12-26": 1
     },
     "/tag/c%C3%A8rcol": {
       "2026-12-25": 1
@@ -14506,7 +14522,8 @@
       "2026-12-22": 7,
       "2026-12-23": 12,
       "2026-12-24": 2,
-      "2026-12-25": 2
+      "2026-12-25": 2,
+      "2026-12-26": 2
     },
     "inici": {
       "2026-07-07": 5,
@@ -14655,7 +14672,8 @@
       "2026-12-21": 3,
       "2026-12-22": 5,
       "2026-12-23": 2,
-      "2026-12-24": 3
+      "2026-12-24": 3,
+      "2026-12-26": 1
     },
     "category": {
       "2026-07-12": 1,
@@ -15704,7 +15722,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1369
+      "count": 1371
     },
     {
       "name": "Google",
