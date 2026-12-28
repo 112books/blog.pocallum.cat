@@ -29,7 +29,7 @@ Separació explícita entre **codi lliure** i **continguts reservats** (decisió
 | **Codi** (layouts, CSS, JS, scripts, workflows, panells, `.htaccess`, `hugo.toml` com a plantilla) | **MIT** © 2026 Joan Linux Martínez (titular triat per l'usuari: persona física) | `LICENSE` |
 | **Continguts** (`content/**`), **fotografies** (`static/media/**`, `static/linuxbcn-org/**`, `static/images/**`), **marca i identitat visual** (nom Pocallum / blog.pocallum.cat, logo, favicon, composició gràfica), **dades** (`static/stats/analytics.json`, `data/**`) i **docs** (`docs/**`, `CLAUDE.md`) | **Tots els drets reservats** | `NOTICE.md` |
 | **Tipografies** autoallotjades | Inter, Syne i IBM Plex Sans Condensed = **SIL OFL 1.1**; ChicagoFLF = **domini públic** (declaració literal de Robin Casady a la taula `name` del TTF original: nameID 0 + nameID 13 «Public Domain») | `static/fonts/OFL.txt` |
-| **Tercers dins del repo** | Chart.js 4.4.0 (**MIT**, `static/stats/vendor/chart.umd.min.js`) · Sveltia CMS 0.234.0 (**MIT**, `static/admin/vendor/sveltia-cms.js`) | `NOTICE.md` |
+| **Tercers dins del repo** | Chart.js 4.4.0 (**MIT**, `static/stats/vendor/chart.umd.min.js`) · Sveltia CMS 5.26.1 (**MIT**, `static/admin/vendor/sveltia-cms.js`) | `NOTICE.md` |
 | **Serveis/eines externes** | Hugo (Apache 2.0) · Pagefind (MIT) · giscus (MIT) · GoatCounter (**EUPL 1.2 modificada**; el `count.js` es carrega del CDN `gc.zgo.at`) | `NOTICE.md` |
 
 - `themes/blog/theme.toml` ja declara `license = "MIT"` i `licenselink` → `blob/main/LICENSE` (abans apuntava a un `LICENSE` **que no existia**; s'ha creat).
@@ -380,6 +380,7 @@ Objectiu: publicar posts des de qualsevol dispositiu (mòbil inclòs) sense acce
 - **URL admin (producció):** `https://blog.pocallum.cat/admin/` (un cop desplegat a Dinahosting)
 - **Autenticació:** GitHub OAuth (usuari únic — un sol compte GitHub)
 - **Deploy:** automàtic a staging (GitHub Pages) + automàtic a Dinahosting (rsync) en cada push a `develop`
+- **Actualitzar el CMS:** el bundle, els chunks i l'`index.html` del panell els governa el repo `112books/sveltia-catala` (privat; ara **5.26.1**) i es reparteixen amb `./scripts/rollout.sh`. Aquí no es toquen a mà.
 - **Media uploads:** `static/media/` (commitat al repo; NO confondre amb `static/uploads/` que és gitignored per al development local)
 
 ### Flux d'usuari (single user)
