@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T21:00:52.464156Z",
+  "generated": "2026-12-28T00:46:14.154400Z",
   "period": {
-    "start": "2025-12-27",
-    "end": "2026-12-27"
+    "start": "2025-12-28",
+    "end": "2026-12-28"
   },
   "data_start": "2026-07-07",
-  "total": 4971,
+  "total": 4974,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -708,13 +708,17 @@
     },
     {
       "date": "2026-12-27",
-      "count": 0
+      "count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 459
+      "count": 460
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -778,7 +782,7 @@
     },
     {
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
-      "count": 19
+      "count": 20
     },
     {
       "path": "/2026/10/18/2026-10-19-ciutat-flamenco-esperanza-garrido-firmamento",
@@ -916,14 +920,14 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 17,
-      "d30": 72,
-      "d90": 228,
-      "d365": 459
+      "d7": 15,
+      "d30": 69,
+      "d90": 227,
+      "d365": 460
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
-      "d7": 1,
+      "d7": 0,
       "d30": 3,
       "d90": 3,
       "d365": 89
@@ -938,8 +942,8 @@
     {
       "path": "/cerca",
       "d7": 0,
-      "d30": 8,
-      "d90": 28,
+      "d30": 7,
+      "d90": 27,
       "d365": 51
     },
     {
@@ -951,7 +955,7 @@
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "d7": 2,
+      "d7": 1,
       "d30": 3,
       "d90": 44,
       "d365": 44
@@ -972,7 +976,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "d7": 3,
+      "d7": 2,
       "d30": 35,
       "d90": 35,
       "d365": 35
@@ -988,13 +992,13 @@
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
       "d30": 1,
-      "d90": 8,
+      "d90": 7,
       "d365": 29
     },
     {
       "path": "/arxiu",
       "d7": 3,
-      "d30": 7,
+      "d30": 6,
       "d90": 18,
       "d365": 29
     },
@@ -1002,7 +1006,7 @@
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 8,
+      "d90": 7,
       "d365": 25
     },
     {
@@ -1028,10 +1032,10 @@
     },
     {
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
-      "d7": 0,
-      "d30": 2,
-      "d90": 10,
-      "d365": 19
+      "d7": 1,
+      "d30": 3,
+      "d90": 11,
+      "d365": 20
     },
     {
       "path": "/2026/10/18/2026-10-19-ciutat-flamenco-esperanza-garrido-firmamento",
@@ -1135,7 +1139,7 @@
       "path": "/2026/09/04/2026-09-04-lanomala",
       "d7": 0,
       "d30": 0,
-      "d90": 5,
+      "d90": 4,
       "d365": 14
     },
     {
@@ -1175,7 +1179,7 @@
     },
     {
       "path": "/2026/12/20/2026-12-19-setmana-de-jazz-de-barcelona-he%CC%81ctor-tejedo-trio-jazzsi",
-      "d7": 12,
+      "d7": 3,
       "d30": 12,
       "d90": 12,
       "d365": 12
@@ -1331,7 +1335,7 @@
       "path": "/2025/10/26/2025-10-25-ciutat-flamenco-barcelona-ciutat-batalla",
       "d7": 0,
       "d30": 2,
-      "d90": 7,
+      "d90": 6,
       "d365": 8
     },
     {
@@ -1392,7 +1396,7 @@
     },
     {
       "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
-      "d7": 2,
+      "d7": 1,
       "d30": 6,
       "d90": 6,
       "d365": 6
@@ -1484,7 +1488,7 @@
     {
       "path": "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc",
       "d7": 0,
-      "d30": 5,
+      "d30": 4,
       "d90": 5,
       "d365": 5
     },
@@ -1770,7 +1774,7 @@
     },
     {
       "path": "/2026/03/28/2026-03-27-mocebars-al-casal-de-barri-de-prosperitat",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 3,
       "d365": 4
@@ -2205,7 +2209,7 @@
     {
       "path": "/tag/castella",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2276,7 +2280,7 @@
       "path": "/tag/ciutat-batalla",
       "d7": 0,
       "d30": 0,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -2344,7 +2348,7 @@
     },
     {
       "path": "/2011/04/16/sofas-martinez",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -2366,7 +2370,7 @@
     {
       "path": "/2012/01/28/intruduccio-al-cinema-a-la-fresca-conte-cuba",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 2,
       "d365": 2
     },
@@ -2710,6 +2714,13 @@
       "path": "/2021/12/17/2021-12-16-trofeus-juan-sin-sangre-per-9-barris-imatge",
       "d7": 0,
       "d30": 0,
+      "d90": 1,
+      "d365": 2
+    },
+    {
+      "path": "/2025/07/07/2025-07-04-vijazz-2025-marta-duran-quartet",
+      "d7": 1,
+      "d30": 1,
       "d90": 1,
       "d365": 2
     },
@@ -3297,7 +3308,7 @@
     {
       "path": "/2011/05/20/nou-graffiti-a-lateneu-popular-de-9-barris",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 2
     },
@@ -4080,7 +4091,7 @@
     },
     {
       "path": "/2013/04/21/rawestudio-jornada-de-portes-obertes",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -4725,14 +4736,14 @@
     {
       "path": "/page/95",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/page/94",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -6798,18 +6809,11 @@
       "path": "/2024/05/20/2024-05-19-picnic-de-blues-al-parc-central-de-9-barris",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
-      "d365": 1
-    },
-    {
-      "path": "/2023/12/17/2023-12-16-sopar-de-festes-de-9-barris-imatge",
-      "d7": 0,
-      "d30": 0,
       "d90": 0,
       "d365": 1
     },
     {
-      "path": "/2025/07/07/2025-07-04-vijazz-2025-marta-duran-quartet",
+      "path": "/2023/12/17/2023-12-16-sopar-de-festes-de-9-barris-imatge",
       "d7": 0,
       "d30": 0,
       "d90": 0,
@@ -9477,8 +9481,8 @@
     }
   ],
   "by_section": {
-    "inici": 459,
-    "posts": 1712,
+    "inici": 460,
+    "posts": 1714,
     "cerca": 51,
     "arxiu": 61,
     "page": 114,
@@ -9803,7 +9807,8 @@
       "2026-12-22": 5,
       "2026-12-23": 2,
       "2026-12-24": 3,
-      "2026-12-26": 1
+      "2026-12-26": 1,
+      "2026-12-27": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -10095,7 +10100,8 @@
       "2026-11-04": 1,
       "2026-11-22": 3,
       "2026-12-10": 1,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-27": 1
     },
     "/2026/10/18/2026-10-19-ciutat-flamenco-esperanza-garrido-firmamento": {
       "2026-10-19": 3,
@@ -11406,6 +11412,10 @@
     "/2021/12/17/2021-12-16-trofeus-juan-sin-sangre-per-9-barris-imatge": {
       "2026-09-27": 1,
       "2026-09-29": 1
+    },
+    "/2025/07/07/2025-07-04-vijazz-2025-marta-duran-quartet": {
+      "2026-09-25": 1,
+      "2026-12-28": 1
     },
     "/2023/07/11/2023-07-07-festival-de-blues-de-barcelona-tori-sparks-feat-big-dani-perez": {
       "2026-09-25": 1,
@@ -13211,9 +13221,6 @@
     "/2023/12/17/2023-12-16-sopar-de-festes-de-9-barris-imatge": {
       "2026-09-27": 1
     },
-    "/2025/07/07/2025-07-04-vijazz-2025-marta-duran-quartet": {
-      "2026-09-25": 1
-    },
     "/2024/03/16/2024-02-16-taller-de-gran-format-a-lomography-embassy-barcelona": {
       "2026-09-25": 1
     },
@@ -14523,7 +14530,9 @@
       "2026-12-23": 12,
       "2026-12-24": 2,
       "2026-12-25": 2,
-      "2026-12-26": 2
+      "2026-12-26": 2,
+      "2026-12-27": 1,
+      "2026-12-28": 1
     },
     "inici": {
       "2026-07-07": 5,
@@ -14673,7 +14682,8 @@
       "2026-12-22": 5,
       "2026-12-23": 2,
       "2026-12-24": 3,
-      "2026-12-26": 1
+      "2026-12-26": 1,
+      "2026-12-27": 1
     },
     "category": {
       "2026-07-12": 1,
@@ -15554,7 +15564,7 @@
     },
     {
       "path": "/2024/02/22/sessio-amb-la-ballarina-nahomi-itzel",
-      "count": 19
+      "count": 20
     },
     {
       "path": "/2026/10/18/2026-10-19-ciutat-flamenco-esperanza-garrido-firmamento",
@@ -15569,7 +15579,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2412
+      "count": 2413
     },
     {
       "name": "Safari",
@@ -15611,7 +15621,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 521
+      "count": 522
     },
     {
       "name": "Linux",
@@ -15633,7 +15643,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 1052
+      "count": 1053
     },
     {
       "name": "desktophd",
@@ -15655,7 +15665,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2233
+      "count": 2234
     },
     {
       "name": "United States",
@@ -15722,12 +15732,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1371
+      "count": 1372
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 240
+      "count": 241
     },
     {
       "name": "9barrisimatge.org",
@@ -15742,7 +15752,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 46
+      "count": 47
     },
     {
       "name": "pocallum.cat",
