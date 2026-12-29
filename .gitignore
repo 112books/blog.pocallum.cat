@@ -17,3 +17,6 @@ __pycache__/
 
 # Còpies de seguretat del generador d'alts (scripts/genera-alts.py --backup)
 content/posts/*.md.bak
+
+# Copies de seguretat dels scripts del CMS (rollout.sh, sync.sh)
+*.bak-*
