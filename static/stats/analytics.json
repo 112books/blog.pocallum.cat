@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T16:52:31.394280Z",
+  "generated": "2026-12-30T02:56:48.400519Z",
   "period": {
-    "start": "2025-12-29",
-    "end": "2026-12-29"
+    "start": "2025-12-30",
+    "end": "2026-12-30"
   },
   "data_start": "2026-07-07",
-  "total": 4992,
+  "total": 4995,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -716,13 +716,17 @@
     },
     {
       "date": "2026-12-29",
-      "count": 3
+      "count": 6
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 463
+      "count": 464
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -924,10 +928,10 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 15,
-      "d30": 71,
-      "d90": 226,
-      "d365": 463
+      "d7": 11,
+      "d30": 70,
+      "d90": 222,
+      "d365": 464
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -946,7 +950,7 @@
     {
       "path": "/cerca",
       "d7": 0,
-      "d30": 6,
+      "d30": 5,
       "d90": 26,
       "d365": 51
     },
@@ -1010,7 +1014,7 @@
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 4,
+      "d90": 3,
       "d365": 25
     },
     {
@@ -1043,7 +1047,7 @@
     },
     {
       "path": "/about",
-      "d7": 3,
+      "d7": 1,
       "d30": 4,
       "d90": 8,
       "d365": 19
@@ -1157,7 +1161,7 @@
       "path": "/2026/09/30/2026-09-29-una-cr%C3%B2nica-per-a-9barrisimatge-andr%C3%A9s-naya-i-els-seus-dos-llibres",
       "d7": 0,
       "d30": 0,
-      "d90": 14,
+      "d90": 10,
       "d365": 14
     },
     {
@@ -1233,7 +1237,7 @@
     {
       "path": "/2026/06/27/2026-06-22a25-barcelona-big-blues-band-al-beatgarden-studios",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 9,
       "d365": 10
     },
@@ -1260,7 +1264,7 @@
     },
     {
       "path": "/2026/12/22/2026-12-11-cosina-107-sw-la-nova-arma-per-disparar-a-tort-i-dret",
-      "d7": 9,
+      "d7": 4,
       "d30": 9,
       "d90": 9,
       "d365": 9
@@ -1373,7 +1377,7 @@
     {
       "path": "/2011/07/03/montjuic-de-nit-amb-chino-the-big-bet-i-barce",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 7,
       "d365": 7
     },
@@ -1394,20 +1398,20 @@
     {
       "path": "/2026/06/27/2026-06-26-elvis-amb-barcelona-big-blues-band-agusti-burriel-the-velved-candels-noa-vd",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 6,
       "d365": 7
     },
     {
       "path": "/2026/12/19/2026-12-18-lliurament-de-premis-de-la-36a-edici%C3%B3-del-concurs-fotogr%C3%A0fic-josep-ant%C3%B3n-cordoncillo",
-      "d7": 1,
+      "d7": 0,
       "d30": 6,
       "d90": 6,
       "d365": 6
     },
     {
       "path": "/2026/12/17/2026-12-16-de-nou-al-jazzsi-amb-la-setmana-de-jazz-de-barcelona",
-      "d7": 3,
+      "d7": 2,
       "d30": 6,
       "d90": 6,
       "d365": 6
@@ -1422,7 +1426,7 @@
     {
       "path": "/2022/07/13/2022-07-09-20e-festival-de-blues-de-barcelona-barcelona-big-blues-band-ft-lluis-coloma",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 6,
       "d365": 6
     },
@@ -1499,7 +1503,7 @@
     {
       "path": "/2026/11/27/2026-11-27-inauguraci%C3%B3-de-lan%C3%B2mala-a-la-nau-bostik-amb-utacirc",
       "d7": 0,
-      "d30": 4,
+      "d30": 3,
       "d90": 5,
       "d365": 5
     },
@@ -1520,7 +1524,7 @@
     {
       "path": "/2023/04/30/2023-04-30-barcelona-big-blues-band-martin-burguez-al-jamboree",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 5,
       "d365": 5
     },
@@ -1632,7 +1636,7 @@
     {
       "path": "/2013/07/05/barcelona-big-blues-band-al-vijazz-2013-a-vilafranca-del-penedes",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 5
     },
@@ -1688,28 +1692,28 @@
     {
       "path": "/2026/01/23/2026-01-22-inauguracio-sax-o-rama-2026",
       "d7": 1,
-      "d30": 2,
+      "d30": 1,
       "d90": 4,
       "d365": 4
     },
     {
       "path": "/2025/04/07/2025-04-06-barcelona-big-blues-band-feat-noa-vd",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 4,
       "d365": 4
     },
     {
       "path": "/2015/07/05/vijazz-2015-barcelona-big-blues-band-dani-nel%C2%B7lo",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 4,
       "d365": 4
     },
     {
       "path": "/tag/reviu-lespectacular-actuacio-de-la-barcelona-big-blues-band-al-vijazz-2015",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 4,
       "d365": 4
     },
@@ -1730,7 +1734,7 @@
     {
       "path": "/2020/07/12/festival-de-blues-de-barcelona-barcelona-big-blues-band-amb-dani-nello-2",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 4
     },
@@ -1765,7 +1769,7 @@
     {
       "path": "/2012/01/28/barcelona-tattoo-expo-2009",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 4
     },
@@ -1842,14 +1846,14 @@
     {
       "path": "/2012/01/28/barcelona-tattoo-expo-2009-resum-en-imatges",
       "d7": 0,
-      "d30": 3,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2012/01/28/barcelona-tattoo-show-2008",
       "d7": 0,
-      "d30": 3,
+      "d30": 2,
       "d90": 3,
       "d365": 3
     },
@@ -1905,91 +1909,91 @@
     {
       "path": "/2021/07/12/2021-07-11-19e-festival-de-blues-de-barcelona-barcelona-big-blues-band-ft-spencer-evoy",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2011/05/06/video-assaig-de-la-barcelona-big-blues-band",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2011/04/07/assaig-de-la-barcelona-big-blues-band",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2011/02/07/9binblack-barcelona-big-blues-band-amb-mark-t",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2014/05/01/barcelona-big-blues-band-tercer-dia-a-lestudi",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2014/10/29/barcelona-big-blues-band-amb-drew-davies",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2013/08/05/barcelona-big-blues-band-amb-mike-sanchez",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2013/07/11/barcelona-big-blues-band-backstage",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2013/07/05/barcelona-big-blues-band-al-vijazz",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2012/01/28/8e-festival-de-blues-de-barcelona-barcelona-b",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2020/07/12/festival-de-blues-de-barcelona-barcelona-big-blues-band-amb-dani-nello",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
     {
       "path": "/2013/07/21/11e-festival-de-blues-de-barcelona-dani-nel%C2%B7lo-barcelona-big-blues-band-barbara-clifford",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 3,
       "d365": 3
     },
@@ -2227,7 +2231,7 @@
     {
       "path": "/tag/barcelona-big-blues-band",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2241,7 +2245,7 @@
     {
       "path": "/tag/11e-festival-de-blues-de-barcelona",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2327,6 +2331,13 @@
       "d7": 0,
       "d30": 1,
       "d90": 1,
+      "d365": 2
+    },
+    {
+      "path": "/2020/07/04/festival-de-blues-de-barcelona-a-ciegas-2",
+      "d7": 2,
+      "d30": 2,
+      "d90": 2,
       "d365": 2
     },
     {
@@ -2542,28 +2553,28 @@
     {
       "path": "/tag/big-band",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2011/02/08/sessio-fotografica-amb-barcelona-big-blues-ba",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2019/12/21/barcelona-big-blues-band-rock-a-bell-cristmas-party-amb-miriam-swanson",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2017/05/15/picnik-de-blues-2017-amb-big-band-de-la-escola-taller-de-blues-de-barcelona-simews-shocks-i-enma-fernandez",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2577,56 +2588,56 @@
     {
       "path": "/2012/01/28/barcelona-blues-big-band-a-la-placa-reial",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2014/12/24/taboo-a-lapolo-amb-la-barcelona-big-blues-band",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2014/05/01/barcelona-big-blues-band-enregistrament-nou-disc",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2012/01/28/barcelona-big-blues-band-amb-mark-tortorici",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2014/01/20/barcelona-big-blues-band-ray-gelato",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2014/04/30/barcelona-big-blues-band-enregistrament-disc",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2013/03/27/barcelona-big-band-blues-amb-dani-nel%C2%B7lo-al-jamboree-barcelona",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
     {
       "path": "/2017/07/16/15e-festival-de-blues-de-barcelona-victor-puertas-the-mellow-tones-enma-fernandez-band-barcelona-big-blues-band-jonathan-herrero-dani-nello",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 2
     },
@@ -2669,7 +2680,7 @@
       "path": "/edit",
       "d7": 0,
       "d30": 1,
-      "d90": 2,
+      "d90": 1,
       "d365": 2
     },
     {
@@ -4726,14 +4737,14 @@
     {
       "path": "/tag/digitalholgaultimatekitcanonslr",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/big-band-2",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -6645,14 +6656,14 @@
       "path": "/2016/08/30/homedev79-lc-a-kodak-400-tx",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
       "path": "/tag/performance",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9499,8 +9510,8 @@
     }
   ],
   "by_section": {
-    "inici": 463,
-    "posts": 1727,
+    "inici": 464,
+    "posts": 1729,
     "cerca": 51,
     "arxiu": 61,
     "page": 114,
@@ -9828,7 +9839,7 @@
       "2026-12-26": 1,
       "2026-12-27": 1,
       "2026-12-28": 2,
-      "2026-12-29": 1
+      "2026-12-29": 2
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -11221,6 +11232,9 @@
     "/tag/viatges": {
       "2026-08-08": 1,
       "2026-12-12": 1
+    },
+    "/2020/07/04/festival-de-blues-de-barcelona-a-ciegas-2": {
+      "2026-12-29": 2
     },
     "/2014/04/02/7364-zenza-bronica-etrs-cn100": {
       "2026-12-24": 1,
@@ -14569,7 +14583,7 @@
       "2026-12-26": 2,
       "2026-12-27": 1,
       "2026-12-28": 12,
-      "2026-12-29": 2
+      "2026-12-29": 4
     },
     "inici": {
       "2026-07-07": 5,
@@ -14722,7 +14736,7 @@
       "2026-12-26": 1,
       "2026-12-27": 1,
       "2026-12-28": 2,
-      "2026-12-29": 1
+      "2026-12-29": 2
     },
     "category": {
       "2026-07-12": 1,
@@ -15773,7 +15787,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 1375
+      "count": 1377
     },
     {
       "name": "Google",
