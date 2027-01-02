@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T21:03:11.653903Z",
+  "generated": "2027-01-02T08:42:46.427674Z",
   "period": {
-    "start": "2026-01-01",
-    "end": "2027-01-01"
+    "start": "2026-01-02",
+    "end": "2027-01-02"
   },
   "data_start": "2026-07-07",
-  "total": 5010,
+  "total": 5018,
   "total_unique": 0,
   "bots_filtered": {
     "count": 1671,
@@ -728,13 +728,17 @@
     },
     {
       "date": "2027-01-01",
+      "count": 8
+    },
+    {
+      "date": "2027-01-02",
       "count": 0
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 466
+      "count": 467
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -769,12 +773,12 @@
       "count": 35
     },
     {
-      "path": "/arxiu",
+      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
       "count": 30
     },
     {
-      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
-      "count": 29
+      "path": "/arxiu",
+      "count": 30
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -936,10 +940,10 @@
   "hits_windows": [
     {
       "path": "/",
-      "d7": 8,
-      "d30": 66,
-      "d90": 214,
-      "d365": 466
+      "d7": 9,
+      "d30": 63,
+      "d90": 210,
+      "d365": 467
     },
     {
       "path": "/2026/07/11/2026-07-11-prospe-beach-again",
@@ -951,7 +955,7 @@
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
       "d7": 2,
-      "d30": 47,
+      "d30": 38,
       "d90": 53,
       "d365": 53
     },
@@ -959,7 +963,7 @@
       "path": "/cerca",
       "d7": 1,
       "d30": 6,
-      "d90": 25,
+      "d90": 24,
       "d365": 52
     },
     {
@@ -979,7 +983,7 @@
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
       "d7": 0,
-      "d30": 2,
+      "d30": 1,
       "d90": 35,
       "d365": 35
     },
@@ -992,10 +996,17 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "d7": 1,
+      "d7": 0,
       "d30": 35,
       "d90": 35,
       "d365": 35
+    },
+    {
+      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
+      "d7": 1,
+      "d30": 2,
+      "d90": 30,
+      "d365": 30
     },
     {
       "path": "/arxiu",
@@ -1005,24 +1016,17 @@
       "d365": 30
     },
     {
-      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
-      "d7": 0,
-      "d30": 1,
-      "d90": 29,
-      "d365": 29
-    },
-    {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "d7": 0,
-      "d30": 1,
-      "d90": 4,
+      "d30": 0,
+      "d90": 3,
       "d365": 29
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "d7": 0,
       "d30": 0,
-      "d90": 3,
+      "d90": 2,
       "d365": 25
     },
     {
@@ -1092,7 +1096,7 @@
       "path": "/2026/10/03/2026-10-03-la-nuu-festival-una-cr%C3%B2nica-sota-la-pluja",
       "d7": 0,
       "d30": 0,
-      "d90": 17,
+      "d90": 8,
       "d365": 17
     },
     {
@@ -1169,7 +1173,7 @@
       "path": "/2026/09/30/2026-09-29-una-cr%C3%B2nica-per-a-9barrisimatge-andr%C3%A9s-naya-i-els-seus-dos-llibres",
       "d7": 0,
       "d30": 0,
-      "d90": 6,
+      "d90": 5,
       "d365": 14
     },
     {
@@ -1301,7 +1305,7 @@
     {
       "path": "/2026/06/28/2026-06-27-44a-la-cultura-va-de-festa",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 9
     },
@@ -1393,7 +1397,7 @@
       "path": "/2026/10/03/2026-11-06-quasi-sis-anys-retratant-el-blues-presentem-40-anys-de-blues-a-barcelona",
       "d7": 0,
       "d30": 0,
-      "d90": 7,
+      "d90": 4,
       "d365": 7
     },
     {
@@ -1456,7 +1460,7 @@
       "path": "/2026/09/24/2026-09-24-la-merc%C3%A8-baixant-a-barcelona",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 6
     },
     {
@@ -1498,7 +1502,7 @@
       "path": "/2026/06/02/2026-06-01-festes-de-prosperitat-xistorra-rock",
       "d7": 0,
       "d30": 0,
-      "d90": 3,
+      "d90": 2,
       "d365": 6
     },
     {
@@ -1530,6 +1534,13 @@
       "d365": 5
     },
     {
+      "path": "/2026/01/23/2026-01-22-inauguracio-sax-o-rama-2026",
+      "d7": 1,
+      "d30": 2,
+      "d90": 5,
+      "d365": 5
+    },
+    {
       "path": "/2023/04/30/2023-04-30-barcelona-big-blues-band-martin-burguez-al-jamboree",
       "d7": 0,
       "d30": 0,
@@ -1540,7 +1551,7 @@
       "path": "/2012/01/28/13-barcelona-tattoo-expo",
       "d7": 0,
       "d30": 3,
-      "d90": 5,
+      "d90": 4,
       "d365": 5
     },
     {
@@ -1623,7 +1634,7 @@
     {
       "path": "/2014/04/21/ivan-kovacevic-5-spots-en-campari-milano",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 2,
       "d365": 5
     },
@@ -1698,16 +1709,37 @@
       "d365": 4
     },
     {
-      "path": "/2026/01/23/2026-01-22-inauguracio-sax-o-rama-2026",
+      "path": "/2025/04/07/2025-04-06-barcelona-big-blues-band-feat-noa-vd",
       "d7": 0,
+      "d30": 0,
+      "d90": 4,
+      "d365": 4
+    },
+    {
+      "path": "/2011/04/07/assaig-de-la-barcelona-big-blues-band",
+      "d7": 1,
       "d30": 1,
       "d90": 4,
       "d365": 4
     },
     {
-      "path": "/2025/04/07/2025-04-06-barcelona-big-blues-band-feat-noa-vd",
-      "d7": 0,
-      "d30": 0,
+      "path": "/2014/10/29/barcelona-big-blues-band-amb-drew-davies",
+      "d7": 1,
+      "d30": 2,
+      "d90": 4,
+      "d365": 4
+    },
+    {
+      "path": "/2013/07/11/barcelona-big-blues-band-backstage",
+      "d7": 1,
+      "d30": 1,
+      "d90": 4,
+      "d365": 4
+    },
+    {
+      "path": "/2013/07/05/barcelona-big-blues-band-al-vijazz",
+      "d7": 1,
+      "d30": 1,
       "d90": 4,
       "d365": 4
     },
@@ -1817,6 +1849,13 @@
       "d365": 4
     },
     {
+      "path": "/2026/06/07/2026-06-06-festes-de-prosperitat-segon-dissabte-agua-bendita-orquestes-angel-pestana",
+      "d7": 1,
+      "d30": 1,
+      "d90": 2,
+      "d365": 4
+    },
+    {
       "path": "/politica-de-cookies",
       "d7": 0,
       "d30": 0,
@@ -1867,7 +1906,7 @@
     },
     {
       "path": "/category/zenza-bronica-etrs",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 3,
       "d365": 3
@@ -1929,13 +1968,6 @@
       "d365": 3
     },
     {
-      "path": "/2011/04/07/assaig-de-la-barcelona-big-blues-band",
-      "d7": 0,
-      "d30": 0,
-      "d90": 3,
-      "d365": 3
-    },
-    {
       "path": "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues",
       "d7": 0,
       "d30": 1,
@@ -1957,28 +1989,7 @@
       "d365": 3
     },
     {
-      "path": "/2014/10/29/barcelona-big-blues-band-amb-drew-davies",
-      "d7": 0,
-      "d30": 1,
-      "d90": 3,
-      "d365": 3
-    },
-    {
       "path": "/2013/08/05/barcelona-big-blues-band-amb-mike-sanchez",
-      "d7": 0,
-      "d30": 0,
-      "d90": 3,
-      "d365": 3
-    },
-    {
-      "path": "/2013/07/11/barcelona-big-blues-band-backstage",
-      "d7": 0,
-      "d30": 0,
-      "d90": 3,
-      "d365": 3
-    },
-    {
-      "path": "/2013/07/05/barcelona-big-blues-band-al-vijazz",
       "d7": 0,
       "d30": 0,
       "d90": 3,
@@ -2188,13 +2199,6 @@
       "d365": 3
     },
     {
-      "path": "/2026/06/07/2026-06-06-festes-de-prosperitat-segon-dissabte-agua-bendita-orquestes-angel-pestana",
-      "d7": 0,
-      "d30": 0,
-      "d90": 1,
-      "d365": 3
-    },
-    {
       "path": "/2011/09/01/holga-cfn-120-primer-test-en-asa-100",
       "d7": 0,
       "d30": 0,
@@ -2364,7 +2368,7 @@
     },
     {
       "path": "/2014/04/02/7364-zenza-bronica-etrs-cn100",
-      "d7": 1,
+      "d7": 0,
       "d30": 2,
       "d90": 2,
       "d365": 2
@@ -3506,7 +3510,7 @@
     {
       "path": "/category/fujinon-16mm-f2-8",
       "d7": 0,
-      "d30": 1,
+      "d30": 0,
       "d90": 1,
       "d365": 1
     },
@@ -3540,7 +3544,7 @@
     },
     {
       "path": "/tag/gastronomia-popular",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -3995,42 +3999,42 @@
     },
     {
       "path": "/tag/c%C3%A8rcol",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/yoel-vargas",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/tag/tardodictadura",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/arxiu/2018/01",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/arxiu/2018/08",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
     },
     {
       "path": "/arxiu/2016",
-      "d7": 1,
+      "d7": 0,
       "d30": 1,
       "d90": 1,
       "d365": 1
@@ -6566,7 +6570,7 @@
       "path": "/2018/11/29/masterclass-amb-fulvio-paredes",
       "d7": 0,
       "d30": 0,
-      "d90": 1,
+      "d90": 0,
       "d365": 1
     },
     {
@@ -9539,8 +9543,8 @@
     }
   ],
   "by_section": {
-    "inici": 466,
-    "posts": 1735,
+    "inici": 467,
+    "posts": 1742,
     "cerca": 52,
     "arxiu": 63,
     "page": 114,
@@ -9870,7 +9874,8 @@
       "2026-12-28": 2,
       "2026-12-29": 2,
       "2026-12-30": 1,
-      "2026-12-31": 1
+      "2026-12-31": 1,
+      "2027-01-01": 1
     },
     "/2026/07/11/2026-07-11-prospe-beach-again": {
       "2026-07-11": 5,
@@ -10032,6 +10037,20 @@
       "2026-12-23": 1,
       "2026-12-25": 1
     },
+    "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco": {
+      "2026-10-19": 6,
+      "2026-10-20": 10,
+      "2026-10-21": 4,
+      "2026-10-22": 1,
+      "2026-10-23": 1,
+      "2026-10-24": 1,
+      "2026-10-25": 2,
+      "2026-10-28": 1,
+      "2026-11-03": 1,
+      "2026-11-08": 1,
+      "2026-12-23": 1,
+      "2027-01-01": 1
+    },
     "/arxiu": {
       "2026-09-15": 1,
       "2026-09-18": 2,
@@ -10057,19 +10076,6 @@
       "2026-12-21": 2,
       "2026-12-23": 1,
       "2026-12-30": 1
-    },
-    "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco": {
-      "2026-10-19": 6,
-      "2026-10-20": 10,
-      "2026-10-21": 4,
-      "2026-10-22": 1,
-      "2026-10-23": 1,
-      "2026-10-24": 1,
-      "2026-10-25": 2,
-      "2026-10-28": 1,
-      "2026-11-03": 1,
-      "2026-11-08": 1,
-      "2026-12-23": 1
     },
     "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral": {
       "2026-09-20": 4,
@@ -10728,6 +10734,13 @@
       "2026-10-31": 1,
       "2026-11-01": 1
     },
+    "/2026/01/23/2026-01-22-inauguracio-sax-o-rama-2026": {
+      "2026-10-15": 1,
+      "2026-11-01": 1,
+      "2026-11-29": 1,
+      "2026-12-23": 1,
+      "2027-01-01": 1
+    },
     "/2023/04/30/2023-04-30-barcelona-big-blues-band-martin-burguez-al-jamboree": {
       "2026-10-15": 1,
       "2026-10-26": 1,
@@ -10853,17 +10866,35 @@
     "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-jonhi-d.": {
       "2026-11-15": 4
     },
-    "/2026/01/23/2026-01-22-inauguracio-sax-o-rama-2026": {
-      "2026-10-15": 1,
-      "2026-11-01": 1,
-      "2026-11-29": 1,
-      "2026-12-23": 1
-    },
     "/2025/04/07/2025-04-06-barcelona-big-blues-band-feat-noa-vd": {
       "2026-10-15": 1,
       "2026-10-18": 1,
       "2026-10-31": 1,
       "2026-11-29": 1
+    },
+    "/2011/04/07/assaig-de-la-barcelona-big-blues-band": {
+      "2026-10-15": 1,
+      "2026-10-31": 1,
+      "2026-11-29": 1,
+      "2027-01-01": 1
+    },
+    "/2014/10/29/barcelona-big-blues-band-amb-drew-davies": {
+      "2026-10-15": 1,
+      "2026-11-29": 1,
+      "2026-12-16": 1,
+      "2027-01-01": 1
+    },
+    "/2013/07/11/barcelona-big-blues-band-backstage": {
+      "2026-10-15": 1,
+      "2026-11-08": 1,
+      "2026-11-29": 1,
+      "2027-01-01": 1
+    },
+    "/2013/07/05/barcelona-big-blues-band-al-vijazz": {
+      "2026-10-15": 1,
+      "2026-10-18": 1,
+      "2026-11-29": 1,
+      "2027-01-01": 1
     },
     "/2015/07/05/vijazz-2015-barcelona-big-blues-band-dani-nel%C2%B7lo": {
       "2026-10-15": 1,
@@ -10944,6 +10975,12 @@
       "2026-07-27": 1,
       "2026-07-28": 1
     },
+    "/2026/06/07/2026-06-06-festes-de-prosperitat-segon-dissabte-agua-bendita-orquestes-angel-pestana": {
+      "2026-07-10": 1,
+      "2026-07-12": 1,
+      "2026-11-03": 1,
+      "2027-01-01": 1
+    },
     "/politica-de-cookies": {
       "2026-07-10": 1,
       "2026-07-12": 1,
@@ -11023,11 +11060,6 @@
       "2026-11-29": 1,
       "2026-12-05": 1
     },
-    "/2011/04/07/assaig-de-la-barcelona-big-blues-band": {
-      "2026-10-15": 1,
-      "2026-10-31": 1,
-      "2026-11-29": 1
-    },
     "/2012/02/27/9binblack-diumenge-amb-la-barcelona-big-blues": {
       "2026-10-15": 1,
       "2026-11-29": 1,
@@ -11043,24 +11075,9 @@
       "2026-10-31": 1,
       "2026-11-29": 1
     },
-    "/2014/10/29/barcelona-big-blues-band-amb-drew-davies": {
-      "2026-10-15": 1,
-      "2026-11-29": 1,
-      "2026-12-16": 1
-    },
     "/2013/08/05/barcelona-big-blues-band-amb-mike-sanchez": {
       "2026-10-15": 1,
       "2026-10-31": 1,
-      "2026-11-29": 1
-    },
-    "/2013/07/11/barcelona-big-blues-band-backstage": {
-      "2026-10-15": 1,
-      "2026-11-08": 1,
-      "2026-11-29": 1
-    },
-    "/2013/07/05/barcelona-big-blues-band-al-vijazz": {
-      "2026-10-15": 1,
-      "2026-10-18": 1,
       "2026-11-29": 1
     },
     "/2012/01/28/8e-festival-de-blues-de-barcelona-barcelona-b": {
@@ -11185,11 +11202,6 @@
       "2026-07-11": 1,
       "2026-08-08": 1,
       "2026-10-17": 1
-    },
-    "/2026/06/07/2026-06-06-festes-de-prosperitat-segon-dissabte-agua-bendita-orquestes-angel-pestana": {
-      "2026-07-10": 1,
-      "2026-07-12": 1,
-      "2026-11-03": 1
     },
     "/2011/09/01/holga-cfn-120-primer-test-en-asa-100": {
       "2026-07-07": 1,
@@ -14634,7 +14646,8 @@
       "2026-12-28": 12,
       "2026-12-29": 4,
       "2026-12-30": 5,
-      "2026-12-31": 1
+      "2026-12-31": 1,
+      "2027-01-01": 7
     },
     "inici": {
       "2026-07-07": 5,
@@ -14789,7 +14802,8 @@
       "2026-12-28": 2,
       "2026-12-29": 2,
       "2026-12-30": 1,
-      "2026-12-31": 1
+      "2026-12-31": 1,
+      "2027-01-01": 1
     },
     "category": {
       "2026-07-12": 1,
@@ -15658,7 +15672,7 @@
     },
     {
       "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
-      "count": 29
+      "count": 30
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -15693,7 +15707,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 2430
+      "count": 2431
     },
     {
       "name": "Safari",
@@ -15725,7 +15739,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 639
+      "count": 640
     },
     {
       "name": "iOS",
@@ -15752,7 +15766,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1410
+      "count": 1411
     },
     {
       "name": "phone",
@@ -15779,7 +15793,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2273
+      "count": 2274
     },
     {
       "name": "United States",
@@ -15851,12 +15865,12 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 243
+      "count": 244
     },
     {
       "name": "9barrisimatge.org",
       "id": "9barrisimatge.org",
-      "count": 101
+      "count": 102
     },
     {
       "name": "www.9barrisimatge.org",
@@ -15884,14 +15898,14 @@
       "count": 24
     },
     {
+      "name": "barcelonabigbluesband.com",
+      "id": "barcelonabigbluesband.com",
+      "count": 19
+    },
+    {
       "name": "ivankovacevic.com",
       "id": "ivankovacevic.com",
       "count": 17
-    },
-    {
-      "name": "t.co",
-      "id": "t.co",
-      "count": 15
     }
   ]
 }
